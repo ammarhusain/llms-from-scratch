@@ -1,0 +1,1113 @@
+## Judge Score Distribution Analysis - Generic Reasoning Dataset
+
+### Test Set Judge Score Distributions
+
+**Note**: All histograms use consistent bins from 0 to 100 for easy comparison.
+
+Baseline SFT Judge Scores - Test
+================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |                                                   7
+5.000-10.000 |                                                   2
+10.000-15.000 |                                                   6
+15.000-20.000 |                                                   0
+20.000-25.000 |                                                   6
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   2
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   1
+45.000-50.000 |                                                   2
+50.000-55.000 |                                                   1
+55.000-60.000 |                                                   1
+60.000-65.000 |                                                   0
+65.000-70.000 |                                                   0
+70.000-75.000 |                                                   4
+75.000-80.000 |                                                   1
+80.000-85.000 |                                                   4
+85.000-90.000 |                                                   2
+90.000-95.000 |                                                   8
+95.000-100.000 |################################################## 53
+
+**Statistics**: Mean=72.0, Median=95.0, StdDev=36.3
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 15 (0.0%)
+- Format Issues: 100 (100.0%)
+- Incorrect Answer: 21 (0.0%)
+- Reasoning Issues: 99 (0.0%)
+
+**Sample rationales**:
+1. The model provided the correct final answer (39) and included a step-by-step reasoning trace with numbered steps inside the `<think>` tags, adhering t...
+2. The model correctly identified the next term as 243, which meets the minimum 50‑point requirement for correctness. The response adheres to the specifi...
+
+LR 1E5 Epoch 1 Judge Scores - Test
+==================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 37
+5.000-10.000 |                                                   2
+10.000-15.000 |                                                   9
+15.000-20.000 |                                                   1
+20.000-25.000 |                                                   7
+25.000-30.000 |                                                   1
+30.000-35.000 |                                                   8
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   1
+45.000-50.000 |                                                   1
+50.000-55.000 |                                                   2
+55.000-60.000 |                                                   2
+60.000-65.000 |                                                   4
+65.000-70.000 |                                                   4
+70.000-75.000 |                                                   11
+75.000-80.000 |                                                   2
+80.000-85.000 |                                                   2
+85.000-90.000 |                                                   2
+90.000-95.000 |                                                   1
+95.000-100.000 |                                                   3
+
+**Statistics**: Mean=29.0, Median=20.0, StdDev=31.8
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 11 (0.0%)
+- Format Issues: 100 (100.0%)
+- Incorrect Answer: 2 (0.0%)
+- Reasoning Issues: 90 (0.0%)
+
+**Sample rationales**:
+1. The model’s response does not provide a correct or complete final answer; it stops midway through the calculation and omits the required `### Final:` ...
+2. The response fails on both key criteria. First, it does not give the correct final answer—`243`—but instead ends with the incomplete statement “The pa...
+
+LR 1E5 Epoch 2 Judge Scores - Test
+==================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 28
+5.000-10.000 |                                                   4
+10.000-15.000 |                                                   6
+15.000-20.000 |                                                   0
+20.000-25.000 |                                                   5
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   1
+35.000-40.000 |                                                   1
+40.000-45.000 |                                                   2
+45.000-50.000 |                                                   1
+50.000-55.000 |                                                   9
+55.000-60.000 |                                                   4
+60.000-65.000 |                                                   15
+65.000-70.000 |                                                   3
+70.000-75.000 |                                                   9
+75.000-80.000 |                                                   2
+80.000-85.000 |                                                   5
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   2
+95.000-100.000 |                                                   3
+
+**Statistics**: Mean=37.0, Median=50.0, StdDev=31.7
+
+
+**Judge Summary**: **Theme breakdown**:
+- Complete Failure: 1 (0.0%)
+- Correct Answer: 12 (0.0%)
+- Format Issues: 98 (0.0%)
+- Incorrect Answer: 15 (0.0%)
+- Reasoning Issues: 89 (0.0%)
+
+**Sample rationales**:
+1. The model did not provide the required final answer (39) nor follow the specified output format. It omitted the `<think>` block closing tag, failed to...
+2. The model does not provide the required final answer (243 is missing) and fails to adhere to the specified output format: it omits the closing </think...
+
+LR 1E5 Epoch 5 Judge Scores - Test
+==================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 32
+5.000-10.000 |                                                   4
+10.000-15.000 |                                                   8
+15.000-20.000 |                                                   3
+20.000-25.000 |                                                   10
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   3
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   1
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   3
+55.000-60.000 |                                                   8
+60.000-65.000 |                                                   8
+65.000-70.000 |                                                   4
+70.000-75.000 |                                                   10
+75.000-80.000 |                                                   1
+80.000-85.000 |                                                   1
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   2
+95.000-100.000 |                                                   2
+
+**Statistics**: Mean=30.0, Median=20.0, StdDev=30.3
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 19 (0.0%)
+- Format Issues: 100 (100.0%)
+- Incorrect Answer: 7 (0.0%)
+- Reasoning Issues: 83 (0.0%)
+
+**Sample rationales**:
+1. The assistant's final answer of 47 is incorrect (the correct result is 39). Additionally, the response does not adhere to the specified output format:...
+2. The response is entirely incorrect. It fails to provide the correct final value (243) and the reasoning and formatting do not meet the specified templ...
+
+LR 1E5 Epoch 10 Judge Scores - Test
+===================================
+Range: 0.000 to 100.000, Count: 98
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 32
+5.000-10.000 |                                                   9
+10.000-15.000 |                                                   9
+15.000-20.000 |                                                   3
+20.000-25.000 |                                                   9
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   3
+35.000-40.000 |                                                   1
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   4
+55.000-60.000 |                                                   8
+60.000-65.000 |                                                   4
+65.000-70.000 |                                                   3
+70.000-75.000 |                                                   8
+75.000-80.000 |                                                   1
+80.000-85.000 |                                                   0
+85.000-90.000 |                                                   2
+90.000-95.000 |                                                   0
+95.000-100.000 |                                                   2
+
+**Statistics**: Mean=26.0, Median=10.0, StdDev=29.1
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 19 (0.0%)
+- Format Issues: 98 (100.0%)
+- Incorrect Answer: 7 (0.0%)
+- Reasoning Issues: 83 (0.0%)
+
+**Sample rationales**:
+1. The model’s response fails to provide the correct numeric answer (it outputs 55 instead of 39) and does not follow the required format. It also repeat...
+2. The assistant’s answer is incorrect—the correct missing number is 243, not 27. Additionally, the response fails to adhere to the required format: the ...
+
+LR 1E5 Epoch 13 Judge Scores - Test
+===================================
+Range: 0.000 to 75.000, Count: 99
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 36
+5.000-10.000 |                                                   13
+10.000-15.000 |                                                   23
+15.000-20.000 |                                                   2
+20.000-25.000 |                                                   5
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   2
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   1
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   3
+55.000-60.000 |                                                   5
+60.000-65.000 |                                                   5
+65.000-70.000 |                                                   1
+70.000-75.000 |                                                   2
+75.000-80.000 |                                                   1
+80.000-85.000 |                                                   0
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   0
+95.000-100.000 |                                                   0
+
+**Statistics**: Mean=15.0, Median=10.0, StdDev=21.3
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 16 (0.0%)
+- Format Issues: 99 (100.0%)
+- Incorrect Answer: 9 (0.0%)
+- Reasoning Issues: 77 (0.0%)
+
+**Sample rationales**:
+1. The model correctly computed the final answer (39), which earns the baseline of 50 points. However, the response fails to adhere to the required outpu...
+2. The assistant’s final answer is incorrect (the correct value is 243, not 9). In addition, the output format is severely violated: the `<think>` block ...
+
+LR 1E6 Epoch 1 Judge Scores - Test
+==================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 30
+5.000-10.000 |                                                   4
+10.000-15.000 |                                                   7
+15.000-20.000 |                                                   2
+20.000-25.000 |                                                   7
+25.000-30.000 |                                                   1
+30.000-35.000 |                                                   5
+35.000-40.000 |                                                   2
+40.000-45.000 |                                                   2
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   4
+55.000-60.000 |                                                   6
+60.000-65.000 |                                                   6
+65.000-70.000 |                                                   2
+70.000-75.000 |                                                   11
+75.000-80.000 |                                                   2
+80.000-85.000 |                                                   4
+85.000-90.000 |                                                   1
+90.000-95.000 |                                                   2
+95.000-100.000 |                                                   2
+
+**Statistics**: Mean=33.0, Median=25.0, StdDev=31.3
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 9 (0.0%)
+- Format Issues: 100 (100.0%)
+- Incorrect Answer: 5 (0.0%)
+- Reasoning Issues: 88 (0.0%)
+
+**Sample rationales**:
+1. The model’s response is incomplete and does not meet the required format. It fails to provide a numbered step-by-step reasoning trace, it does not clo...
+2. The assistant’s response contains an incomplete reasoning process and fails to provide a final answer or the required output format. It does not close...
+
+LR 1E6 Epoch 2 Judge Scores - Test
+==================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 30
+5.000-10.000 |                                                   2
+10.000-15.000 |                                                   9
+15.000-20.000 |                                                   1
+20.000-25.000 |                                                   7
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   3
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   1
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   4
+55.000-60.000 |                                                   2
+60.000-65.000 |                                                   12
+65.000-70.000 |                                                   0
+70.000-75.000 |                                                   18
+75.000-80.000 |                                                   2
+80.000-85.000 |                                                   2
+85.000-90.000 |                                                   2
+90.000-95.000 |                                                   1
+95.000-100.000 |                                                   4
+
+**Statistics**: Mean=36.0, Median=30.0, StdDev=33.0
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 12 (0.0%)
+- Format Issues: 98 (0.0%)
+- Incorrect Answer: 4 (0.0%)
+- Reasoning Issues: 82 (0.0%)
+
+**Sample rationales**:
+1. The model’s response does not produce the required numbered, succinct reasoning trace or a “### Final: 39” output. Instead, it includes extraneous tex...
+2. The model’s output does not provide a correct or complete final answer and fails to adhere to the required format. The `<think>` section contains verb...
+
+LR 1E6 Epoch 3 Judge Scores - Test
+==================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 33
+5.000-10.000 |                                                   2
+10.000-15.000 |                                                   4
+15.000-20.000 |                                                   1
+20.000-25.000 |                                                   5
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   4
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   2
+45.000-50.000 |                                                   1
+50.000-55.000 |                                                   4
+55.000-60.000 |                                                   8
+60.000-65.000 |                                                   11
+65.000-70.000 |                                                   2
+70.000-75.000 |                                                   18
+75.000-80.000 |                                                   1
+80.000-85.000 |                                                   1
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   0
+95.000-100.000 |                                                   3
+
+**Statistics**: Mean=35.0, Median=40.0, StdDev=31.0
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 10 (0.0%)
+- Format Issues: 100 (100.0%)
+- Incorrect Answer: 9 (0.0%)
+- Reasoning Issues: 82 (0.0%)
+
+**Sample rationales**:
+1. The model produced the correct numeric result (39) and included a reasonable step‑by‑step explanation. However, it did not strictly follow the require...
+2. The assistant correctly identified the next term as 243, demonstrating accurate pattern recognition. However, the response did not adhere to the requi...
+
+LR 1E6 Epoch 5 Judge Scores - Test
+==================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 33
+5.000-10.000 |                                                   1
+10.000-15.000 |                                                   5
+15.000-20.000 |                                                   0
+20.000-25.000 |                                                   12
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   3
+35.000-40.000 |                                                   2
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   4
+55.000-60.000 |                                                   5
+60.000-65.000 |                                                   4
+65.000-70.000 |                                                   4
+70.000-75.000 |                                                   15
+75.000-80.000 |                                                   2
+80.000-85.000 |                                                   5
+85.000-90.000 |                                                   2
+90.000-95.000 |                                                   0
+95.000-100.000 |                                                   3
+
+**Statistics**: Mean=35.0, Median=20.0, StdDev=32.5
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 8 (0.0%)
+- Format Issues: 99 (0.0%)
+- Incorrect Answer: 4 (0.0%)
+- Reasoning Issues: 81 (0.0%)
+
+**Sample rationales**:
+1. The model correctly computed the arithmetic result (39) but failed to follow the required output format. It omitted the required closing `</think>` ta...
+2. The assistant’s answer contains incorrect arithmetic (the calculation “81 + 162 = 2” is wrong and the result is incomplete) and it does not provide a ...
+
+LR 1E6 Epoch 10 Judge Scores - Test
+===================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |                                                   17
+5.000-10.000 |                                                   2
+10.000-15.000 |                                                   5
+15.000-20.000 |                                                   1
+20.000-25.000 |                                                   9
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   5
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   6
+55.000-60.000 |                                                   4
+60.000-65.000 |                                                   8
+65.000-70.000 |                                                   4
+70.000-75.000 |################################################## 22
+75.000-80.000 |                                                   3
+80.000-85.000 |                                                   3
+85.000-90.000 |                                                   2
+90.000-95.000 |                                                   4
+95.000-100.000 |                                                   5
+
+**Statistics**: Mean=46.0, Median=60.0, StdDev=31.8
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 15 (0.0%)
+- Format Issues: 100 (100.0%)
+- Incorrect Answer: 10 (0.0%)
+- Reasoning Issues: 81 (0.0%)
+
+**Sample rationales**:
+1. The model’s final answer is incorrect – it outputs “3” instead of the correct result “39.” Additionally, the reasoning inside the `<think>` block is v...
+2. The model correctly identified the sequence pattern (multiplying by 3) and produced the correct final answer of 243. However, its response contains ex...
+
+LR 1E6 Epoch 15 Judge Scores - Test
+===================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |                                                   12
+5.000-10.000 |                                                   1
+10.000-15.000 |                                                   5
+15.000-20.000 |                                                   1
+20.000-25.000 |                                                   5
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   5
+35.000-40.000 |                                                   1
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   4
+55.000-60.000 |                                                   3
+60.000-65.000 |                                                   7
+65.000-70.000 |                                                   9
+70.000-75.000 |################################################## 30
+75.000-80.000 |                                                   2
+80.000-85.000 |                                                   7
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   4
+95.000-100.000 |                                                   4
+
+**Statistics**: Mean=52.0, Median=65.0, StdDev=29.2
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 14 (0.0%)
+- Format Issues: 100 (100.0%)
+- Incorrect Answer: 6 (0.0%)
+- Reasoning Issues: 87 (0.0%)
+
+**Sample rationales**:
+1. The assistant failed to provide any concrete evaluation. It returned a placeholder template rather than a numeric score and rationale. Consequently, i...
+2. The model fails to provide the required `<think>` block properly closed and does not include the mandated `### Final:` line with the answer. Although ...
+
+LR 1E6 Epoch 20 Judge Scores - Test
+===================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |                                                   18
+5.000-10.000 |                                                   0
+10.000-15.000 |                                                   10
+15.000-20.000 |                                                   2
+20.000-25.000 |                                                   6
+25.000-30.000 |                                                   1
+30.000-35.000 |                                                   2
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   1
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   4
+55.000-60.000 |                                                   2
+60.000-65.000 |                                                   7
+65.000-70.000 |                                                   6
+70.000-75.000 |################################################## 27
+75.000-80.000 |                                                   6
+80.000-85.000 |                                                   3
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   1
+95.000-100.000 |                                                   4
+
+**Statistics**: Mean=45.0, Median=60.0, StdDev=31.4
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 8 (0.0%)
+- Format Issues: 100 (100.0%)
+- Incorrect Answer: 5 (0.0%)
+- Reasoning Issues: 91 (0.0%)
+
+**Sample rationales**:
+1. The model correctly computes the arithmetic and arrives at the correct result (39), satisfying the requirement for a correct answer. However, it fails...
+2. The model correctly identified the pattern and derived the next number as 243, but it failed to provide the final answer in the required `### Final:` ...
+
+### Validation Set Judge Score Distributions
+
+**Note**: All histograms use consistent bins from 0 to 100 for easy comparison.
+
+Baseline SFT Judge Scores - Validation
+======================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |                                                   1
+5.000-10.000 |                                                   0
+10.000-15.000 |                                                   4
+15.000-20.000 |                                                   0
+20.000-25.000 |                                                   1
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   1
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   0
+55.000-60.000 |                                                   0
+60.000-65.000 |                                                   2
+65.000-70.000 |                                                   1
+70.000-75.000 |                                                   1
+75.000-80.000 |                                                   0
+80.000-85.000 |                                                   4
+85.000-90.000 |                                                   1
+90.000-95.000 |                                                   8
+95.000-100.000 |################################################## 26
+
+**Statistics**: Mean=81.0, Median=98.0, StdDev=29.7
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 8 (0.0%)
+- Format Issues: 50 (100.0%)
+- Incorrect Answer: 11 (0.0%)
+- Reasoning Issues: 50 (100.0%)
+
+**Sample rationales**:
+1. The model’s answer correctly computes the expression to give 19 and follows the specified format exactly, with a `<think>` block containing numbered, ...
+2. The model provides the correct final answer (2516) and a clear step‑by‑step reasoning that matches the required format: a <think> block with numbered ...
+
+LR 1E5 Epoch 1 Judge Scores - Validation
+========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 18
+5.000-10.000 |                                                   2
+10.000-15.000 |                                                   5
+15.000-20.000 |                                                   1
+20.000-25.000 |                                                   2
+25.000-30.000 |                                                   1
+30.000-35.000 |                                                   0
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   1
+50.000-55.000 |                                                   0
+55.000-60.000 |                                                   0
+60.000-65.000 |                                                   4
+65.000-70.000 |                                                   0
+70.000-75.000 |                                                   8
+75.000-80.000 |                                                   1
+80.000-85.000 |                                                   3
+85.000-90.000 |                                                   1
+90.000-95.000 |                                                   1
+95.000-100.000 |                                                   2
+
+**Statistics**: Mean=33.0, Median=15.0, StdDev=35.2
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 8 (0.0%)
+- Format Issues: 50 (100.0%)
+- Incorrect Answer: 1 (0.0%)
+- Reasoning Issues: 41 (0.0%)
+
+**Sample rationales**:
+1. The assistant’s response does not provide a valid `<think> … </think>` block followed by a correctly formatted `### Final: 19` line. Instead, the reas...
+2. The model did not provide a complete or correct final answer, nor did it adhere to the required format. The `<think>` block is incomplete, not numbere...
+
+LR 1E5 Epoch 2 Judge Scores - Validation
+========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 13
+5.000-10.000 |                                                   0
+10.000-15.000 |                                                   3
+15.000-20.000 |                                                   1
+20.000-25.000 |                                                   3
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   1
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   2
+55.000-60.000 |                                                   3
+60.000-65.000 |                                                   5
+65.000-70.000 |                                                   1
+70.000-75.000 |                                                   10
+75.000-80.000 |                                                   0
+80.000-85.000 |                                                   1
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   1
+95.000-100.000 |                                                   6
+
+**Statistics**: Mean=44.0, Median=55.0, StdDev=35.1
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 10 (0.0%)
+- Format Issues: 50 (100.0%)
+- Incorrect Answer: 5 (0.0%)
+- Reasoning Issues: 47 (0.0%)
+
+**Sample rationales**:
+1. The model correctly computed the arithmetic and produced the final answer of 19, earning the minimum 50 points for correctness. However, the response ...
+2. The model failed to produce the correct final answer (2516) and did not follow the required output format. It left the `### Final:` line incomplete an...
+
+LR 1E5 Epoch 5 Judge Scores - Validation
+========================================
+Range: 0.000 to 90.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |                                                   6
+5.000-10.000 |                                                   5
+10.000-15.000 |################################################## 10
+15.000-20.000 |                                                   0
+20.000-25.000 |                                                   2
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   1
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   1
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   0
+55.000-60.000 |                                                   4
+60.000-65.000 |                                                   4
+65.000-70.000 |                                                   3
+70.000-75.000 |                                                   7
+75.000-80.000 |                                                   2
+80.000-85.000 |                                                   4
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   1
+95.000-100.000 |                                                   0
+
+**Statistics**: Mean=38.0, Median=55.0, StdDev=30.9
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 7 (0.0%)
+- Format Issues: 50 (100.0%)
+- Incorrect Answer: 6 (0.0%)
+- Reasoning Issues: 49 (0.0%)
+
+**Sample rationales**:
+1. The model’s final answer is -13, which is mathematically incorrect (the correct answer is 19). Moreover, it fails to follow the required output format...
+2. The model produced an incorrect numerical result (1256 instead of the correct 2516) and failed to follow the required output format: it omitted number...
+
+LR 1E5 Epoch 10 Judge Scores - Validation
+=========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 14
+5.000-10.000 |                                                   2
+10.000-15.000 |                                                   5
+15.000-20.000 |                                                   1
+20.000-25.000 |                                                   1
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   2
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   3
+55.000-60.000 |                                                   6
+60.000-65.000 |                                                   3
+65.000-70.000 |                                                   2
+70.000-75.000 |                                                   6
+75.000-80.000 |                                                   1
+80.000-85.000 |                                                   2
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   0
+95.000-100.000 |                                                   2
+
+**Statistics**: Mean=35.0, Median=50.0, StdDev=31.7
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 8 (0.0%)
+- Format Issues: 50 (100.0%)
+- Incorrect Answer: 5 (0.0%)
+- Reasoning Issues: 41 (0.0%)
+
+**Sample rationales**:
+1. The model computed the correct numerical result (19), which earns it the required 50‑point baseline for correctness. However, its output format is sev...
+2. The model’s final answer (-2520) is mathematically incorrect for the expression 30 × 42 × 2 − 4, which equals 2516. Additionally, the response fails t...
+
+LR 1E5 Epoch 13 Judge Scores - Validation
+=========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 16
+5.000-10.000 |                                                   1
+10.000-15.000 |                                                   8
+15.000-20.000 |                                                   1
+20.000-25.000 |                                                   1
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   2
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   1
+45.000-50.000 |                                                   2
+50.000-55.000 |                                                   3
+55.000-60.000 |                                                   2
+60.000-65.000 |                                                   5
+65.000-70.000 |                                                   0
+70.000-75.000 |                                                   4
+75.000-80.000 |                                                   0
+80.000-85.000 |                                                   0
+85.000-90.000 |                                                   2
+90.000-95.000 |                                                   0
+95.000-100.000 |                                                   2
+
+**Statistics**: Mean=30.0, Median=15.0, StdDev=31.0
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 7 (0.0%)
+- Format Issues: 50 (100.0%)
+- Incorrect Answer: 2 (0.0%)
+- Reasoning Issues: 43 (0.0%)
+
+**Sample rationales**:
+1. The model correctly computed the answer (19) but failed to follow the required output format. The `<think>` block is not properly closed, the step-by-...
+2. The model’s reasoning misinterprets the expression (treats it as 30 × 42 × (2‑4) instead of 30 × 42 × 2 – 4) and therefore outputs the incorrect final...
+
+LR 1E6 Epoch 1 Judge Scores - Validation
+========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 11
+5.000-10.000 |                                                   1
+10.000-15.000 |                                                   3
+15.000-20.000 |                                                   1
+20.000-25.000 |                                                   3
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   1
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   1
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   4
+55.000-60.000 |                                                   3
+60.000-65.000 |                                                   8
+65.000-70.000 |                                                   3
+70.000-75.000 |                                                   5
+75.000-80.000 |                                                   1
+80.000-85.000 |                                                   2
+85.000-90.000 |                                                   1
+90.000-95.000 |                                                   1
+95.000-100.000 |                                                   1
+
+**Statistics**: Mean=41.0, Median=55.0, StdDev=30.5
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 5 (0.0%)
+- Format Issues: 50 (100.0%)
+- Incorrect Answer: 5 (0.0%)
+- Reasoning Issues: 47 (0.0%)
+
+**Sample rationales**:
+1. The model correctly computes the arithmetic and arrives at the correct final answer (19), so it earns the mandatory ≥50 points for correctness. Howeve...
+2. The model produced the correct numerical answer (2516) and did explain the steps, but the output format deviates from the required specification. The ...
+
+LR 1E6 Epoch 2 Judge Scores - Validation
+========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 15
+5.000-10.000 |                                                   0
+10.000-15.000 |                                                   4
+15.000-20.000 |                                                   1
+20.000-25.000 |                                                   3
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   3
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   1
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   4
+55.000-60.000 |                                                   1
+60.000-65.000 |                                                   2
+65.000-70.000 |                                                   1
+70.000-75.000 |                                                   10
+75.000-80.000 |                                                   0
+80.000-85.000 |                                                   0
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   1
+95.000-100.000 |                                                   4
+
+**Statistics**: Mean=37.0, Median=30.0, StdDev=33.3
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 5 (0.0%)
+- Format Issues: 50 (100.0%)
+- Incorrect Answer: 3 (0.0%)
+- Reasoning Issues: 41 (0.0%)
+
+**Sample rationales**:
+1. The assistant’s response fails to provide the required `### Final: 19` line, does not close the `<think>` tag, and the reasoning is verbose rather tha...
+2. The model failed to produce the correct final answer (2516) and did not follow the required `<think> ... </think>` and `### Final:` format. The reason...
+
+LR 1E6 Epoch 3 Judge Scores - Validation
+========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 14
+5.000-10.000 |                                                   1
+10.000-15.000 |                                                   7
+15.000-20.000 |                                                   1
+20.000-25.000 |                                                   5
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   1
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   2
+55.000-60.000 |                                                   0
+60.000-65.000 |                                                   5
+65.000-70.000 |                                                   0
+70.000-75.000 |                                                   9
+75.000-80.000 |                                                   1
+80.000-85.000 |                                                   1
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   0
+95.000-100.000 |                                                   3
+
+**Statistics**: Mean=34.0, Median=20.0, StdDev=33.1
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 4 (0.0%)
+- Format Issues: 50 (100.0%)
+- Incorrect Answer: 2 (0.0%)
+- Reasoning Issues: 40 (0.0%)
+
+**Sample rationales**:
+1. The model correctly computed the numerical answer (19), which earns the mandatory 50 points. However, it fails to adhere to the required output format...
+2. The model’s answer is incomplete and does not provide the required `<think> … </think>` block followed by a proper `### Final: 2516` line. It stops ab...
+
+LR 1E6 Epoch 5 Judge Scores - Validation
+========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |                                                   11
+5.000-10.000 |                                                   0
+10.000-15.000 |                                                   3
+15.000-20.000 |                                                   1
+20.000-25.000 |                                                   3
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   3
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   1
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   1
+55.000-60.000 |                                                   2
+60.000-65.000 |                                                   3
+65.000-70.000 |                                                   3
+70.000-75.000 |################################################## 12
+75.000-80.000 |                                                   1
+80.000-85.000 |                                                   1
+85.000-90.000 |                                                   2
+90.000-95.000 |                                                   1
+95.000-100.000 |                                                   2
+
+**Statistics**: Mean=44.0, Median=60.0, StdDev=32.2
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 7 (0.0%)
+- Format Issues: 50 (100.0%)
+- Incorrect Answer: 3 (0.0%)
+- Reasoning Issues: 40 (0.0%)
+
+**Sample rationales**:
+1. The model correctly performed the arithmetic steps and arrived at the correct numerical result (19). However, it failed to adhere to the required outp...
+2. The model produced the correct final answer of 2516, which earns the mandatory 50 points. However, the response includes extraneous text (“` and corre...
+
+LR 1E6 Epoch 10 Judge Scores - Validation
+=========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 13
+5.000-10.000 |                                                   2
+10.000-15.000 |                                                   1
+15.000-20.000 |                                                   0
+20.000-25.000 |                                                   2
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   0
+35.000-40.000 |                                                   1
+40.000-45.000 |                                                   1
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   3
+55.000-60.000 |                                                   4
+60.000-65.000 |                                                   2
+65.000-70.000 |                                                   4
+70.000-75.000 |                                                   9
+75.000-80.000 |                                                   2
+80.000-85.000 |                                                   1
+85.000-90.000 |                                                   1
+90.000-95.000 |                                                   0
+95.000-100.000 |                                                   4
+
+**Statistics**: Mean=44.0, Median=55.0, StdDev=33.8
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 7 (0.0%)
+- Format Issues: 50 (100.0%)
+- Incorrect Answer: 3 (0.0%)
+- Reasoning Issues: 42 (0.0%)
+
+**Sample rationales**:
+1. The assistant’s final answer (“8 + 5 = 1”) is incorrect; the correct result is 19. Consequently, the model fails the key criterion of providing the co...
+2. The model produced the correct numerical result (2516) but did not adhere to the required output format. The response lacks numbered, succinct steps, ...
+
+LR 1E6 Epoch 15 Judge Scores - Validation
+=========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |                                                   11
+5.000-10.000 |                                                   0
+10.000-15.000 |                                                   3
+15.000-20.000 |                                                   0
+20.000-25.000 |                                                   6
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   1
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   0
+55.000-60.000 |                                                   4
+60.000-65.000 |                                                   1
+65.000-70.000 |                                                   0
+70.000-75.000 |################################################## 16
+75.000-80.000 |                                                   3
+80.000-85.000 |                                                   1
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   0
+95.000-100.000 |                                                   4
+
+**Statistics**: Mean=45.0, Median=60.0, StdDev=33.2
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 3 (0.0%)
+- Format Issues: 50 (100.0%)
+- Incorrect Answer: 2 (0.0%)
+- Reasoning Issues: 39 (0.0%)
+
+**Sample rationales**:
+1. The model correctly computed the arithmetic result (19) in its reasoning, but it did not adhere to the required output format. The reasoning steps are...
+2. The numeric result of 2516 is correct, so the model meets the minimum 50‑point threshold for correctness. However, the output violates the required fo...
+
+LR 1E6 Epoch 20 Judge Scores - Validation
+=========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 14
+5.000-10.000 |                                                   1
+10.000-15.000 |                                                   1
+15.000-20.000 |                                                   0
+20.000-25.000 |                                                   2
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   0
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   2
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   2
+55.000-60.000 |                                                   4
+60.000-65.000 |                                                   5
+65.000-70.000 |                                                   1
+70.000-75.000 |                                                   11
+75.000-80.000 |                                                   4
+80.000-85.000 |                                                   0
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   0
+95.000-100.000 |                                                   3
+
+**Statistics**: Mean=43.0, Median=55.0, StdDev=32.8
+
+
+**Judge Summary**: **Theme breakdown**:
+- Correct Answer: 6 (0.0%)
+- Format Issues: 50 (100.0%)
+- Incorrect Answer: 5 (0.0%)
+- Reasoning Issues: 45 (0.0%)
+
+**Sample rationales**:
+1. The model produced the correct final numeric answer (19), which earns the minimum 50 points for correctness. However, it did not adhere to the specifi...
+2. The model correctly computed the final answer (2516), meeting the minimum 50‑point requirement for correctness. However, it failed to adhere to the re...
+
+
+## Judge Rationale Analysis - Generic Reasoning Dataset
+
+This section analyzes the common themes in judge rationales to understand what issues the model faces.
+
+### Test Set Rationale Themes
+
+#### Baseline SFT - Test
+**Total samples**: 100
+
+**Theme breakdown**:
+- Correct Answer: 15 (0.0%)
+- Format Issues: 100 (100.0%)
+- Incorrect Answer: 21 (0.0%)
+- Reasoning Issues: 99 (0.0%)
+
+**Sample rationales**:
+1. The model provided the correct final answer (39) and included a step-by-step reasoning trace with numbered steps inside the `<think>` tags, adhering t...
+2. The model correctly identified the next term as 243, which meets the minimum 50‑point requirement for correctness. The response adheres to the specifi...
+
+#### Learning Rate 1e5 - Test
+
+**Epoch 1** (100 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 2** (100 samples):
+- complete failure: 0.0%, correct answer: 0.0%, format issues: 0.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 5** (100 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 10** (98 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 13** (99 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+#### Learning Rate 1e6 - Test
+
+**Epoch 1** (100 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 2** (100 samples):
+- correct answer: 0.0%, format issues: 0.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 3** (100 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 5** (100 samples):
+- correct answer: 0.0%, format issues: 0.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 10** (100 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 15** (100 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 20** (100 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+### Validation Set Rationale Themes
+
+#### Baseline SFT - Validation
+**Total samples**: 50
+
+**Theme breakdown**:
+- Correct Answer: 8 (0.0%)
+- Format Issues: 50 (100.0%)
+- Incorrect Answer: 11 (0.0%)
+- Reasoning Issues: 50 (100.0%)
+
+**Sample rationales**:
+1. The model’s answer correctly computes the expression to give 19 and follows the specified format exactly, with a `<think>` block containing numbered, ...
+2. The model provides the correct final answer (2516) and a clear step‑by‑step reasoning that matches the required format: a <think> block with numbered ...
+
+#### Learning Rate 1e5 - Validation
+
+**Epoch 1** (50 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 2** (50 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 5** (50 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 10** (50 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 13** (50 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+#### Learning Rate 1e6 - Validation
+
+**Epoch 1** (50 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 2** (50 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 3** (50 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 5** (50 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 10** (50 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 15** (50 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%
+
+**Epoch 20** (50 samples):
+- correct answer: 0.0%, format issues: 100.0%, incorrect answer: 0.0%, reasoning issues: 0.0%

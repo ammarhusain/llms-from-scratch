@@ -1,0 +1,107 @@
+
+============================================================
+Logging to file: /mnt/task_wrapper/user_output/artifacts/qwen-3-0.6B-sft-reason-sm_e3-grpo-bkl0.01_e5-grpo_log.txt
+============================================================
+
+
+============================================================
+GENERATING TEST DATA RESPONSES
+============================================================
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Analysis Summary:
+  Total entries: 100
+  Correct answers: 3/100 (3.0%)
+  Has reasoning: 98/100 (98.0%)
+  Proper format: 86/100 (86.0%)
+  Average reward: 59.058
+  Min reward: 34.286
+  Max reward: 100.000
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Analysis Summary:
+  Total entries: 50
+  Correct answers: 1/50 (2.0%)
+  Has reasoning: 49/50 (98.0%)
+  Proper format: 43/50 (86.0%)
+  Average reward: 58.611
+  Min reward: 34.286
+  Max reward: 100.000
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Analysis Summary:
+  Total entries: 50
+  Correct answers: 0/50 (0.0%)
+  Has reasoning: 49/50 (98.0%)
+  Proper format: 40/50 (80.0%)
+  Average reward: 57.425
+  Min reward: 34.286
+  Max reward: 60.000
+Test responses saved to /mnt/task_wrapper/user_output/artifacts/qwen-3-0.6B-sft-reason-sm_e3-grpo-bkl0.01_e5_a.json
+============================================================
+
+============================================================
+Training completed!
+Full training log saved to: /mnt/task_wrapper/user_output/artifacts/qwen-3-0.6B-sft-reason-sm_e3-grpo-bkl0.01_e5-grpo_log.txt
+============================================================

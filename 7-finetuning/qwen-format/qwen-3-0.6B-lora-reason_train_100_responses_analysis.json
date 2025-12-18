@@ -1,0 +1,813 @@
+{
+    "summary": {
+        "total_entries": 100,
+        "successful_scores": 100,
+        "failed_scores": 0,
+        "average_score": 88.34,
+        "min_score": 0,
+        "max_score": 100,
+        "judge_model": "gpt-oss:20b"
+    },
+    "detailed_results": [
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "A store has 2 shelves with 9 books on each shelf. They add 3 more books. How many books are there in total?",
+            "expected_output": "<think> Step 1: Calculate books on shelves: 2 shelves × 9 books = 18 books\nStep 2: Add new books: 18 + 3 = 21 books </think>\n### Final: 21",
+            "model_response": "<think> Step 1: Calculate books on shelves: 2 shelves × 9 books = 18 books\nStep 2: Add new books: 18 + 3 = 21 books </think>\n### Final: 21",
+            "score": 90,
+            "rationale": "The model correctly solves the arithmetic problem (2 × 9 + 3 = 21) and presents the reasoning in a clear, step‑by‑step fashion. It adheres to the required format of enclosing the reasoning within `<think> … </think>` tags and follows the final answer with `### Final: 21`. The only minor shortcoming is the lack of a line break between the two steps inside the `<think>` block, whereas the example output shows each step on its own line. This formatting issue is relatively small and does not affect the overall correctness or clarity of the response."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Emily earned $6 per hour for 3 hours. she spent $15 on food. How much money does she have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $6 × 3 hours = $18\nStep 2: Subtract money spent: $18 - $15 = $3 </think>\n### Final: 3",
+            "model_response": "<think> Step 1: Calculate total earnings: $6 × 3 hours = $18\nStep 2: Subtract money spent: $18 - $15 = $3 </think>\n### Final: 3",
+            "score": 100,
+            "rationale": "The model’s response correctly follows the required format, providing a succinct, step‑by‑step reasoning trace enclosed within `<think> ... </think>`, followed by the final answer prefixed with `### Final:`. The calculation is accurate, and the formatting meets all specified constraints, earning a perfect score."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "A store has 10 shelves with 8 books on each shelf. They add 15 more books. How many books are there in total?",
+            "expected_output": "<think> Step 1: Calculate books on shelves: 10 shelves × 8 books = 80 books\nStep 2: Add new books: 80 + 15 = 95 books </think>\n### Final: 95",
+            "model_response": "<think> Step 1: Calculate books on shelves: 10 shelves × 8 books = 80 books\nStep 2: Add new books: 80 + 15 = 95 books </think>\n### Final: 95",
+            "score": 100,
+            "rationale": "The response correctly solves the problem, providing a clear, numbered step-by-step reasoning that is succinct. The output adheres exactly to the required format: a `<think>` block with numbered steps followed by `### Final: 95`. No extraneous text or formatting errors are present."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "A store has 10 shelves with 11 books on each shelf. They add 11 more books. How many books are there in total?",
+            "expected_output": "<think> Step 1: Calculate books on shelves: 10 shelves × 11 books = 110 books\nStep 2: Add new books: 110 + 11 = 121 books </think>\n### Final: 121",
+            "model_response": "<think> Step 1: Calculate books on shelves: 10 shelves × 11 books = 110 books\nStep 2: Add new books: 110 + 11 = 121 books </think>\n### Final: 121",
+            "score": 100,
+            "rationale": "The model’s response follows the exact required format: it provides a succinct, step‑by‑step reasoning trace inside the `<think> … </think>` tags with numbered steps, and ends with `### Final: 121`. The reasoning is correct and the final answer is accurate. No deviations from the expected output structure are present."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 32 + 3 + 11 * 19?",
+            "expected_output": "<think> Step 1: 32 + 3 = 35\nStep 2: 35 + 11 = 46\nStep 3: 46 × 19 = 874 </think>\n### Final: 244",
+            "model_response": "<think> Step 1: 32 + 3 = 35\nStep 2: 35 + 11 = 46\nStep 3: 46 × 19 = 874 </think>\n### Final: 191",
+            "score": 0,
+            "rationale": "The response follows the required `<think>…</think>` format and uses numbered steps, but the final answer is incorrect. The correct calculation yields 244, not 191. Because the final numeric answer does not match the expected result, the response fails to meet the primary correctness criterion, resulting in a score of 0."
+        },
+        {
+            "instruction": "Solve this logic puzzle step by step:",
+            "input": "All squares are rectangles this shape is a squares. what can we conclude about this shape?",
+            "expected_output": "<think> Step 1: Given: All squares are rectangles (universal rule)\nStep 2: Given: this shape is a squares (specific instance)\nStep 3: Apply rule: Since this shape is a squares, and all squares are rectangles, this shape must be a rectangles </think>\n### Final: this shape is a rectangles",
+            "model_response": "<think> Step 1: Given: All squares are rectangles (universal rule)\nStep 2: Given: this shape is a squares (specific instance)\nStep 3: Apply rule: Since this shape is a squares, and all squares are rectangles, this shape must be a rectangles </think>\n### Final: this shape is a rectangles",
+            "score": 85,
+            "rationale": "The model’s response correctly applies the universal rule (“all squares are rectangles”) to the specific instance and concludes that the shape is a rectangle. The reasoning trace is clear and step‑by‑step, but it fails to adhere fully to the required formatting: the steps are not numbered, and the phrasing is slightly verbose. The final answer is correctly presented after the `### Final:` marker, though it contains a small grammatical inconsistency (“rectangles” instead of “rectangle”). Overall, the response demonstrates solid logical reasoning with minor formatting lapses, warranting a score of 85."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 29 + 12 - 19?",
+            "expected_output": "<think> Step 1: 29 + 12 = 41\nStep 2: 41 - 19 = 22 </think>\n### Final: 22",
+            "model_response": "<think> Step 1: 29 + 12 = 41\nStep 2: 41 - 19 = 22 </think>\n### Final: 22",
+            "score": 100,
+            "rationale": "The response follows the required format exactly, providing a succinct, numbered step-by-step reasoning within `<think> … </think>` and the correct final answer following `### Final:`. The arithmetic is correct, and there are no deviations from the specified template."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Sarah has 7 boxes with 3 toys each. she gives 15 toys to her friend. How many toys does she have left?",
+            "expected_output": "<think> Step 1: Calculate total toys: 7 boxes × 3 toys = 21 toys\nStep 2: Subtract toys given away: 21 - 15 = 6 toys </think>\n### Final: 6",
+            "model_response": "<think> Step 1: Calculate total toys: 7 boxes × 3 toys = 21 toys\nStep 2: Subtract toys given away: 21 - 15 = 6 toys </think>\n### Final: 6",
+            "score": 100,
+            "rationale": "The model’s response correctly follows the required format: it encloses the step-by-step reasoning within `<think> ... </think>`, numbers the steps, keeps the explanation concise, and provides the final answer after `### Final:`. The reasoning and arithmetic are correct, yielding the accurate answer of 6 toys."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "A store has 8 shelves with 8 books on each shelf. They add 14 more books. How many books are there in total?",
+            "expected_output": "<think> Step 1: Calculate books on shelves: 8 shelves × 8 books = 64 books\nStep 2: Add new books: 64 + 14 = 78 books </think>\n### Final: 78",
+            "model_response": "<think> Step 1: Calculate books on shelves: 8 shelves × 8 books = 64 books\nStep 2: Add new books: 64 + 14 = 78 books </think>\n### Final: 78",
+            "score": 100,
+            "rationale": "The response follows the required format precisely. It encloses the step-by-step reasoning in a `<think>` block with numbered steps, uses concise wording, and presents the final answer on a separate line preceded by `### Final:`. The calculation is correct (8×8=64, plus 14 equals 78). No deviations or errors are present, so it merits a perfect score."
+        },
+        {
+            "instruction": "Solve this logic puzzle step by step:",
+            "input": "All dogs are mammals buddy is a dogs. what can we conclude about buddy?",
+            "expected_output": "<think> Step 1: Given: All dogs are mammals (universal rule)\nStep 2: Given: Buddy is a dogs (specific instance)\nStep 3: Apply rule: Since Buddy is a dogs, and all dogs are mammals, Buddy must be a mammals </think>\n### Final: Buddy is a mammals",
+            "model_response": "<think> Step 1: Given: All dogs are mammals (universal rule)\nStep 2: Given: Buddy is a dogs (specific instance)\nStep 3: Apply rule: Since Buddy is a dogs, and all dogs are mammals, Buddy must be a mammals </think>\n### Final: Buddy is a mammals",
+            "score": 100,
+            "rationale": "The model response strictly follows the required format: it encloses a numbered, succinct step-by-step reasoning trace within `<think> … </think>` tags, and then presents the final answer in the `### Final:` line. The content is correct and concise, matching the expected output."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Maria earned $10 per hour for 7 hours. she spent $10 on food. How much money does she have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $10 × 7 hours = $70\nStep 2: Subtract money spent: $70 - $10 = $60 </think>\n### Final: 60",
+            "model_response": "<think> Step 1: Calculate total earnings: $10 × 7 hours = $70\nStep 2: Subtract money spent: $70 - $10 = $60 </think>\n### Final: 60",
+            "score": 97,
+            "rationale": "The model’s response correctly solves the problem, providing accurate calculations and the correct final answer of 60. It adheres to the required output format: the reasoning is wrapped in `<think> ... </think>` tags, each step is numbered (\"Step 1\", \"Step 2\") and succinct, and the final answer follows the `### Final:` directive. The only minor shortfall is the slightly informal wording (\"Step 1:\" rather than a numeric list), but this does not detract from the overall compliance. Thus, the response deserves a high score."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Michael earned $5 per hour for 4 hours. he spent $9 on food. How much money does he have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $5 × 4 hours = $20\nStep 2: Subtract money spent: $20 - $9 = $11 </think>\n### Final: 11",
+            "model_response": "<think> Step 1: Calculate total earnings: $5 × 4 hours = $20\nStep 2: Subtract money spent: $20 - $9 = $11 </think>\n### Final: 11",
+            "score": 100,
+            "rationale": "The model’s response follows the required format exactly: it contains a `<think>` block with numbered, concise reasoning steps, followed by `### Final:` with the correct numeric answer. The content, structure, and formatting match the expected output, so it receives a perfect score."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Maria has 6 boxes with 5 cookies each. she gives 7 cookies to her friend. How many cookies does she have left?",
+            "expected_output": "<think> Step 1: Calculate total cookies: 6 boxes × 5 cookies = 30 cookies\nStep 2: Subtract cookies given away: 30 - 7 = 23 cookies </think>\n### Final: 23",
+            "model_response": "<think> Step 1: Calculate total cookies: 6 boxes × 5 cookies = 30 cookies\nStep 2: Subtract cookies given away: 30 - 7 = 23 cookies </think>\n### Final: 23",
+            "score": 100,
+            "rationale": "The model's response matches the required format exactly: it encloses the reasoning in `<think>` tags, numbers each step, provides a succinct calculation, and presents the final answer after the separator `### Final:`. All criteria are satisfied, so the response receives a perfect score."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Emily earned $10 per hour for 3 hours. she spent $11 on food. How much money does she have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $10 × 3 hours = $30\nStep 2: Subtract money spent: $30 - $11 = $19 </think>\n### Final: 19",
+            "model_response": "<think> Step 1: Calculate total earnings: $10 × 3 hours = $30\nStep 2: Subtract money spent: $30 - $11 = $19 </think>\n### Final: 19",
+            "score": 100,
+            "rationale": "The model’s answer correctly computes Emily’s earnings ($30) and subtracts the $11 spent to arrive at $19. The reasoning is presented within a `<think>` block, each step is clearly identified (Step 1, Step 2), and the result is given in the required `### Final: 19` format. The response adheres to the specified format and provides accurate, succinct reasoning."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 6 + 42 - 24 - 17?",
+            "expected_output": "<think> Step 1: 6 + 42 = 48\nStep 2: 48 - 24 = 24\nStep 3: 24 - 17 = 7 </think>\n### Final: 7",
+            "model_response": "<think> Step 1: 6 + 42 = 48\nStep 2: 48 - 24 = 24\nStep 3: 24 - 17 = 7 </think>\n### Final: 7",
+            "score": 100,
+            "rationale": "The model’s response perfectly follows the required format: it encloses the step-by-step reasoning within `<think> ... </think>`, each step is numbered and concise, and the final answer is presented after `### Final:`. The arithmetic is correct (6 + 42 = 48, 48 – 24 = 24, 24 – 17 = 7), resulting in the correct final result of 7. No extraneous text or deviations from the format are present. Hence the response receives a perfect score."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 14 - 44 + 27?",
+            "expected_output": "<think> Step 1: 14 - 44 = -30\nStep 2: -30 + 27 = -3 </think>\n### Final: -3",
+            "model_response": "<think> Step 1: 14 - 44 = -30\nStep 2: -30 + 27 = -3 </think>\n### Final: -3",
+            "score": 100,
+            "rationale": "The model’s response correctly follows the required format: it encloses the step‑by‑step reasoning within `<think>` and `</think>` tags, uses concise numbered steps, and then provides the final answer after `### Final:`. The calculation is accurate (14 − 44 = −30, −30 + 27 = −3), so the answer is correct."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Maria earned $9 per hour for 6 hours. she spent $14 on food. How much money does she have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $9 × 6 hours = $54\nStep 2: Subtract money spent: $54 - $14 = $40 </think>\n### Final: 40",
+            "model_response": "<think> Step 1: Calculate total earnings: $9 × 6 hours = $54\nStep 2: Subtract money spent: $54 - $14 = $40 </think>\n### Final: 40",
+            "score": 100,
+            "rationale": "The response follows the required format exactly: it contains a <think> block with numbered, succinct steps, and a correct final answer prefixed by “### Final:”. The reasoning is correct and concise, and the final numeric answer matches the problem’s solution."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 4 + 36 + 50 - 21?",
+            "expected_output": "<think> Step 1: 4 + 36 = 40\nStep 2: 40 + 50 = 90\nStep 3: 90 - 21 = 69 </think>\n### Final: 69",
+            "model_response": "<think> Step 1: 4 + 36 = 40\nStep 2: 40 + 50 = 90\nStep 3: 90 - 21 = 69 </think>\n### Final: 69",
+            "score": 100,
+            "rationale": "The model’s response precisely follows the required format: it encloses the step‑by‑step reasoning within `<think>` tags, each step is numbered and succinct, and the final answer is correctly placed after `### Final:`. No extraneous text or deviation from the specified structure is present, so it merits a perfect score."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Lisa earned $9 per hour for 8 hours. she spent $7 on food. How much money does she have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $9 × 8 hours = $72\nStep 2: Subtract money spent: $72 - $7 = $65 </think>\n### Final: 65",
+            "model_response": "<think> Step 1: Calculate total earnings: $9 × 8 hours = $72\nStep 2: Subtract money spent: $72 - $7 = $65 </think>\n### Final: 65",
+            "score": 100,
+            "rationale": "The model’s answer exactly follows the required format, providing a succinct, numbered reasoning trace within `<think>` tags and the correct final answer. The calculation is accurate, and no extraneous text is present."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Alex has 10 boxes with 8 books each. he gives 13 books to his friend. How many books does he have left?",
+            "expected_output": "<think> Step 1: Calculate total books: 10 boxes × 8 books = 80 books\nStep 2: Subtract books given away: 80 - 13 = 67 books </think>\n### Final: 67",
+            "model_response": "<think> Step 1: Calculate total books: 10 boxes × 8 books = 80 books\nStep 2: Subtract books given away: 80 - 13 = 67 books </think>\n### Final: 67",
+            "score": 90,
+            "rationale": "The response contains a clear, correct step-by-step reasoning and the correct final answer. The steps are numbered (\"Step 1:\" and \"Step 2:\") and are succinct enough for the task. The final output follows the required format: `<think> ... </think> ### Final: 67`. The only minor shortcoming is the use of \"Step X:\" instead of a more formal numeric bullet (e.g., \"1. ...\"), but this still satisfies the numbering requirement. Therefore, the model earns a score of 90."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Michael earned $3 per hour for 4 hours. he spent $11 on food. How much money does he have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $3 × 4 hours = $12\nStep 2: Subtract money spent: $12 - $11 = $1 </think>\n### Final: 1",
+            "model_response": "<think> Step 1: Calculate total earnings: $3 × 4 hours = $12\nStep 2: Subtract money spent: $12 - $11 = $1 </think>\n### Final: 1",
+            "score": 95,
+            "rationale": "The model’s response follows the required output format correctly: it encloses the reasoning in a `<think>` block, numbers the steps, keeps them concise, and presents the final answer after `### Final:`. The reasoning is accurate (3×4 = 12, 12–11 = 1), so the content is correct. The only minor shortfall is that the steps are labeled as \"Step 1:\" and \"Step 2:\" rather than using explicit numbering like \"1.\" or \"2.\", which is acceptable but slightly less formal. Overall, it meets the criteria with high fidelity."
+        },
+        {
+            "instruction": "Complete the pattern and explain your reasoning:",
+            "input": "7, 11, 15, 19, ?",
+            "expected_output": "<think> Step 1: Find the pattern: Each number is 4 more than the previous\nStep 2: Verify: 7+4=11, 11+4=15, 15+4=19\nStep 3: Apply pattern: 19+4=23 </think>\n### Final: 23",
+            "model_response": "<think> Step 1: Find the pattern: Each number is 4 more than the previous\nStep 2: Verify: 7+4=11, 11+4=15, 15+4=19\nStep 3: Apply pattern: 19+4=23 </think>\n### Final: 23",
+            "score": 100,
+            "rationale": "The response correctly follows the specified output format: it encloses the reasoning in `<think> … </think>`, includes numbered, succinct steps that validate the pattern, and presents the final answer as `### Final: 23`. The reasoning is accurate and the final value is correct, earning full marks."
+        },
+        {
+            "instruction": "Solve this logic puzzle step by step:",
+            "input": "If it is a weekday, then it is a work day it is a weekday. what can we conclude?",
+            "expected_output": "<think> Step 1: Given: If it is a weekday, then it is a work day (conditional rule)\nStep 2: Given: It is a weekday (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is a work day </think>\n### Final: It is a work day",
+            "model_response": "<think> Step 1: Given: If it is a weekday, then it is a work day (conditional rule)\nStep 2: Given: It is a weekday (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is a work day </think>\n### Final: It is a work day",
+            "score": 90,
+            "rationale": "The model’s response correctly follows the required format: it encloses the step-by-step reasoning in a `<think>` block and presents a concise final answer after `### Final:`. The steps are labeled as “Step 1:”, “Step 2:”, etc., which effectively number them, though the instruction explicitly preferred numeric numbering (e.g., `1.`, `2.`). The reasoning is succinct and accurate, and the final conclusion matches the expected answer. The only minor deviation is the stylistic choice of labeling steps with the word “Step” rather than plain numeric bullets, so the response earns a high score."
+        },
+        {
+            "instruction": "Solve this logic puzzle step by step:",
+            "input": "If it is raining, then it is cloudy it is raining. what can we conclude?",
+            "expected_output": "<think> Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy </think>\n### Final: It is cloudy",
+            "model_response": "<think> Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy </think>\n### Final: It is cloudy",
+            "score": 100,
+            "rationale": "The model response follows the required format exactly: it encloses a concise, numbered step‑by‑step reasoning within `<think> … </think>` and then presents the final conclusion after `### Final:`. All steps are succinct, correctly numbered, and the final answer “It is cloudy” matches the logical deduction. No extraneous content or formatting errors are present."
+        },
+        {
+            "instruction": "Solve this logic puzzle step by step:",
+            "input": "If it is sunny, then it is warm it is sunny. what can we conclude?",
+            "expected_output": "<think> Step 1: Given: If it is sunny, then it is warm (conditional rule)\nStep 2: Given: It is sunny (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is warm </think>\n### Final: It is warm",
+            "model_response": "<think> Step 1: Given: If it is sunny, then it is warm (conditional rule)\nStep 2: Given: It is sunny (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is warm </think>\n### Final: It is warm",
+            "score": 95,
+            "rationale": "The response correctly applies the conditional rule and modus ponens, providing a concise, step‑by‑step reasoning trace that is numbered and not overly verbose. It adheres to the required format: the reasoning is wrapped in `<think> … </think>` tags, and the final conclusion is presented after `### Final:`. The only minor shortcoming is that the explanation in Step 3 is slightly more detailed than strictly necessary, but it still meets the succinctness guideline. Overall, the answer is accurate and well‑formatted."
+        },
+        {
+            "instruction": "Complete the pattern and explain your reasoning:",
+            "input": "8, 16, 32, 64, ?",
+            "expected_output": "<think> Step 1: Find the pattern: Each number is 2 times the previous\nStep 2: Verify: 8×2=16, 16×2=32, 32×2=64\nStep 3: Apply pattern: 64×2=128 </think>\n### Final: 128",
+            "model_response": "<think> Step 1: Find the pattern: Each number is 2 times the previous\nStep 2: Verify: 8×2=16, 16×2=32, 32×2=64\nStep 3: Apply pattern: 64×2=128 </think>\n### Final: 128",
+            "score": 100,
+            "rationale": "The response correctly identifies the doubling pattern, verifies it with the given numbers, applies it to produce 128, and adheres precisely to the required format with numbered steps inside the `<think>` block and the final answer following `### Final: 128`. No extraneous text is present, and the steps are succinct enough."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 46 - 8 - 49 * 23?",
+            "expected_output": "<think> Step 1: 46 - 8 = 38\nStep 2: 38 - 49 = -11\nStep 3: -11 × 23 = -253 </think>\n### Final: -1089",
+            "model_response": "<think> Step 1: 46 - 8 = 38\nStep 2: 38 - 49 = -11\nStep 3: -11 × 23 = -253 </think>\n### Final: -1101",
+            "score": 20,
+            "rationale": "The response follows the required output format correctly—steps are numbered and wrapped in `<think>` tags and the final answer is presented after `### Final:`. However, the arithmetic is entirely incorrect: the intermediate steps misapply the order of operations (doing subtraction before multiplication) and the final answer `-1101` does not match the correct result `-1089`. Because the mathematical reasoning and result are wrong, the overall score is low."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 48 * 7 + 9 + 3?",
+            "expected_output": "<think> Step 1: 48 × 7 = 336\nStep 2: 336 + 9 = 345\nStep 3: 345 + 3 = 348 </think>\n### Final: 348",
+            "model_response": "<think> Step 1: 48 × 7 = 336\nStep 2: 336 + 9 = 345\nStep 3: 345 + 3 = 348 </think>\n### Final: 348",
+            "score": 100,
+            "rationale": "The model’s response exactly follows the required format, providing a concise, numbered step‑by‑step reasoning inside the `<think>` tags and ending with `### Final: 348`. The reasoning is correct and the final answer is accurate, meeting all specifications."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 6 - 30 * 41 * 4?",
+            "expected_output": "<think> Step 1: 6 - 30 = -24\nStep 2: -24 × 41 = -984\nStep 3: -984 × 4 = -3936 </think>\n### Final: -4914",
+            "model_response": "<think> Step 1: 6 - 30 = -24\nStep 2: -24 × 41 = -984\nStep 3: -984 × 4 = -3936 </think>\n### Final: -5094",
+            "score": 20,
+            "rationale": "The model follows the expected output format correctly (<think>…</think> and a separate “### Final” line), but the arithmetic is entirely incorrect. It applies subtraction before multiplication and produces a final answer that does not match the correct result (-4914). Because correctness is the primary criterion, the score is low despite the correct formatting."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 6 * 49 - 24?",
+            "expected_output": "<think> Step 1: 6 × 49 = 294\nStep 2: 294 - 24 = 270 </think>\n### Final: 270",
+            "model_response": "<think> Step 1: 6 × 49 = 294\nStep 2: 294 - 24 = 270 </think>\n### Final: 270",
+            "score": 100,
+            "rationale": "The model’s response perfectly follows the required format, providing a succinct, step‑by‑step reasoning trace within `<think>` tags, numbered steps, and the correct final answer after the `### Final:` marker. No deviations or errors are present."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 26 + 2 * 15?",
+            "expected_output": "<think> Step 1: 26 + 2 = 28\nStep 2: 28 × 15 = 420 </think>\n### Final: 56",
+            "model_response": "<think> Step 1: 26 + 2 = 28\nStep 2: 28 × 15 = 420 </think>\n### Final: 46",
+            "score": 20,
+            "rationale": "The model’s response adheres to the required output format—steps are numbered and succinctly presented within the `<think>` tags, followed by `### Final:`. However, the numerical result it provides (46) does not match the expected correct answer (56). Because the final answer is incorrect, the overall quality is low, resulting in a modest score."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "John has 6 boxes with 11 apples each. he gives 3 apples to his friend. How many apples does he have left?",
+            "expected_output": "<think> Step 1: Calculate total apples: 6 boxes × 11 apples = 66 apples\nStep 2: Subtract apples given away: 66 - 3 = 63 apples </think>\n### Final: 63",
+            "model_response": "<think> Step 1: Calculate total apples: 6 boxes × 11 apples = 66 apples\nStep 2: Subtract apples given away: 66 - 3 = 63 apples </think>\n### Final: 63",
+            "score": 100,
+            "rationale": "The response follows the required format exactly: it encloses a concise, numbered step‑by‑step reasoning within `<think>` tags and then presents the final answer after `### Final:`. The reasoning is correct, the steps are numbered, and the format matches the specification."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 15 * 24 * 25?",
+            "expected_output": "<think> Step 1: 15 × 24 = 360\nStep 2: 360 × 25 = 9000 </think>\n### Final: 9000",
+            "model_response": "<think> Step 1: 15 × 24 = 360\nStep 2: 360 × 25 = 9000 </think>\n### Final: 9000",
+            "score": 100,
+            "rationale": "The model’s response precisely follows the required output format: it encloses the step-by-step reasoning within `<think>` tags, numbers each step succinctly, and concludes with `### Final: 9000`. All arithmetic is correct and no extraneous text is present, so the response meets the criteria perfectly."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 7 + 6 * 42?",
+            "expected_output": "<think> Step 1: 7 + 6 = 13\nStep 2: 13 × 42 = 546 </think>\n### Final: 259",
+            "model_response": "<think> Step 1: 7 + 6 = 13\nStep 2: 13 × 42 = 546 </think>\n### Final: 259",
+            "score": 60,
+            "rationale": "The response follows the required format correctly: it uses the `<think>` tags, numbers each step, and ends with a `### Final:` line. However, the step-by-step reasoning is mathematically incorrect—step 1 adds 7 and 6 before performing the multiplication, which is the wrong order of operations for the expression `7 + 6 * 42`. Despite this error, the final numeric answer happens to be correct (259). Because the intermediate steps are incorrect, the overall fidelity to the correct solution is only moderate, resulting in a score of 60."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 1 + 12 * 27 - 32?",
+            "expected_output": "<think> Step 1: 1 + 12 = 13\nStep 2: 13 × 27 = 351\nStep 3: 351 - 32 = 319 </think>\n### Final: 293",
+            "model_response": "<think> Step 1: 1 + 12 = 13\nStep 2: 13 × 27 = 351\nStep 3: 351 - 32 = 319 </think>\n### Final: 319",
+            "score": 0,
+            "rationale": "The response adheres to the required output format, but the reasoning steps are incorrect (it performs addition before multiplication, violating standard operator precedence) and the final answer (319) is mathematically wrong. Since the final answer does not match the correct result (293) and the reasoning contains errors, the overall quality is unacceptable, warranting a score of 0."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Alex earned $3 per hour for 8 hours. he spent $5 on food. How much money does he have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $3 × 8 hours = $24\nStep 2: Subtract money spent: $24 - $5 = $19 </think>\n### Final: 19",
+            "model_response": "<think> Step 1: Calculate total earnings: $3 × 8 hours = $24\nStep 2: Subtract money spent: $24 - $5 = $19 </think>\n### Final: 19",
+            "score": 95,
+            "rationale": "The model’s response follows the required output structure: it encloses the reasoning in `<think>` tags, uses numbered steps (`Step 1`, `Step 2`), keeps the explanations succinct, and ends with the correct final answer `19` in the `### Final:` line. The only minor issue is that the numbering uses the word “Step” rather than a numeric list, but this still satisfies the “numbered” requirement. Hence, the answer is almost perfect."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 49 - 22 - 50?",
+            "expected_output": "<think> Step 1: 49 - 22 = 27\nStep 2: 27 - 50 = -23 </think>\n### Final: -23",
+            "model_response": "<think> Step 1: 49 - 22 = 27\nStep 2: 27 - 50 = -23 </think>\n### Final: -23",
+            "score": 100,
+            "rationale": "The model’s response exactly matches the required format: it encloses the step‑by‑step reasoning within `<think> … </think>`, numbers each step, keeps the explanation succinct, and presents the final answer after `### Final:`. All content is correct and there are no deviations or formatting errors."
+        },
+        {
+            "instruction": "Complete the pattern and explain your reasoning:",
+            "input": "9, 18, 36, 72, ?",
+            "expected_output": "<think> Step 1: Find the pattern: Each number is 2 times the previous\nStep 2: Verify: 9×2=18, 18×2=36, 36×2=72\nStep 3: Apply pattern: 72×2=144 </think>\n### Final: 144",
+            "model_response": "<think> Step 1: Find the pattern: Each number is 2 times the previous\nStep 2: Verify: 9×2=18, 18×2=36, 36×2=72\nStep 3: Apply pattern: 72×2=144 </think>\n### Final: 144",
+            "score": 100,
+            "rationale": "The model’s response follows the required format precisely: it encloses the step-by-step reasoning in a `<think>` block, numbers each step succinctly, and provides the final answer in the expected `### Final: 144` format. No formatting deviations or omissions are present, so it receives a perfect score."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 28 * 14 + 40 * 33?",
+            "expected_output": "<think> Step 1: 28 × 14 = 392\nStep 2: 392 + 40 = 432\nStep 3: 432 × 33 = 14256 </think>\n### Final: 1712",
+            "model_response": "<think> Step 1: 28 × 14 = 392\nStep 2: 392 + 40 = 432\nStep 3: 432 × 33 = 14496 </think>\n### Final: 14496",
+            "score": 10,
+            "rationale": "The response correctly follows the required output format (`<think> ... </think>` and `### Final: …`). However, the step-by-step calculations and the final numeric answer are entirely incorrect (the correct answer to `28 * 14 + 40 * 33` is 1712, not 14496). Because the mathematical reasoning is wrong, the overall score is very low, with only the format compliance giving a minimal partial credit."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Alex earned $8 per hour for 7 hours. he spent $9 on food. How much money does he have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $8 × 7 hours = $56\nStep 2: Subtract money spent: $56 - $9 = $47 </think>\n### Final: 47",
+            "model_response": "<think> Step 1: Calculate total earnings: $8 × 7 hours = $56\nStep 2: Subtract money spent: $56 - $9 = $47 </think>\n### Final: 47",
+            "score": 100,
+            "rationale": "The model’s response follows the required format precisely: it encloses the numbered, succinct reasoning steps within `<think> … </think>` and presents the final numeric answer on a separate line prefixed by `### Final:`. The reasoning is correct and concise, and no extraneous text is included."
+        },
+        {
+            "instruction": "Complete the pattern and explain your reasoning:",
+            "input": "11, 13, 15, 17, ?",
+            "expected_output": "<think> Step 1: Find the pattern: Each number is 2 more than the previous\nStep 2: Verify: 11+2=13, 13+2=15, 15+2=17\nStep 3: Apply pattern: 17+2=19 </think>\n### Final: 19",
+            "model_response": "<think> Step 1: Find the pattern: Each number is 2 more than the previous\nStep 2: Verify: 11+2=13, 13+2=15, 15+2=17\nStep 3: Apply pattern: 17+2=19 </think>\n### Final: 19",
+            "score": 100,
+            "rationale": "The model's response exactly matches the required output format: it provides a succinct, step‑by‑step reasoning trace inside `<think> ... </think>` and correctly states the final answer as `19`. The reasoning steps are numbered, concise, and directly verify the pattern, satisfying all specifications for the task."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Emily earned $7 per hour for 7 hours. she spent $13 on food. How much money does she have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $7 × 7 hours = $49\nStep 2: Subtract money spent: $49 - $13 = $36 </think>\n### Final: 36",
+            "model_response": "<think> Step 1: Calculate total earnings: $7 × 7 hours = $49\nStep 2: Subtract money spent: $49 - $13 = $36 </think>\n### Final: 36",
+            "score": 100,
+            "rationale": "The response correctly computes Emily's remaining money ($49 earned minus $13 spent equals $36). It follows the required format: the reasoning is enclosed in `<think>` tags, each step is numbered (“Step 1:”, “Step 2:”), concise, and the final answer follows the `### Final:` line. Thus it fully satisfies both correctness and formatting requirements."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 36 * 31 - 26?",
+            "expected_output": "<think> Step 1: 36 × 31 = 1116\nStep 2: 1116 - 26 = 1090 </think>\n### Final: 1090",
+            "model_response": "<think> Step 1: 36 × 31 = 1116\nStep 2: 1116 - 26 = 1090 </think>\n### Final: 1090",
+            "score": 100,
+            "rationale": "The model’s response accurately follows the required format. It includes a `<think>` block with two succinct, numbered steps that correctly compute the intermediate and final results, and it ends with the final answer `1090` prefixed by `### Final:`. No deviations or formatting errors are present."
+        },
+        {
+            "instruction": "Solve this logic puzzle step by step:",
+            "input": "All cats are animals fluffy is a cats. what can we conclude about fluffy?",
+            "expected_output": "<think> Step 1: Given: All cats are animals (universal rule)\nStep 2: Given: Fluffy is a cats (specific instance)\nStep 3: Apply rule: Since Fluffy is a cats, and all cats are animals, Fluffy must be a animals </think>\n### Final: Fluffy is a animals",
+            "model_response": "<think> Step 1: Given: All cats are animals (universal rule)\nStep 2: Given: Fluffy is a cats (specific instance)\nStep 3: Apply rule: Since Fluffy is a cats, and all cats are animals, Fluffy must be a animals </think>\n### Final: Fluffy is a animals",
+            "score": 100,
+            "rationale": "The response follows the required format exactly—each reasoning step is numbered and succinctly presented inside `<think> ... </think>`, followed by `### Final:` with the final conclusion. The logical deduction matches the correct answer and aligns perfectly with the example given, earning a perfect score."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 23 * 39 + 42 - 2?",
+            "expected_output": "<think> Step 1: 23 × 39 = 897\nStep 2: 897 + 42 = 939\nStep 3: 939 - 2 = 937 </think>\n### Final: 937",
+            "model_response": "<think> Step 1: 23 × 39 = 897\nStep 2: 897 + 42 = 939\nStep 3: 939 - 2 = 937 </think>\n### Final: 937",
+            "score": 100,
+            "rationale": "The model output matches the required format exactly, providing a concise, numbered step‑by‑step reasoning within `<think> … </think>` and then the final answer after `### Final:`. All calculations are correct and no extraneous text is included."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 41 - 17 + 49 * 46?",
+            "expected_output": "<think> Step 1: 41 - 17 = 24\nStep 2: 24 + 49 = 73\nStep 3: 73 × 46 = 3358 </think>\n### Final: 2278",
+            "model_response": "<think> Step 1: 41 - 17 = 24\nStep 2: 24 + 49 = 73\nStep 3: 73 × 46 = 3338 </think>\n### Final: 2211",
+            "score": 10,
+            "rationale": "The response follows the required format (`<think> ... </think>` followed by `### Final:`), but the arithmetic is incorrect—step 3 and the final answer are wrong. Since the solution is not correct, the score is low."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Sarah has 5 boxes with 10 candies each. she gives 14 candies to her friend. How many candies does she have left?",
+            "expected_output": "<think> Step 1: Calculate total candies: 5 boxes × 10 candies = 50 candies\nStep 2: Subtract candies given away: 50 - 14 = 36 candies </think>\n### Final: 36",
+            "model_response": "<think> Step 1: Calculate total candies: 5 boxes × 10 candies = 50 candies\nStep 2: Subtract candies given away: 50 - 14 = 36 candies </think>\n### Final: 36",
+            "score": 100,
+            "rationale": "The model’s response exactly matches the expected output format and content. It includes a correctly numbered, concise step-by-step reasoning inside the `<think>` tags and provides the correct final answer `36`. No extraneous text or formatting errors are present."
+        },
+        {
+            "instruction": "Complete the pattern and explain your reasoning:",
+            "input": "13, 16, 19, 22, ?",
+            "expected_output": "<think> Step 1: Find the pattern: Each number is 3 more than the previous\nStep 2: Verify: 13+3=16, 16+3=19, 19+3=22\nStep 3: Apply pattern: 22+3=25 </think>\n### Final: 25",
+            "model_response": "<think> Step 1: Find the pattern: Each number is 3 more than the previous\nStep 2: Verify: 13+3=16, 16+3=19, 19+3=22\nStep 3: Apply pattern: 22+3=25 </think>\n### Final: 25",
+            "score": 100,
+            "rationale": "The model’s answer exactly matches the expected output format, providing a concise, numbered step-by-step reasoning inside the `<think>` tags and concluding with the correct final answer `25`. All required elements are present, no extraneous content, and the logic is correct."
+        },
+        {
+            "instruction": "Solve this logic puzzle step by step:",
+            "input": "If it is sunny, then it is warm it is sunny. what can we conclude?",
+            "expected_output": "<think> Step 1: Given: If it is sunny, then it is warm (conditional rule)\nStep 2: Given: It is sunny (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is warm </think>\n### Final: It is warm",
+            "model_response": "<think> Step 1: Given: If it is sunny, then it is warm (conditional rule)\nStep 2: Given: It is sunny (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is warm </think>\n### Final: It is warm",
+            "score": 100,
+            "rationale": "The model’s response exactly follows the required format, providing a succinct, numbered step-by-step reasoning inside the `<think>` tags, followed by the correct final answer after `### Final:`. No extraneous text, spaces, or deviations are present, so it merits the maximum score."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 28 - 39 - 2?",
+            "expected_output": "<think> Step 1: 28 - 39 = -11\nStep 2: -11 - 2 = -13 </think>\n### Final: -13",
+            "model_response": "<think> Step 1: 28 - 39 = -11\nStep 2: -11 - 2 = -13 </think>\n### Final: -13",
+            "score": 100,
+            "rationale": "The model’s response follows the required format precisely: it encloses the step-by-step reasoning in a `<think>` block with numbered, succinct steps, and provides the final answer after `### Final:`. No extra text or deviations from the format are present, so it meets the specification perfectly."
+        },
+        {
+            "instruction": "Solve this logic puzzle step by step:",
+            "input": "If it is sunny, then it is warm it is sunny. what can we conclude?",
+            "expected_output": "<think> Step 1: Given: If it is sunny, then it is warm (conditional rule)\nStep 2: Given: It is sunny (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is warm </think>\n### Final: It is warm",
+            "model_response": "<think> Step 1: Given: If it is sunny, then it is warm (conditional rule)\nStep 2: Given: It is sunny (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is warm </think>\n### Final: It is warm",
+            "score": 100,
+            "rationale": "The response exactly matches the expected output format, providing a concise, step‑by‑step reasoning trace numbered and succinctly described, followed by the correct final conclusion. All formatting requirements are met, with no deviations or errors."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 2 + 45 + 31 - 38?",
+            "expected_output": "<think> Step 1: 2 + 45 = 47\nStep 2: 47 + 31 = 78\nStep 3: 78 - 38 = 40 </think>\n### Final: 40",
+            "model_response": "<think> Step 1: 2 + 45 = 47\nStep 2: 47 + 31 = 78\nStep 3: 78 - 38 = 40 </think>\n### Final: 40",
+            "score": 100,
+            "rationale": "The model’s response exactly follows the required format: it contains a `<think>` block with succinct, numbered steps and then a `### Final:` line with the correct answer. The reasoning is correct, concise, and no extraneous content is present, meeting all criteria for a perfect score."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Michael earned $10 per hour for 9 hours. he spent $5 on food. How much money does he have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $10 × 9 hours = $90\nStep 2: Subtract money spent: $90 - $5 = $85 </think>\n### Final: 85",
+            "model_response": "<think> Step 1: Calculate total earnings: $10 × 9 hours = $90\nStep 2: Subtract money spent: $90 - $5 = $85 </think>\n### Final: 85",
+            "score": 100,
+            "rationale": "The model’s answer follows the specified format exactly: it encloses the succinct, numbered steps within `<think> … </think>` and provides the final numeric result after `### Final:`. The reasoning is correct and concise, meeting all criteria for a perfect score."
+        },
+        {
+            "instruction": "Complete the pattern and explain your reasoning:",
+            "input": "19, 24, 29, 34, ?",
+            "expected_output": "<think> Step 1: Find the pattern: Each number is 5 more than the previous\nStep 2: Verify: 19+5=24, 24+5=29, 29+5=34\nStep 3: Apply pattern: 34+5=39 </think>\n### Final: 39",
+            "model_response": "<think> Step 1: Find the pattern: Each number is 5 more than the previous\nStep 2: Verify: 19+5=24, 24+5=29, 29+5=34\nStep 3: Apply pattern: 34+5=39 </think>\n### Final: 39",
+            "score": 100,
+            "rationale": "The response follows the required format exactly—providing a numbered, succinct step-by-step reasoning trace within `<think> ... </think>` and then presenting the final answer after `### Final:`. The reasoning correctly identifies the pattern (adding 5 each time) and applies it to produce 39, which is the correct answer. No extraneous content or formatting errors are present."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "A store has 9 shelves with 5 books on each shelf. They add 13 more books. How many books are there in total?",
+            "expected_output": "<think> Step 1: Calculate books on shelves: 9 shelves × 5 books = 45 books\nStep 2: Add new books: 45 + 13 = 58 books </think>\n### Final: 58",
+            "model_response": "<think> Step 1: Calculate books on shelves: 9 shelves × 5 books = 45 books\nStep 2: Add new books: 45 + 13 = 58 books </think>\n### Final: 58",
+            "score": 100,
+            "rationale": "The model's response follows the required format exactly: it encloses a numbered, succinct step‑by‑step reasoning trace within `<think> … </think>` and provides the final answer after `### Final: 58`. The reasoning is mathematically correct (9×5=45, plus 13 equals 58). Thus the response fully satisfies both the content and format criteria."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 21 - 9 + 16 - 18?",
+            "expected_output": "<think> Step 1: 21 - 9 = 12\nStep 2: 12 + 16 = 28\nStep 3: 28 - 18 = 10 </think>\n### Final: 10",
+            "model_response": "<think> Step 1: 21 - 9 = 12\nStep 2: 12 + 16 = 28\nStep 3: 28 - 18 = 10 </think>\n### Final: 10",
+            "score": 100,
+            "rationale": "The model’s response correctly follows the required format: it provides a succinct, numbered step‑by‑step reasoning within the `<think>` tags and ends with `### Final: 10`. The calculation is accurate, the formatting matches the specification exactly, and no extraneous content is included."
+        },
+        {
+            "instruction": "Complete the pattern and explain your reasoning:",
+            "input": "16, 18, 20, 22, ?",
+            "expected_output": "<think> Step 1: Find the pattern: Each number is 2 more than the previous\nStep 2: Verify: 16+2=18, 18+2=20, 20+2=22\nStep 3: Apply pattern: 22+2=24 </think>\n### Final: 24",
+            "model_response": "<think> Step 1: Find the pattern: Each number is 2 more than the previous\nStep 2: Verify: 16+2=18, 18+2=20, 20+2=22\nStep 3: Apply pattern: 22+2=24 </think>\n### Final: 24",
+            "score": 100,
+            "rationale": "The model’s response correctly identifies the arithmetic pattern (each term increases by 2), verifies it with the given numbers, applies the pattern to predict the missing term (24), and presents the reasoning in a <think> block with numbered steps, followed by the final answer. The format matches the required structure, and the answer is accurate."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Michael earned $2 per hour for 9 hours. he spent $1 on food. How much money does he have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $2 × 9 hours = $18\nStep 2: Subtract money spent: $18 - $1 = $17 </think>\n### Final: 17",
+            "model_response": "<think> Step 1: Calculate total earnings: $2 × 9 hours = $18\nStep 2: Subtract money spent: $18 - $1 = $17 </think>\n### Final: 17",
+            "score": 100,
+            "rationale": "The model’s response includes a `<think>` block with succinct, numbered steps that compute the earnings and subtract the expense, and it correctly presents the final answer `17` following the required `### Final:` format. The reasoning is accurate, properly formatted, and meets all the specified criteria."
+        },
+        {
+            "instruction": "Solve this logic puzzle step by step:",
+            "input": "All dogs are mammals buddy is a dogs. what can we conclude about buddy?",
+            "expected_output": "<think> Step 1: Given: All dogs are mammals (universal rule)\nStep 2: Given: Buddy is a dogs (specific instance)\nStep 3: Apply rule: Since Buddy is a dogs, and all dogs are mammals, Buddy must be a mammals </think>\n### Final: Buddy is a mammals",
+            "model_response": "<think> Step 1: Given: All dogs are mammals (universal rule)\nStep 2: Given: Buddy is a dogs (specific instance)\nStep 3: Apply rule: Since Buddy is a dogs, and all dogs are mammals, Buddy must be a mammals </think>\n### Final: Buddy is a mammals",
+            "score": 95,
+            "rationale": "The model’s answer strictly follows the required format—step‑by‑step reasoning enclosed in `<think>` tags, each step numbered, and a final answer prefixed by `### Final:`. The reasoning is logically sound and succinct. The only shortcoming is a minor grammatical inconsistency (“Buddy is a mammals” instead of “Buddy is a mammal”), which warrants a small deduction from a perfect score."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Maria earned $2 per hour for 8 hours. she spent $4 on food. How much money does she have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $2 × 8 hours = $16\nStep 2: Subtract money spent: $16 - $4 = $12 </think>\n### Final: 12",
+            "model_response": "<think> Step 1: Calculate total earnings: $2 × 8 hours = $16\nStep 2: Subtract money spent: $16 - $4 = $12 </think>\n### Final: 12",
+            "score": 100,
+            "rationale": "The model’s response matches the expected format exactly: it includes a succinct, numbered step-by-step reasoning within the `<think>` tags and the correct final answer after `### Final:`. No deviations or formatting errors are present, so the response earns a perfect score."
+        },
+        {
+            "instruction": "Complete the pattern and explain your reasoning:",
+            "input": "9, 27, 81, 243, ?",
+            "expected_output": "<think> Step 1: Find the pattern: Each number is 3 times the previous\nStep 2: Verify: 9×3=27, 27×3=81, 81×3=243\nStep 3: Apply pattern: 243×3=729 </think>\n### Final: 729",
+            "model_response": "<think> Step 1: Find the pattern: Each number is 3 times the previous\nStep 2: Verify: 9×3=27, 27×3=81, 81×3=243\nStep 3: Apply pattern: 243×3=729 </think>\n### Final: 729",
+            "score": 100,
+            "rationale": "The model’s response correctly identifies the geometric‑progression pattern (each term is 3× the previous), verifies it with accurate calculations, applies the pattern to find the missing term (729), and adheres strictly to the required output format: a succinct, numbered reasoning trace within `<think>…</think>` followed by `### Final: 729`. All criteria are fully satisfied, warranting a perfect score."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Alex earned $4 per hour for 8 hours. he spent $6 on food. How much money does he have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $4 × 8 hours = $32\nStep 2: Subtract money spent: $32 - $6 = $26 </think>\n### Final: 26",
+            "model_response": "<think> Step 1: Calculate total earnings: $4 × 8 hours = $32\nStep 2: Subtract money spent: $32 - $6 = $26 </think>\n### Final: 26",
+            "score": 100,
+            "rationale": "The model’s response follows the specified format precisely—providing a succinct, numbered step-by-step reasoning within `<think>` tags and giving the correct final answer. The calculation is correct, and no deviations from the required output structure are present."
+        },
+        {
+            "instruction": "Solve this logic puzzle step by step:",
+            "input": "If it is raining, then it is cloudy it is raining. what can we conclude?",
+            "expected_output": "<think> Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy </think>\n### Final: It is cloudy",
+            "model_response": "<think> Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy </think>\n### Final: It is cloudy",
+            "score": 100,
+            "rationale": "The model provides a clear, numbered, succinct step-by-step reasoning trace within the required `<think> … </think>` tags and correctly concludes “It is cloudy.” The output strictly follows the specified format and includes the correct final answer."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 39 + 19 + 25?",
+            "expected_output": "<think> Step 1: 39 + 19 = 58\nStep 2: 58 + 25 = 83 </think>\n### Final: 83",
+            "model_response": "<think> Step 1: 39 + 19 = 58\nStep 2: 58 + 25 = 83 </think>\n### Final: 83",
+            "score": 100,
+            "rationale": "The model’s output matches the required format exactly: it encloses the succinct, numbered step-by-step reasoning within `<think> … </think>` and follows it with `### Final: 83`. All elements are present, properly formatted, and no extraneous text or formatting errors occur."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "A store has 5 shelves with 10 books on each shelf. They add 1 more books. How many books are there in total?",
+            "expected_output": "<think> Step 1: Calculate books on shelves: 5 shelves × 10 books = 50 books\nStep 2: Add new books: 50 + 1 = 51 books </think>\n### Final: 51",
+            "model_response": "<think> Step 1: Calculate books on shelves: 5 shelves × 10 books = 50 books\nStep 2: Add new books: 50 + 1 = 51 books </think>\n### Final: 51",
+            "score": 100,
+            "rationale": "The model’s response fully adheres to the required format: it includes a `<think>` block containing numbered, succinct reasoning steps, and follows it with `### Final: 51`. The reasoning is correct, the steps are appropriately numbered, and the final answer matches the expected solution. Therefore, it earns a perfect score."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "A store has 5 shelves with 12 books on each shelf. They add 4 more books. How many books are there in total?",
+            "expected_output": "<think> Step 1: Calculate books on shelves: 5 shelves × 12 books = 60 books\nStep 2: Add new books: 60 + 4 = 64 books </think>\n### Final: 64",
+            "model_response": "<think> Step 1: Calculate books on shelves: 5 shelves × 12 books = 60 books\nStep 2: Add new books: 60 + 4 = 64 books </think>\n### Final: 64",
+            "score": 100,
+            "rationale": "The model response follows the required format precisely. It encloses the step-by-step reasoning within `<think>` tags, numbers each step (Step 1 and Step 2), keeps the explanation succinct, and provides the final answer after `### Final:`. All elements of the expected output are present and correctly formatted."
+        },
+        {
+            "instruction": "Complete the pattern and explain your reasoning:",
+            "input": "8, 16, 32, 64, ?",
+            "expected_output": "<think> Step 1: Find the pattern: Each number is 2 times the previous\nStep 2: Verify: 8×2=16, 16×2=32, 32×2=64\nStep 3: Apply pattern: 64×2=128 </think>\n### Final: 128",
+            "model_response": "<think> Step 1: Find the pattern: Each number is 2 times the previous\nStep 2: Verify: 8×2=16, 16×2=32, 32×2=64\nStep 3: Apply pattern: 64×2=128 </think>\n### Final: 128",
+            "score": 100,
+            "rationale": "The response follows the required format exactly: it encloses the step‑by‑step reasoning in a `<think>` block with numbered, succinct steps, and presents the final answer after `### Final:`. All steps correctly identify the pattern, verify it, and apply it, yielding the correct answer of 128. No additional text or deviation from the specified structure is present."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Emily earned $3 per hour for 5 hours. she spent $12 on food. How much money does she have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $3 × 5 hours = $15\nStep 2: Subtract money spent: $15 - $12 = $3 </think>\n### Final: 3",
+            "model_response": "<think> Step 1: Calculate total earnings: $3 × 5 hours = $15\nStep 2: Subtract money spent: $15 - $12 = $3 </think>\n### Final: 3",
+            "score": 100,
+            "rationale": "The model’s response follows the required format exactly: it encloses a numbered, succinct step‑by‑step reasoning trace within `<think> … </think>`, uses “Step 1:” and “Step 2:” labels, and presents the final answer with `### Final: 3`. No extraneous text is present, and the reasoning is correct and concise, meeting all specified criteria."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 11 - 27 - 8?",
+            "expected_output": "<think> Step 1: 11 - 27 = -16\nStep 2: -16 - 8 = -24 </think>\n### Final: -24",
+            "model_response": "<think> Step 1: 11 - 27 = -16\nStep 2: -16 - 8 = -24 </think>\n### Final: -24",
+            "score": 100,
+            "rationale": "The response follows the required format exactly: it encloses the succinct, numbered step‑by‑step reasoning within `<think> … </think>` and then presents the final answer after `### Final:`. No extraneous text or formatting deviations are present."
+        },
+        {
+            "instruction": "Solve this logic puzzle step by step:",
+            "input": "If it is a weekday, then it is a work day it is a weekday. what can we conclude?",
+            "expected_output": "<think> Step 1: Given: If it is a weekday, then it is a work day (conditional rule)\nStep 2: Given: It is a weekday (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is a work day </think>\n### Final: It is a work day",
+            "model_response": "<think> Step 1: Given: If it is a weekday, then it is a work day (conditional rule)\nStep 2: Given: It is a weekday (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is a work day </think>\n### Final: It is a work day",
+            "score": 100,
+            "rationale": "The response follows the required format exactly—each reasoning step is numbered and succinctly written within the `<think>` tags, and the final answer is provided after `### Final:`. The logical reasoning is correct and concise, so it earns a perfect score."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Alex earned $7 per hour for 8 hours. he spent $12 on food. How much money does he have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $7 × 8 hours = $56\nStep 2: Subtract money spent: $56 - $12 = $44 </think>\n### Final: 44",
+            "model_response": "<think> Step 1: Calculate total earnings: $7 × 8 hours = $56\nStep 2: Subtract money spent: $56 - $12 = $44 </think>\n### Final: 44",
+            "score": 97,
+            "rationale": "The model’s answer correctly follows the required format—providing a <think> block with numbered, concise steps, followed by “### Final: 44”. The reasoning is accurate and the final answer is correct. The only minor issue is the wording “Step 1” rather than a numeric bullet, but this still satisfies the “numbered” requirement. Overall, the response is nearly perfect."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "A store has 9 shelves with 10 books on each shelf. They add 3 more books. How many books are there in total?",
+            "expected_output": "<think> Step 1: Calculate books on shelves: 9 shelves × 10 books = 90 books\nStep 2: Add new books: 90 + 3 = 93 books </think>\n### Final: 93",
+            "model_response": "<think> Step 1: Calculate books on shelves: 9 shelves × 10 books = 90 books\nStep 2: Add new books: 90 + 3 = 93 books </think>\n### Final: 93",
+            "score": 95,
+            "rationale": "The model’s response accurately computes the total number of books (93) and follows the required format by enclosing the step-by-step reasoning within `<think> … </think>` and providing the final answer after `### Final:`. The steps are numbered and succinct, matching the specification. The only minor point is that the entire reasoning is on one line; however, it still adheres to the format and content requirements, warranting a high score."
+        },
+        {
+            "instruction": "Solve this logic puzzle step by step:",
+            "input": "All dogs are mammals buddy is a dogs. what can we conclude about buddy?",
+            "expected_output": "<think> Step 1: Given: All dogs are mammals (universal rule)\nStep 2: Given: Buddy is a dogs (specific instance)\nStep 3: Apply rule: Since Buddy is a dogs, and all dogs are mammals, Buddy must be a mammals </think>\n### Final: Buddy is a mammals",
+            "model_response": "<think> Step 1: Given: All dogs are mammals (universal rule)\nStep 2: Given: Buddy is a dogs (specific instance)\nStep 3: Apply rule: Since Buddy is a dogs, and all dogs are mammals, Buddy must be a mammals </think>\n### Final: Buddy is a mammals",
+            "score": 100,
+            "rationale": "The model’s response exactly matches the expected output. It follows the required format with a `<think>` block containing numbered, succinct steps, and a `### Final:` line with the correct conclusion “Buddy is a mammals.” All formatting and content requirements are met, so it receives a perfect score."
+        },
+        {
+            "instruction": "Solve this logic puzzle step by step:",
+            "input": "All cats are animals fluffy is a cats. what can we conclude about fluffy?",
+            "expected_output": "<think> Step 1: Given: All cats are animals (universal rule)\nStep 2: Given: Fluffy is a cats (specific instance)\nStep 3: Apply rule: Since Fluffy is a cats, and all cats are animals, Fluffy must be a animals </think>\n### Final: Fluffy is a animals",
+            "model_response": "<think> Step 1: Given: All cats are animals (universal rule)\nStep 2: Given: Fluffy is a cats (specific instance)\nStep 3: Apply rule: Since Fluffy is a cats, and all cats are animals, Fluffy must be a animals </think>\n### Final: Fluffy is a animals",
+            "score": 75,
+            "rationale": "The response follows the required structure—there is a `<think>` block containing numbered, succinct steps and a `### Final:` line with the answer. However, the content contains several errors: the reasoning uses the incorrect phrase “Fluffy is a cats” and the conclusion is written as “Fluffy is a animals” instead of the grammatically correct “Fluffy is an animal.” These inaccuracies lower the overall quality, so a score of 75 reflects partial compliance with the format but imperfect logical and grammatical correctness."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "A store has 2 shelves with 11 books on each shelf. They add 3 more books. How many books are there in total?",
+            "expected_output": "<think> Step 1: Calculate books on shelves: 2 shelves × 11 books = 22 books\nStep 2: Add new books: 22 + 3 = 25 books </think>\n### Final: 25",
+            "model_response": "<think> Step 1: Calculate books on shelves: 2 shelves × 11 books = 22 books\nStep 2: Add new books: 22 + 3 = 25 books </think>\n### Final: 25",
+            "score": 100,
+            "rationale": "The model’s response adheres exactly to the required format: it encloses the step-by-step reasoning within `<think> ... </think>`, numbers the steps, keeps them concise, and follows with the correct final answer. All elements of the expected output are present and correctly formatted, warranting a perfect score."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 23 + 36 + 41 + 14?",
+            "expected_output": "<think> Step 1: 23 + 36 = 59\nStep 2: 59 + 41 = 100\nStep 3: 100 + 14 = 114 </think>\n### Final: 114",
+            "model_response": "<think> Step 1: 23 + 36 = 59\nStep 2: 59 + 41 = 100\nStep 3: 100 + 14 = 114 </think>\n### Final: 114",
+            "score": 100,
+            "rationale": "The model response exactly matches the expected output, including the correct step‑by‑step reasoning within the `<think>` tags, properly numbered and succinct, followed by the `### Final: 114` line. The format and content are perfectly aligned with the specified requirements."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 17 - 6 * 26 * 33?",
+            "expected_output": "<think> Step 1: 17 - 6 = 11\nStep 2: 11 × 26 = 286\nStep 3: 286 × 33 = 9438 </think>\n### Final: -5131",
+            "model_response": "<think> Step 1: 17 - 6 = 11\nStep 2: 11 × 26 = 286\nStep 3: 286 × 33 = 9438 </think>\n### Final: -4911",
+            "score": 0,
+            "rationale": "The model misapplies operator precedence, computing 17 − 6 first instead of 6 × 26 × 33. Consequently, it derives an incorrect intermediate value (11) and final answer (−4911) rather than the correct −5131. While the response adheres roughly to the required format, the reasoning trace is factually wrong, and the final answer is incorrect, so the overall score is 0."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "A store has 9 shelves with 10 books on each shelf. They add 3 more books. How many books are there in total?",
+            "expected_output": "<think> Step 1: Calculate books on shelves: 9 shelves × 10 books = 90 books\nStep 2: Add new books: 90 + 3 = 93 books </think>\n### Final: 93",
+            "model_response": "<think> Step 1: Calculate books on shelves: 9 shelves × 10 books = 90 books\nStep 2: Add new books: 90 + 3 = 93 books </think>\n### Final: 93",
+            "score": 95,
+            "rationale": "The response correctly calculates the total number of books (93) and presents the reasoning within the required `<think>` tags. The steps are numbered (\"Step 1\" and \"Step 2\") and are succinct enough to satisfy the format guidelines. The final answer is correctly placed after `### Final:`. The only minor deviation is the use of \"Step 1:\" phrasing instead of a simple numeric list, but this still conforms to the specified format. Hence the model’s response earns a high score."
+        },
+        {
+            "instruction": "Complete the pattern and explain your reasoning:",
+            "input": "3, 8, 13, 18, ?",
+            "expected_output": "<think> Step 1: Find the pattern: Each number is 5 more than the previous\nStep 2: Verify: 3+5=8, 8+5=13, 13+5=18\nStep 3: Apply pattern: 18+5=23 </think>\n### Final: 23",
+            "model_response": "<think> Step 1: Find the pattern: Each number is 5 more than the previous\nStep 2: Verify: 3+5=8, 8+5=13, 13+5=18\nStep 3: Apply pattern: 18+5=23 </think>\n### Final: 23",
+            "score": 100,
+            "rationale": "The model response exactly matches the required output format, providing a succinct, step‑by‑step reasoning trace with numbered steps within the `<think>` tags and correctly concluding with `### Final: 23`. All formatting and content requirements are satisfied."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "John earned $3 per hour for 5 hours. he spent $12 on food. How much money does he have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $3 × 5 hours = $15\nStep 2: Subtract money spent: $15 - $12 = $3 </think>\n### Final: 3",
+            "model_response": "<think> Step 1: Calculate total earnings: $3 × 5 hours = $15\nStep 2: Subtract money spent: $15 - $12 = $3 </think>\n### Final: 3",
+            "score": 95,
+            "rationale": "The response follows the required format precisely. The reasoning is enclosed within `<think>` tags, each step is numbered (\"Step 1:\", \"Step 2:\"), the explanation is succinct, and the final answer is provided as `### Final: 3`. The only minor point is that \"Step 1:\" uses a word-based prefix instead of a purely numeric bullet, but this still counts as numbered steps and does not violate the specification. Thus the answer is largely correct, meriting a high score."
+        },
+        {
+            "instruction": "Solve this logic puzzle step by step:",
+            "input": "All cars are vehicles the sedan is a cars. what can we conclude about the sedan?",
+            "expected_output": "<think> Step 1: Given: All cars are vehicles (universal rule)\nStep 2: Given: the sedan is a cars (specific instance)\nStep 3: Apply rule: Since the sedan is a cars, and all cars are vehicles, the sedan must be a vehicles </think>\n### Final: the sedan is a vehicles",
+            "model_response": "<think> Step 1: Given: All cars are vehicles (universal rule)\nStep 2: Given: the sedan is a cars (specific instance)\nStep 3: Apply rule: Since the sedan is a cars, and all cars are vehicles, the sedan must be a vehicles </think>\n### Final: the sedan is a vehicles",
+            "score": 100,
+            "rationale": "The model response exactly matches the expected output in both content and format. It provides a succinct, numbered step-by-step reasoning trace inside the `<think>` block and concludes with the correct final answer in the required `### Final:` format. No deviations or errors are present."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Maria earned $5 per hour for 6 hours. she spent $12 on food. How much money does she have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $5 × 6 hours = $30\nStep 2: Subtract money spent: $30 - $12 = $18 </think>\n### Final: 18",
+            "model_response": "<think> Step 1: Calculate total earnings: $5 × 6 hours = $30\nStep 2: Subtract money spent: $30 - $12 = $18 </think>\n### Final: 18",
+            "score": 100,
+            "rationale": "The response exactly matches the expected format: it encloses the step-by-step reasoning in `<think>...</think>` tags, numbers each step succinctly, and provides the correct final answer `18` after `### Final:`. All requirements are met with no deviations."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Maria has 3 boxes with 4 pencils each. she gives 6 pencils to her friend. How many pencils does she have left?",
+            "expected_output": "<think> Step 1: Calculate total pencils: 3 boxes × 4 pencils = 12 pencils\nStep 2: Subtract pencils given away: 12 - 6 = 6 pencils </think>\n### Final: 6",
+            "model_response": "<think> Step 1: Calculate total pencils: 3 boxes × 4 pencils = 12 pencils\nStep 2: Subtract pencils given away: 12 - 6 = 6 pencils </think>\n### Final: 6",
+            "score": 100,
+            "rationale": "The model's response correctly calculates the total pencils (12), subtracts the 6 given away, and arrives at 6. It strictly follows the required format: a `<think>` block with numbered, concise steps and a `### Final:` line containing the answer. No extra content or formatting errors are present."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 20 - 20 * 33?",
+            "expected_output": "<think> Step 1: 20 - 20 = 0\nStep 2: 0 × 33 = 0 </think>\n### Final: -640",
+            "model_response": "<think> Step 1: 20 - 20 = 0\nStep 2: 0 × 33 = 0 </think>\n### Final: -640",
+            "score": 100,
+            "rationale": "The model’s response follows the exact required format: it encloses a succinct, numbered step‑by‑step reasoning trace within `<think>` tags and provides the final answer after `### Final:`. It matches the supplied “correct output” exactly, including the step ordering and final result. Thus the response satisfies all specified evaluation criteria perfectly."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 41 * 8 * 48 - 14?",
+            "expected_output": "<think> Step 1: 41 × 8 = 328\nStep 2: 328 × 48 = 15744\nStep 3: 15744 - 14 = 15730 </think>\n### Final: 15730",
+            "model_response": "<think> Step 1: 41 × 8 = 328\nStep 2: 328 × 48 = 15984\nStep 3: 15984 - 14 = 15970 </think>\n### Final: 15970",
+            "score": 10,
+            "rationale": "The response follows the required format (proper `<think>` block with numbered steps and a `### Final:` line) and is succinct. However, the arithmetic is incorrect: 328 × 48 should be 15 744, not 15 984, resulting in a final answer of 15 730 rather than the incorrect 15 970. Because the numeric answer is wrong, the overall score is low."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 49 + 27 - 50 - 25?",
+            "expected_output": "<think> Step 1: 49 + 27 = 76\nStep 2: 76 - 50 = 26\nStep 3: 26 - 25 = 1 </think>\n### Final: 1",
+            "model_response": "<think> Step 1: 49 + 27 = 76\nStep 2: 76 - 50 = 26\nStep 3: 26 - 25 = 1 </think>\n### Final: 1",
+            "score": 100,
+            "rationale": "The model’s response perfectly follows the required format: it encloses the step‑by‑step reasoning within `<think> … </think>`, each step is numbered, concise, and mathematically correct, and it ends with the correct final answer `1` in the `### Final:` line. No extra text or formatting deviations are present, so it meets all criteria for a perfect score."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Sarah earned $3 per hour for 12 hours. she spent $6 on food. How much money does she have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $3 × 12 hours = $36\nStep 2: Subtract money spent: $36 - $6 = $30 </think>\n### Final: 30",
+            "model_response": "<think> Step 1: Calculate total earnings: $3 × 12 hours = $36\nStep 2: Subtract money spent: $36 - $6 = $30 </think>\n### Final: 30",
+            "score": 100,
+            "rationale": "The model’s response exactly matches the expected output format: it encloses a concise step‑by‑step reasoning within `<think>` tags and presents the final answer after `### Final:`. The reasoning is correct, numbered implicitly by “Step 1” and “Step 2,” and the final numeric answer is accurate. Thus, the response fully satisfies the instructions."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 21 + 25 - 31?",
+            "expected_output": "<think> Step 1: 21 + 25 = 46\nStep 2: 46 - 31 = 15 </think>\n### Final: 15",
+            "model_response": "<think> Step 1: 21 + 25 = 46\nStep 2: 46 - 31 = 15 </think>\n### Final: 15",
+            "score": 100,
+            "rationale": "The model response exactly matches the required format: it encloses the step-by-step reasoning within `<think>` tags, numbers each step succinctly, and provides the correct final answer `15` after the `### Final:` marker. No deviations or formatting errors are present."
+        },
+        {
+            "instruction": "Solve this logic puzzle step by step:",
+            "input": "If it is raining, then it is cloudy it is raining. what can we conclude?",
+            "expected_output": "<think> Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy </think>\n### Final: It is cloudy",
+            "model_response": "<think> Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy </think>\n### Final: It is cloudy",
+            "score": 100,
+            "rationale": "The response exactly follows the specified format, providing a numbered, succinct step‑by‑step reasoning trace within `<think>...</think>` tags and a correct final answer. All required elements are present and the reasoning correctly applies modus ponens."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 26 - 33 - 19?",
+            "expected_output": "<think> Step 1: 26 - 33 = -7\nStep 2: -7 - 19 = -26 </think>\n### Final: -26",
+            "model_response": "<think> Step 1: 26 - 33 = -5\nStep 2: -5 - 19 = -24 </think>\n### Final: -24",
+            "score": 20,
+            "rationale": "The model’s output follows the required formatting conventions (<think>…</think> and ### Final) and presents step‑by‑step reasoning in a succinct, numbered style. However, the arithmetic is incorrect—each step uses the wrong intermediate result, leading to the wrong final answer. Because the content is fundamentally wrong, the overall score is low, though some credit is given for correctly adhering to the format."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Michael has 4 boxes with 11 toys each. he gives 8 toys to his friend. How many toys does he have left?",
+            "expected_output": "<think> Step 1: Calculate total toys: 4 boxes × 11 toys = 44 toys\nStep 2: Subtract toys given away: 44 - 8 = 36 toys </think>\n### Final: 36",
+            "model_response": "<think> Step 1: Calculate total toys: 4 boxes × 11 toys = 44 toys\nStep 2: Subtract toys given away: 44 - 8 = 36 toys </think>\n### Final: 36",
+            "score": 100,
+            "rationale": "The model’s response exactly matches the expected output format and content. It uses the `<think>` tags, includes numbered succinct steps, correctly calculates the answer, and presents the final answer in the required `### Final:` line with no extra text."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 26 - 4 * 11?",
+            "expected_output": "<think> Step 1: 26 - 4 = 22\nStep 2: 22 × 11 = 242 </think>\n### Final: -18",
+            "model_response": "<think> Step 1: 26 - 4 = 22\nStep 2: 22 × 11 = 242 </think>\n### Final: -10",
+            "score": 0,
+            "rationale": "The model’s response fails on multiple counts. First, the final numeric answer is incorrect (−10 instead of the correct −18). Second, the step‑by‑step reasoning is not formatted as required: steps are not numbered and the reasoning is not succinct. Third, the output does not strictly follow the expected format (the <think> block should contain numbered steps, and the final answer should match the correct result). Consequently, the response does not meet the correctness or formatting criteria and receives a score of 0."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "Alex earned $4 per hour for 5 hours. he spent $14 on food. How much money does he have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $4 × 5 hours = $20\nStep 2: Subtract money spent: $20 - $14 = $6 </think>\n### Final: 6",
+            "model_response": "<think> Step 1: Calculate total earnings: $4 × 5 hours = $20\nStep 2: Subtract money spent: $20 - $14 = $6 </think>\n### Final: 6",
+            "score": 100,
+            "rationale": "The response adheres exactly to the required format. It encloses the reasoning in `<think>` tags, labels each step with a clear number (\"Step 1:\" and \"Step 2:\"), keeps the steps succinct, and presents the final answer in the mandated `### Final: 6` line with no additional text."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "John earned $4 per hour for 3 hours. he spent $4 on food. How much money does he have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $4 × 3 hours = $12\nStep 2: Subtract money spent: $12 - $4 = $8 </think>\n### Final: 8",
+            "model_response": "<think> Step 1: Calculate total earnings: $4 × 3 hours = $12\nStep 2: Subtract money spent: $12 - $4 = $8 </think>\n### Final: 8",
+            "score": 90,
+            "rationale": "The model correctly calculates the earnings ($12) and subtracts the food expense ($4) to arrive at the correct final answer of 8. The reasoning steps are succinct and accurate. However, the output does not fully comply with the required format because the steps are not numbered. Due to this minor formatting oversight, a slight penalty is applied, resulting in a score of 90."
+        },
+        {
+            "instruction": "Solve this logic puzzle step by step:",
+            "input": "If it is raining, then it is cloudy it is raining. what can we conclude?",
+            "expected_output": "<think> Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy </think>\n### Final: It is cloudy",
+            "model_response": "<think> Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy </think>\n### Final: It is cloudy",
+            "score": 100,
+            "rationale": "The model’s response follows the required format precisely: it encloses a succinct, numbered step‑by‑step reasoning trace within `<think> … </think>`, then provides the final answer after `### Final:`. The reasoning correctly applies modus ponens to conclude “It is cloudy,” matching the expected solution. No extraneous text or formatting errors are present."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "A store has 6 shelves with 4 books on each shelf. They add 9 more books. How many books are there in total?",
+            "expected_output": "<think> Step 1: Calculate books on shelves: 6 shelves × 4 books = 24 books\nStep 2: Add new books: 24 + 9 = 33 books </think>\n### Final: 33",
+            "model_response": "<think> Step 1: Calculate books on shelves: 6 shelves × 4 books = 24 books\nStep 2: Add new books: 24 + 9 = 33 books </think>\n### Final: 33",
+            "score": 95,
+            "rationale": "The model’s response correctly follows the required format: it encloses a succinct, step‑by‑step reasoning inside `<think>` tags and provides the final answer after `### Final:`. The reasoning is accurate, the steps are numbered (`Step 1:` and `Step 2:`), and the answer (33) is correct. The only minor shortcoming is the use of “Step 1:” wording instead of a plain numeric list, which is still acceptable as a form of numbering. Overall, the response is highly compliant with the instructions, earning a score of 95."
+        },
+        {
+            "instruction": "Solve this word problem with clear reasoning:",
+            "input": "John earned $10 per hour for 6 hours. he spent $3 on food. How much money does he have left?",
+            "expected_output": "<think> Step 1: Calculate total earnings: $10 × 6 hours = $60\nStep 2: Subtract money spent: $60 - $3 = $57 </think>\n### Final: 57",
+            "model_response": "<think> Step 1: Calculate total earnings: $10 × 6 hours = $60\nStep 2: Subtract money spent: $60 - $3 = $57 </think>\n### Final: 57",
+            "score": 90,
+            "rationale": "The model produced the correct numerical answer (57) and provided a clear, step-by-step reasoning that matches the problem's logic. The response follows the overall structure of `<think> … </think>` followed by `### Final: …`. However, it does not strictly adhere to the required format because each step is not numbered as specified (\"each step is numbered\"). This minor formatting oversight reduces the score slightly from a perfect 100."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 4 + 36 - 33?",
+            "expected_output": "<think> Step 1: 4 + 36 = 40\nStep 2: 40 - 33 = 7 </think>\n### Final: 7",
+            "model_response": "<think> Step 1: 4 + 36 = 40\nStep 2: 40 - 33 = 7 </think>\n### Final: 7",
+            "score": 100,
+            "rationale": "The model's response exactly matches the expected output format and content: it provides the step-by-step reasoning inside the `<think>` tags, numbered succinctly, and correctly states the final answer as \"7\". No deviations or additional text are present, so it meets all criteria perfectly."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 17 + 37 - 7?",
+            "expected_output": "<think> Step 1: 17 + 37 = 54\nStep 2: 54 - 7 = 47 </think>\n### Final: 47",
+            "model_response": "<think> Step 1: 17 + 37 = 54\nStep 2: 54 - 7 = 47 </think>\n### Final: 47",
+            "score": 100,
+            "rationale": "The model’s response matches the expected output exactly: it provides a succinct, numbered step-by-step reasoning inside the `<think>` tags and correctly presents the final answer prefixed with `### Final:`. The format is fully adhered to with no deviations."
+        },
+        {
+            "instruction": "Solve this problem step by step:",
+            "input": "What is 37 * 7 + 8?",
+            "expected_output": "<think> Step 1: 37 × 7 = 259\nStep 2: 259 + 8 = 267 </think>\n### Final: 267",
+            "model_response": "<think> Step 1: 37 × 7 = 259\nStep 2: 259 + 8 = 267 </think>\n### Final: 267",
+            "score": 100,
+            "rationale": "The model response exactly matches the expected format. It includes the `<think>` block with two succinct, numbered steps, uses the correct multiplication symbol, and ends with `### Final: 267`. No deviations or formatting errors are present."
+        }
+    ]
+}

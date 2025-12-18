@@ -1,0 +1,27 @@
+
+============================================================
+Logging to file: /mnt/task_wrapper/user_output/artifacts/qwen-3-0.6B-grpo_log.txt
+============================================================
+
+
+============================================================
+GENERATING TEST DATA RESPONSES
+============================================================
+
+Analysis Summary:
+  Total entries: 100
+  Correct answers: 0/100 (0.0%)
+  Has reasoning: 0/100 (0.0%)
+  Proper format: 0/100 (0.0%)
+  Average reward: 7.385
+  Min reward: 3.077
+  Max reward: 12.754
+
+Analysis Summary:
+  Total entries: 50
+  Correct answers: 0/50 (0.0%)
+  Has reasoning: 0/50 (0.0%)
+  Proper format: 0/50 (0.0%)
+  Average reward: 7.381
+  Min reward: 3.404
+  Max reward: 12.632

@@ -1,0 +1,902 @@
+[
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "A store has 2 shelves with 9 books on each shelf. They add 3 more books. How many books are there in total?",
+        "reasoning_trace": "Step 1: Calculate books on shelves: 2 shelves × 9 books = 18 books\nStep 2: Add new books: 18 + 3 = 21 books",
+        "reasoning_steps": 2,
+        "final_answer": "21",
+        "output": "<think> Step 1: Calculate books on shelves: 2 shelves × 9 books = 18 books\nStep 2: Add new books: 18 + 3 = 21 books </think>\n### Final: 21",
+        "model_response": "<think> Step 1: Calculate books on shelves: 2 shelves × 9 books = 18 books\nStep 2: Add new books: 18 + 3 = 21 books </think>\n### Final: 21"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Emily earned $6 per hour for 3 hours. she spent $15 on food. How much money does she have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $6 × 3 hours = $18\nStep 2: Subtract money spent: $18 - $15 = $3",
+        "reasoning_steps": 2,
+        "final_answer": "3",
+        "output": "<think> Step 1: Calculate total earnings: $6 × 3 hours = $18\nStep 2: Subtract money spent: $18 - $15 = $3 </think>\n### Final: 3",
+        "model_response": "<think> Step 1: Calculate total earnings: $6 × 3 hours = $18\nStep 2: Subtract money spent: $18 - $15 = $3 </think>\n### Final: 3"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "A store has 10 shelves with 8 books on each shelf. They add 15 more books. How many books are there in total?",
+        "reasoning_trace": "Step 1: Calculate books on shelves: 10 shelves × 8 books = 80 books\nStep 2: Add new books: 80 + 15 = 95 books",
+        "reasoning_steps": 2,
+        "final_answer": "95",
+        "output": "<think> Step 1: Calculate books on shelves: 10 shelves × 8 books = 80 books\nStep 2: Add new books: 80 + 15 = 95 books </think>\n### Final: 95",
+        "model_response": "<think> Step 1: Calculate books on shelves: 10 shelves × 8 books = 80 books\nStep 2: Add new books: 80 + 15 = 95 books </think>\n### Final: 95"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "A store has 10 shelves with 11 books on each shelf. They add 11 more books. How many books are there in total?",
+        "reasoning_trace": "Step 1: Calculate books on shelves: 10 shelves × 11 books = 110 books\nStep 2: Add new books: 110 + 11 = 121 books",
+        "reasoning_steps": 2,
+        "final_answer": "121",
+        "output": "<think> Step 1: Calculate books on shelves: 10 shelves × 11 books = 110 books\nStep 2: Add new books: 110 + 11 = 121 books </think>\n### Final: 121",
+        "model_response": "<think> Step 1: Calculate books on shelves: 10 shelves × 11 books = 110 books\nStep 2: Add new books: 110 + 11 = 121 books </think>\n### Final: 121"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 32 + 3 + 11 * 19?",
+        "reasoning_trace": "Step 1: 32 + 3 = 35\nStep 2: 35 + 11 = 46\nStep 3: 46 × 19 = 874",
+        "reasoning_steps": 3,
+        "final_answer": "244",
+        "output": "<think> Step 1: 32 + 3 = 35\nStep 2: 35 + 11 = 46\nStep 3: 46 × 19 = 874 </think>\n### Final: 244",
+        "model_response": "<think> Step 1: 32 + 3 = 35\nStep 2: 35 + 11 = 46\nStep 3: 46 × 19 = 874 </think>\n### Final: 214"
+    },
+    {
+        "instruction": "Solve this logic puzzle step by step:",
+        "input": "All squares are rectangles this shape is a squares. what can we conclude about this shape?",
+        "reasoning_trace": "Step 1: Given: All squares are rectangles (universal rule)\nStep 2: Given: this shape is a squares (specific instance)\nStep 3: Apply rule: Since this shape is a squares, and all squares are rectangles, this shape must be a rectangles",
+        "reasoning_steps": 3,
+        "final_answer": "this shape is a rectangles",
+        "output": "<think> Step 1: Given: All squares are rectangles (universal rule)\nStep 2: Given: this shape is a squares (specific instance)\nStep 3: Apply rule: Since this shape is a squares, and all squares are rectangles, this shape must be a rectangles </think>\n### Final: this shape is a rectangles",
+        "model_response": "<think> Step 1: Given: All squares are rectangles (universal rule)\nStep 2: Given: this shape is a squares (specific instance)\nStep 3: Apply rule: Since this shape is a squares, and all squares are rectangles, this shape must be a rectangles </think>\n### Final: this shape is a rectangles"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 29 + 12 - 19?",
+        "reasoning_trace": "Step 1: 29 + 12 = 41\nStep 2: 41 - 19 = 22",
+        "reasoning_steps": 2,
+        "final_answer": "22",
+        "output": "<think> Step 1: 29 + 12 = 41\nStep 2: 41 - 19 = 22 </think>\n### Final: 22",
+        "model_response": "<think> Step 1: 29 + 12 = 41\nStep 2: 41 - 19 = 22 </think>\n### Final: 22"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Sarah has 7 boxes with 3 toys each. she gives 15 toys to her friend. How many toys does she have left?",
+        "reasoning_trace": "Step 1: Calculate total toys: 7 boxes × 3 toys = 21 toys\nStep 2: Subtract toys given away: 21 - 15 = 6 toys",
+        "reasoning_steps": 2,
+        "final_answer": "6",
+        "output": "<think> Step 1: Calculate total toys: 7 boxes × 3 toys = 21 toys\nStep 2: Subtract toys given away: 21 - 15 = 6 toys </think>\n### Final: 6",
+        "model_response": "<think> Step 1: Calculate total toys: 7 boxes × 3 toys = 21 toys\nStep 2: Subtract toys given away: 21 - 15 = 6 toys </think>\n### Final: 6"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "A store has 8 shelves with 8 books on each shelf. They add 14 more books. How many books are there in total?",
+        "reasoning_trace": "Step 1: Calculate books on shelves: 8 shelves × 8 books = 64 books\nStep 2: Add new books: 64 + 14 = 78 books",
+        "reasoning_steps": 2,
+        "final_answer": "78",
+        "output": "<think> Step 1: Calculate books on shelves: 8 shelves × 8 books = 64 books\nStep 2: Add new books: 64 + 14 = 78 books </think>\n### Final: 78",
+        "model_response": "<think> Step 1: Calculate books on shelves: 8 shelves × 8 books = 64 books\nStep 2: Add new books: 64 + 14 = 78 books </think>\n### Final: 78"
+    },
+    {
+        "instruction": "Solve this logic puzzle step by step:",
+        "input": "All dogs are mammals buddy is a dogs. what can we conclude about buddy?",
+        "reasoning_trace": "Step 1: Given: All dogs are mammals (universal rule)\nStep 2: Given: Buddy is a dogs (specific instance)\nStep 3: Apply rule: Since Buddy is a dogs, and all dogs are mammals, Buddy must be a mammals",
+        "reasoning_steps": 3,
+        "final_answer": "Buddy is a mammals",
+        "output": "<think> Step 1: Given: All dogs are mammals (universal rule)\nStep 2: Given: Buddy is a dogs (specific instance)\nStep 3: Apply rule: Since Buddy is a dogs, and all dogs are mammals, Buddy must be a mammals </think>\n### Final: Buddy is a mammals",
+        "model_response": "<think> Step 1: Given: All dogs are mammals (universal rule)\nStep 2: Given: Buddy is a dogs (specific instance)\nStep 3: Apply rule: Since Buddy is a dogs, and all dogs are mammals, Buddy must be a mammals </think>\n### Final: Buddy is a mammals"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Maria earned $10 per hour for 7 hours. she spent $10 on food. How much money does she have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $10 × 7 hours = $70\nStep 2: Subtract money spent: $70 - $10 = $60",
+        "reasoning_steps": 2,
+        "final_answer": "60",
+        "output": "<think> Step 1: Calculate total earnings: $10 × 7 hours = $70\nStep 2: Subtract money spent: $70 - $10 = $60 </think>\n### Final: 60",
+        "model_response": "<think> Step 1: Calculate total earnings: $10 × 7 hours = $70\nStep 2: Subtract money spent: $70 - $10 = $60 </think>\n### Final: 60"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Michael earned $5 per hour for 4 hours. he spent $9 on food. How much money does he have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $5 × 4 hours = $20\nStep 2: Subtract money spent: $20 - $9 = $11",
+        "reasoning_steps": 2,
+        "final_answer": "11",
+        "output": "<think> Step 1: Calculate total earnings: $5 × 4 hours = $20\nStep 2: Subtract money spent: $20 - $9 = $11 </think>\n### Final: 11",
+        "model_response": "<think> Step 1: Calculate total earnings: $5 × 4 hours = $20\nStep 2: Subtract money spent: $20 - $9 = $11 </think>\n### Final: 11"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Maria has 6 boxes with 5 cookies each. she gives 7 cookies to her friend. How many cookies does she have left?",
+        "reasoning_trace": "Step 1: Calculate total cookies: 6 boxes × 5 cookies = 30 cookies\nStep 2: Subtract cookies given away: 30 - 7 = 23 cookies",
+        "reasoning_steps": 2,
+        "final_answer": "23",
+        "output": "<think> Step 1: Calculate total cookies: 6 boxes × 5 cookies = 30 cookies\nStep 2: Subtract cookies given away: 30 - 7 = 23 cookies </think>\n### Final: 23",
+        "model_response": "<think> Step 1: Calculate total cookies: 6 boxes × 5 cookies = 30 cookies\nStep 2: Subtract cookies given away: 30 - 7 = 23 cookies </think>\n### Final: 23"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Emily earned $10 per hour for 3 hours. she spent $11 on food. How much money does she have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $10 × 3 hours = $30\nStep 2: Subtract money spent: $30 - $11 = $19",
+        "reasoning_steps": 2,
+        "final_answer": "19",
+        "output": "<think> Step 1: Calculate total earnings: $10 × 3 hours = $30\nStep 2: Subtract money spent: $30 - $11 = $19 </think>\n### Final: 19",
+        "model_response": "<think> Step 1: Calculate total earnings: $10 × 3 hours = $30\nStep 2: Subtract money spent: $30 - $11 = $19 </think>\n### Final: 19"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 6 + 42 - 24 - 17?",
+        "reasoning_trace": "Step 1: 6 + 42 = 48\nStep 2: 48 - 24 = 24\nStep 3: 24 - 17 = 7",
+        "reasoning_steps": 3,
+        "final_answer": "7",
+        "output": "<think> Step 1: 6 + 42 = 48\nStep 2: 48 - 24 = 24\nStep 3: 24 - 17 = 7 </think>\n### Final: 7",
+        "model_response": "<think> Step 1: 6 + 42 = 48\nStep 2: 48 - 24 = 24\nStep 3: 24 - 17 = 7 </think>\n### Final: 7"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 14 - 44 + 27?",
+        "reasoning_trace": "Step 1: 14 - 44 = -30\nStep 2: -30 + 27 = -3",
+        "reasoning_steps": 2,
+        "final_answer": "-3",
+        "output": "<think> Step 1: 14 - 44 = -30\nStep 2: -30 + 27 = -3 </think>\n### Final: -3",
+        "model_response": "<think> Step 1: 14 - 44 = -30\nStep 2: -30 + 27 = -3 </think>\n### Final: -3"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Maria earned $9 per hour for 6 hours. she spent $14 on food. How much money does she have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $9 × 6 hours = $54\nStep 2: Subtract money spent: $54 - $14 = $40",
+        "reasoning_steps": 2,
+        "final_answer": "40",
+        "output": "<think> Step 1: Calculate total earnings: $9 × 6 hours = $54\nStep 2: Subtract money spent: $54 - $14 = $40 </think>\n### Final: 40",
+        "model_response": "<think> Step 1: Calculate total earnings: $9 × 6 hours = $54\nStep 2: Subtract money spent: $54 - $14 = $40 </think>\n### Final: 40"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 4 + 36 + 50 - 21?",
+        "reasoning_trace": "Step 1: 4 + 36 = 40\nStep 2: 40 + 50 = 90\nStep 3: 90 - 21 = 69",
+        "reasoning_steps": 3,
+        "final_answer": "69",
+        "output": "<think> Step 1: 4 + 36 = 40\nStep 2: 40 + 50 = 90\nStep 3: 90 - 21 = 69 </think>\n### Final: 69",
+        "model_response": "<think> Step 1: 4 + 36 = 40\nStep 2: 40 + 50 = 90\nStep 3: 90 - 21 = 69 </think>\n### Final: 69"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Lisa earned $9 per hour for 8 hours. she spent $7 on food. How much money does she have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $9 × 8 hours = $72\nStep 2: Subtract money spent: $72 - $7 = $65",
+        "reasoning_steps": 2,
+        "final_answer": "65",
+        "output": "<think> Step 1: Calculate total earnings: $9 × 8 hours = $72\nStep 2: Subtract money spent: $72 - $7 = $65 </think>\n### Final: 65",
+        "model_response": "<think> Step 1: Calculate total earnings: $9 × 8 hours = $72\nStep 2: Subtract money spent: $72 - $7 = $65 </think>\n### Final: 65"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Alex has 10 boxes with 8 books each. he gives 13 books to his friend. How many books does he have left?",
+        "reasoning_trace": "Step 1: Calculate total books: 10 boxes × 8 books = 80 books\nStep 2: Subtract books given away: 80 - 13 = 67 books",
+        "reasoning_steps": 2,
+        "final_answer": "67",
+        "output": "<think> Step 1: Calculate total books: 10 boxes × 8 books = 80 books\nStep 2: Subtract books given away: 80 - 13 = 67 books </think>\n### Final: 67",
+        "model_response": "<think> Step 1: Calculate total books: 10 boxes × 8 books = 80 books\nStep 2: Subtract books given away: 80 - 13 = 67 books </think>\n### Final: 67"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Michael earned $3 per hour for 4 hours. he spent $11 on food. How much money does he have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $3 × 4 hours = $12\nStep 2: Subtract money spent: $12 - $11 = $1",
+        "reasoning_steps": 2,
+        "final_answer": "1",
+        "output": "<think> Step 1: Calculate total earnings: $3 × 4 hours = $12\nStep 2: Subtract money spent: $12 - $11 = $1 </think>\n### Final: 1",
+        "model_response": "<think> Step 1: Calculate total earnings: $3 × 4 hours = $12\nStep 2: Subtract money spent: $12 - $11 = $1 </think>\n### Final: 1"
+    },
+    {
+        "instruction": "Complete the pattern and explain your reasoning:",
+        "input": "7, 11, 15, 19, ?",
+        "reasoning_trace": "Step 1: Find the pattern: Each number is 4 more than the previous\nStep 2: Verify: 7+4=11, 11+4=15, 15+4=19\nStep 3: Apply pattern: 19+4=23",
+        "reasoning_steps": 3,
+        "final_answer": "23",
+        "output": "<think> Step 1: Find the pattern: Each number is 4 more than the previous\nStep 2: Verify: 7+4=11, 11+4=15, 15+4=19\nStep 3: Apply pattern: 19+4=23 </think>\n### Final: 23",
+        "model_response": "<think> Step 1: Find the pattern: Each number is 4 more than the previous\nStep 2: Verify: 7+4=11, 11+4=15, 15+4=19\nStep 3: Apply pattern: 19+4=23 </think>\n### Final: 23"
+    },
+    {
+        "instruction": "Solve this logic puzzle step by step:",
+        "input": "If it is a weekday, then it is a work day it is a weekday. what can we conclude?",
+        "reasoning_trace": "Step 1: Given: If it is a weekday, then it is a work day (conditional rule)\nStep 2: Given: It is a weekday (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is a work day",
+        "reasoning_steps": 3,
+        "final_answer": "It is a work day",
+        "output": "<think> Step 1: Given: If it is a weekday, then it is a work day (conditional rule)\nStep 2: Given: It is a weekday (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is a work day </think>\n### Final: It is a work day",
+        "model_response": "<think> Step 1: Given: If it is a weekday, then it is a work day (conditional rule)\nStep 2: Given: It is a weekday (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is a work day </think>\n### Final: It is a work day"
+    },
+    {
+        "instruction": "Solve this logic puzzle step by step:",
+        "input": "If it is raining, then it is cloudy it is raining. what can we conclude?",
+        "reasoning_trace": "Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy",
+        "reasoning_steps": 3,
+        "final_answer": "It is cloudy",
+        "output": "<think> Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy </think>\n### Final: It is cloudy",
+        "model_response": "<think> Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy </think>\n### Final: It is cloudy"
+    },
+    {
+        "instruction": "Solve this logic puzzle step by step:",
+        "input": "If it is sunny, then it is warm it is sunny. what can we conclude?",
+        "reasoning_trace": "Step 1: Given: If it is sunny, then it is warm (conditional rule)\nStep 2: Given: It is sunny (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is warm",
+        "reasoning_steps": 3,
+        "final_answer": "It is warm",
+        "output": "<think> Step 1: Given: If it is sunny, then it is warm (conditional rule)\nStep 2: Given: It is sunny (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is warm </think>\n### Final: It is warm",
+        "model_response": "<think> Step 1: Given: If it is sunny, then it is warm (conditional rule)\nStep 2: Given: It is sunny (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is warm </think>\n### Final: It is warm"
+    },
+    {
+        "instruction": "Complete the pattern and explain your reasoning:",
+        "input": "8, 16, 32, 64, ?",
+        "reasoning_trace": "Step 1: Find the pattern: Each number is 2 times the previous\nStep 2: Verify: 8×2=16, 16×2=32, 32×2=64\nStep 3: Apply pattern: 64×2=128",
+        "reasoning_steps": 3,
+        "final_answer": "128",
+        "output": "<think> Step 1: Find the pattern: Each number is 2 times the previous\nStep 2: Verify: 8×2=16, 16×2=32, 32×2=64\nStep 3: Apply pattern: 64×2=128 </think>\n### Final: 128",
+        "model_response": "<think> Step 1: Find the pattern: Each number is 2 times the previous\nStep 2: Verify: 8×2=16, 16×2=32, 32×2=64\nStep 3: Apply pattern: 64×2=128 </think>\n### Final: 128"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 46 - 8 - 49 * 23?",
+        "reasoning_trace": "Step 1: 46 - 8 = 38\nStep 2: 38 - 49 = -11\nStep 3: -11 × 23 = -253",
+        "reasoning_steps": 3,
+        "final_answer": "-1089",
+        "output": "<think> Step 1: 46 - 8 = 38\nStep 2: 38 - 49 = -11\nStep 3: -11 × 23 = -253 </think>\n### Final: -1089",
+        "model_response": "<think> Step 1: 46 - 8 = 38\nStep 2: 38 - 49 = -151\nStep 3: -151 × 23 = -3473 </think>\n### Final: -1077"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 48 * 7 + 9 + 3?",
+        "reasoning_trace": "Step 1: 48 × 7 = 336\nStep 2: 336 + 9 = 345\nStep 3: 345 + 3 = 348",
+        "reasoning_steps": 3,
+        "final_answer": "348",
+        "output": "<think> Step 1: 48 × 7 = 336\nStep 2: 336 + 9 = 345\nStep 3: 345 + 3 = 348 </think>\n### Final: 348",
+        "model_response": "<think> Step 1: 48 × 7 = 336\nStep 2: 336 + 9 = 345\nStep 3: 345 + 3 = 348 </think>\n### Final: 348"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 6 - 30 * 41 * 4?",
+        "reasoning_trace": "Step 1: 6 - 30 = -24\nStep 2: -24 × 41 = -984\nStep 3: -984 × 4 = -3936",
+        "reasoning_steps": 3,
+        "final_answer": "-4914",
+        "output": "<think> Step 1: 6 - 30 = -24\nStep 2: -24 × 41 = -984\nStep 3: -984 × 4 = -3936 </think>\n### Final: -4914",
+        "model_response": "<think> Step 1: 6 - 30 = -24\nStep 2: -24 × 41 = -984\nStep 3: -984 × 4 = -3936 </think>\n### Final: -5346"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 6 * 49 - 24?",
+        "reasoning_trace": "Step 1: 6 × 49 = 294\nStep 2: 294 - 24 = 270",
+        "reasoning_steps": 2,
+        "final_answer": "270",
+        "output": "<think> Step 1: 6 × 49 = 294\nStep 2: 294 - 24 = 270 </think>\n### Final: 270",
+        "model_response": "<think> Step 1: 6 × 49 = 294\nStep 2: 294 - 24 = 270 </think>\n### Final: 270"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 26 + 2 * 15?",
+        "reasoning_trace": "Step 1: 26 + 2 = 28\nStep 2: 28 × 15 = 420",
+        "reasoning_steps": 2,
+        "final_answer": "56",
+        "output": "<think> Step 1: 26 + 2 = 28\nStep 2: 28 × 15 = 420 </think>\n### Final: 56",
+        "model_response": "<think> Step 1: 26 + 2 = 28\nStep 2: 28 × 15 = 420 </think>\n### Final: 44"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "John has 6 boxes with 11 apples each. he gives 3 apples to his friend. How many apples does he have left?",
+        "reasoning_trace": "Step 1: Calculate total apples: 6 boxes × 11 apples = 66 apples\nStep 2: Subtract apples given away: 66 - 3 = 63 apples",
+        "reasoning_steps": 2,
+        "final_answer": "63",
+        "output": "<think> Step 1: Calculate total apples: 6 boxes × 11 apples = 66 apples\nStep 2: Subtract apples given away: 66 - 3 = 63 apples </think>\n### Final: 63",
+        "model_response": "<think> Step 1: Calculate total apples: 6 boxes × 11 apples = 66 apples\nStep 2: Subtract apples given away: 66 - 3 = 63 apples </think>\n### Final: 63"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 15 * 24 * 25?",
+        "reasoning_trace": "Step 1: 15 × 24 = 360\nStep 2: 360 × 25 = 9000",
+        "reasoning_steps": 2,
+        "final_answer": "9000",
+        "output": "<think> Step 1: 15 × 24 = 360\nStep 2: 360 × 25 = 9000 </think>\n### Final: 9000",
+        "model_response": "<think> Step 1: 15 × 24 = 360\nStep 2: 360 × 25 = 8500 </think>\n### Final: 8500"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 7 + 6 * 42?",
+        "reasoning_trace": "Step 1: 7 + 6 = 13\nStep 2: 13 × 42 = 546",
+        "reasoning_steps": 2,
+        "final_answer": "259",
+        "output": "<think> Step 1: 7 + 6 = 13\nStep 2: 13 × 42 = 546 </think>\n### Final: 259",
+        "model_response": "<think> Step 1: 7 + 6 = 13\nStep 2: 13 × 42 = 546 </think>\n### Final: 259"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 1 + 12 * 27 - 32?",
+        "reasoning_trace": "Step 1: 1 + 12 = 13\nStep 2: 13 × 27 = 351\nStep 3: 351 - 32 = 319",
+        "reasoning_steps": 3,
+        "final_answer": "293",
+        "output": "<think> Step 1: 1 + 12 = 13\nStep 2: 13 × 27 = 351\nStep 3: 351 - 32 = 319 </think>\n### Final: 293",
+        "model_response": "<think> Step 1: 1 + 12 = 13\nStep 2: 13 × 27 = 351\nStep 3: 351 - 32 = 319 </think>\n### Final: 319"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Alex earned $3 per hour for 8 hours. he spent $5 on food. How much money does he have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $3 × 8 hours = $24\nStep 2: Subtract money spent: $24 - $5 = $19",
+        "reasoning_steps": 2,
+        "final_answer": "19",
+        "output": "<think> Step 1: Calculate total earnings: $3 × 8 hours = $24\nStep 2: Subtract money spent: $24 - $5 = $19 </think>\n### Final: 19",
+        "model_response": "<think> Step 1: Calculate total earnings: $3 × 8 hours = $24\nStep 2: Subtract money spent: $24 - $5 = $19 </think>\n### Final: 19"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 49 - 22 - 50?",
+        "reasoning_trace": "Step 1: 49 - 22 = 27\nStep 2: 27 - 50 = -23",
+        "reasoning_steps": 2,
+        "final_answer": "-23",
+        "output": "<think> Step 1: 49 - 22 = 27\nStep 2: 27 - 50 = -23 </think>\n### Final: -23",
+        "model_response": "<think> Step 1: 49 - 22 = 27\nStep 2: 27 - 50 = -27 </think>\n### Final: -27"
+    },
+    {
+        "instruction": "Complete the pattern and explain your reasoning:",
+        "input": "9, 18, 36, 72, ?",
+        "reasoning_trace": "Step 1: Find the pattern: Each number is 2 times the previous\nStep 2: Verify: 9×2=18, 18×2=36, 36×2=72\nStep 3: Apply pattern: 72×2=144",
+        "reasoning_steps": 3,
+        "final_answer": "144",
+        "output": "<think> Step 1: Find the pattern: Each number is 2 times the previous\nStep 2: Verify: 9×2=18, 18×2=36, 36×2=72\nStep 3: Apply pattern: 72×2=144 </think>\n### Final: 144",
+        "model_response": "<think> Step 1: Find the pattern: Each number is 2 times the previous\nStep 2: Verify: 9×2=18, 18×2=36, 36×2=72\nStep 3: Apply pattern: 72×2=144 </think>\n### Final: 144"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 28 * 14 + 40 * 33?",
+        "reasoning_trace": "Step 1: 28 × 14 = 392\nStep 2: 392 + 40 = 432\nStep 3: 432 × 33 = 14256",
+        "reasoning_steps": 3,
+        "final_answer": "1712",
+        "output": "<think> Step 1: 28 × 14 = 392\nStep 2: 392 + 40 = 432\nStep 3: 432 × 33 = 14256 </think>\n### Final: 1712",
+        "model_response": "<think> Step 1: 28 × 14 = 392\nStep 2: 392 + 40 = 432\nStep 3: 432 × 33 = 14256 </think>\n### Final: 14256"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Alex earned $8 per hour for 7 hours. he spent $9 on food. How much money does he have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $8 × 7 hours = $56\nStep 2: Subtract money spent: $56 - $9 = $47",
+        "reasoning_steps": 2,
+        "final_answer": "47",
+        "output": "<think> Step 1: Calculate total earnings: $8 × 7 hours = $56\nStep 2: Subtract money spent: $56 - $9 = $47 </think>\n### Final: 47",
+        "model_response": "<think> Step 1: Calculate total earnings: $8 × 7 hours = $56\nStep 2: Subtract money spent: $56 - $9 = $47 </think>\n### Final: 47"
+    },
+    {
+        "instruction": "Complete the pattern and explain your reasoning:",
+        "input": "11, 13, 15, 17, ?",
+        "reasoning_trace": "Step 1: Find the pattern: Each number is 2 more than the previous\nStep 2: Verify: 11+2=13, 13+2=15, 15+2=17\nStep 3: Apply pattern: 17+2=19",
+        "reasoning_steps": 3,
+        "final_answer": "19",
+        "output": "<think> Step 1: Find the pattern: Each number is 2 more than the previous\nStep 2: Verify: 11+2=13, 13+2=15, 15+2=17\nStep 3: Apply pattern: 17+2=19 </think>\n### Final: 19",
+        "model_response": "<think> Step 1: Find the pattern: Each number is 2 more than the previous\nStep 2: Verify: 11+2=13, 13+2=15, 15+2=17\nStep 3: Apply pattern: 17+2=19 </think>\n### Final: 19"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Emily earned $7 per hour for 7 hours. she spent $13 on food. How much money does she have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $7 × 7 hours = $49\nStep 2: Subtract money spent: $49 - $13 = $36",
+        "reasoning_steps": 2,
+        "final_answer": "36",
+        "output": "<think> Step 1: Calculate total earnings: $7 × 7 hours = $49\nStep 2: Subtract money spent: $49 - $13 = $36 </think>\n### Final: 36",
+        "model_response": "<think> Step 1: Calculate total earnings: $7 × 7 hours = $49\nStep 2: Subtract money spent: $49 - $13 = $36 </think>\n### Final: 36"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 36 * 31 - 26?",
+        "reasoning_trace": "Step 1: 36 × 31 = 1116\nStep 2: 1116 - 26 = 1090",
+        "reasoning_steps": 2,
+        "final_answer": "1090",
+        "output": "<think> Step 1: 36 × 31 = 1116\nStep 2: 1116 - 26 = 1090 </think>\n### Final: 1090",
+        "model_response": "<think> Step 1: 36 × 31 = 1116\nStep 2: 1116 - 26 = 1090 </think>\n### Final: 1090"
+    },
+    {
+        "instruction": "Solve this logic puzzle step by step:",
+        "input": "All cats are animals fluffy is a cats. what can we conclude about fluffy?",
+        "reasoning_trace": "Step 1: Given: All cats are animals (universal rule)\nStep 2: Given: Fluffy is a cats (specific instance)\nStep 3: Apply rule: Since Fluffy is a cats, and all cats are animals, Fluffy must be a animals",
+        "reasoning_steps": 3,
+        "final_answer": "Fluffy is a animals",
+        "output": "<think> Step 1: Given: All cats are animals (universal rule)\nStep 2: Given: Fluffy is a cats (specific instance)\nStep 3: Apply rule: Since Fluffy is a cats, and all cats are animals, Fluffy must be a animals </think>\n### Final: Fluffy is a animals",
+        "model_response": "<think> Step 1: Given: All cats are animals (universal rule)\nStep 2: Given: Fluffy is a cats (specific instance)\nStep 3: Apply rule: Since Fluffy is a cats, and all cats are animals, Fluffy must be a animals </think>\n### Final: Fluffy is a animals"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 23 * 39 + 42 - 2?",
+        "reasoning_trace": "Step 1: 23 × 39 = 897\nStep 2: 897 + 42 = 939\nStep 3: 939 - 2 = 937",
+        "reasoning_steps": 3,
+        "final_answer": "937",
+        "output": "<think> Step 1: 23 × 39 = 897\nStep 2: 897 + 42 = 939\nStep 3: 939 - 2 = 937 </think>\n### Final: 937",
+        "model_response": "<think> Step 1: 23 × 39 = 897\nStep 2: 897 + 42 = 939\nStep 3: 939 - 2 = 937 </think>\n### Final: 937"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 41 - 17 + 49 * 46?",
+        "reasoning_trace": "Step 1: 41 - 17 = 24\nStep 2: 24 + 49 = 73\nStep 3: 73 × 46 = 3358",
+        "reasoning_steps": 3,
+        "final_answer": "2278",
+        "output": "<think> Step 1: 41 - 17 = 24\nStep 2: 24 + 49 = 73\nStep 3: 73 × 46 = 3358 </think>\n### Final: 2278",
+        "model_response": "<think> Step 1: 41 - 17 = 24\nStep 2: 24 + 49 = 73\nStep 3: 73 × 46 = 3338 </think>\n### Final: 2178"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Sarah has 5 boxes with 10 candies each. she gives 14 candies to her friend. How many candies does she have left?",
+        "reasoning_trace": "Step 1: Calculate total candies: 5 boxes × 10 candies = 50 candies\nStep 2: Subtract candies given away: 50 - 14 = 36 candies",
+        "reasoning_steps": 2,
+        "final_answer": "36",
+        "output": "<think> Step 1: Calculate total candies: 5 boxes × 10 candies = 50 candies\nStep 2: Subtract candies given away: 50 - 14 = 36 candies </think>\n### Final: 36",
+        "model_response": "<think> Step 1: Calculate total candies: 5 boxes × 10 candies = 50 candies\nStep 2: Subtract candies given away: 50 - 14 = 36 candies </think>\n### Final: 36"
+    },
+    {
+        "instruction": "Complete the pattern and explain your reasoning:",
+        "input": "13, 16, 19, 22, ?",
+        "reasoning_trace": "Step 1: Find the pattern: Each number is 3 more than the previous\nStep 2: Verify: 13+3=16, 16+3=19, 19+3=22\nStep 3: Apply pattern: 22+3=25",
+        "reasoning_steps": 3,
+        "final_answer": "25",
+        "output": "<think> Step 1: Find the pattern: Each number is 3 more than the previous\nStep 2: Verify: 13+3=16, 16+3=19, 19+3=22\nStep 3: Apply pattern: 22+3=25 </think>\n### Final: 25",
+        "model_response": "<think> Step 1: Find the pattern: Each number is 3 more than the previous\nStep 2: Verify: 13+3=16, 16+3=19, 19+3=22\nStep 3: Apply pattern: 22+3=25 </think>\n### Final: 25"
+    },
+    {
+        "instruction": "Solve this logic puzzle step by step:",
+        "input": "If it is sunny, then it is warm it is sunny. what can we conclude?",
+        "reasoning_trace": "Step 1: Given: If it is sunny, then it is warm (conditional rule)\nStep 2: Given: It is sunny (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is warm",
+        "reasoning_steps": 3,
+        "final_answer": "It is warm",
+        "output": "<think> Step 1: Given: If it is sunny, then it is warm (conditional rule)\nStep 2: Given: It is sunny (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is warm </think>\n### Final: It is warm",
+        "model_response": "<think> Step 1: Given: If it is sunny, then it is warm (conditional rule)\nStep 2: Given: It is sunny (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is warm </think>\n### Final: It is warm"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 28 - 39 - 2?",
+        "reasoning_trace": "Step 1: 28 - 39 = -11\nStep 2: -11 - 2 = -13",
+        "reasoning_steps": 2,
+        "final_answer": "-13",
+        "output": "<think> Step 1: 28 - 39 = -11\nStep 2: -11 - 2 = -13 </think>\n### Final: -13",
+        "model_response": "<think> Step 1: 28 - 39 = -11\nStep 2: -11 - 2 = -13 </think>\n### Final: -13"
+    },
+    {
+        "instruction": "Solve this logic puzzle step by step:",
+        "input": "If it is sunny, then it is warm it is sunny. what can we conclude?",
+        "reasoning_trace": "Step 1: Given: If it is sunny, then it is warm (conditional rule)\nStep 2: Given: It is sunny (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is warm",
+        "reasoning_steps": 3,
+        "final_answer": "It is warm",
+        "output": "<think> Step 1: Given: If it is sunny, then it is warm (conditional rule)\nStep 2: Given: It is sunny (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is warm </think>\n### Final: It is warm",
+        "model_response": "<think> Step 1: Given: If it is sunny, then it is warm (conditional rule)\nStep 2: Given: It is sunny (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is warm </think>\n### Final: It is warm"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 2 + 45 + 31 - 38?",
+        "reasoning_trace": "Step 1: 2 + 45 = 47\nStep 2: 47 + 31 = 78\nStep 3: 78 - 38 = 40",
+        "reasoning_steps": 3,
+        "final_answer": "40",
+        "output": "<think> Step 1: 2 + 45 = 47\nStep 2: 47 + 31 = 78\nStep 3: 78 - 38 = 40 </think>\n### Final: 40",
+        "model_response": "<think> Step 1: 2 + 45 = 47\nStep 2: 47 + 31 = 78\nStep 3: 78 - 38 = 40 </think>\n### Final: 40"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Michael earned $10 per hour for 9 hours. he spent $5 on food. How much money does he have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $10 × 9 hours = $90\nStep 2: Subtract money spent: $90 - $5 = $85",
+        "reasoning_steps": 2,
+        "final_answer": "85",
+        "output": "<think> Step 1: Calculate total earnings: $10 × 9 hours = $90\nStep 2: Subtract money spent: $90 - $5 = $85 </think>\n### Final: 85",
+        "model_response": "<think> Step 1: Calculate total earnings: $10 × 9 hours = $90\nStep 2: Subtract money spent: $90 - $5 = $85 </think>\n### Final: 85"
+    },
+    {
+        "instruction": "Complete the pattern and explain your reasoning:",
+        "input": "19, 24, 29, 34, ?",
+        "reasoning_trace": "Step 1: Find the pattern: Each number is 5 more than the previous\nStep 2: Verify: 19+5=24, 24+5=29, 29+5=34\nStep 3: Apply pattern: 34+5=39",
+        "reasoning_steps": 3,
+        "final_answer": "39",
+        "output": "<think> Step 1: Find the pattern: Each number is 5 more than the previous\nStep 2: Verify: 19+5=24, 24+5=29, 29+5=34\nStep 3: Apply pattern: 34+5=39 </think>\n### Final: 39",
+        "model_response": "<think> Step 1: Find the pattern: Each number is 5 more than the previous\nStep 2: Verify: 19+5=24, 24+5=29, 29+5=34\nStep 3: Apply pattern: 34+5=39 </think>\n### Final: 39"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "A store has 9 shelves with 5 books on each shelf. They add 13 more books. How many books are there in total?",
+        "reasoning_trace": "Step 1: Calculate books on shelves: 9 shelves × 5 books = 45 books\nStep 2: Add new books: 45 + 13 = 58 books",
+        "reasoning_steps": 2,
+        "final_answer": "58",
+        "output": "<think> Step 1: Calculate books on shelves: 9 shelves × 5 books = 45 books\nStep 2: Add new books: 45 + 13 = 58 books </think>\n### Final: 58",
+        "model_response": "<think> Step 1: Calculate books on shelves: 9 shelves × 5 books = 45 books\nStep 2: Add new books: 45 + 13 = 58 books </think>\n### Final: 58"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 21 - 9 + 16 - 18?",
+        "reasoning_trace": "Step 1: 21 - 9 = 12\nStep 2: 12 + 16 = 28\nStep 3: 28 - 18 = 10",
+        "reasoning_steps": 3,
+        "final_answer": "10",
+        "output": "<think> Step 1: 21 - 9 = 12\nStep 2: 12 + 16 = 28\nStep 3: 28 - 18 = 10 </think>\n### Final: 10",
+        "model_response": "<think> Step 1: 21 - 9 = 12\nStep 2: 12 + 16 = 28\nStep 3: 28 - 18 = 10 </think>\n### Final: 10"
+    },
+    {
+        "instruction": "Complete the pattern and explain your reasoning:",
+        "input": "16, 18, 20, 22, ?",
+        "reasoning_trace": "Step 1: Find the pattern: Each number is 2 more than the previous\nStep 2: Verify: 16+2=18, 18+2=20, 20+2=22\nStep 3: Apply pattern: 22+2=24",
+        "reasoning_steps": 3,
+        "final_answer": "24",
+        "output": "<think> Step 1: Find the pattern: Each number is 2 more than the previous\nStep 2: Verify: 16+2=18, 18+2=20, 20+2=22\nStep 3: Apply pattern: 22+2=24 </think>\n### Final: 24",
+        "model_response": "<think> Step 1: Find the pattern: Each number is 2 more than the previous\nStep 2: Verify: 16+2=18, 18+2=20, 20+2=22\nStep 3: Apply pattern: 22+2=24 </think>\n### Final: 24"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Michael earned $2 per hour for 9 hours. he spent $1 on food. How much money does he have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $2 × 9 hours = $18\nStep 2: Subtract money spent: $18 - $1 = $17",
+        "reasoning_steps": 2,
+        "final_answer": "17",
+        "output": "<think> Step 1: Calculate total earnings: $2 × 9 hours = $18\nStep 2: Subtract money spent: $18 - $1 = $17 </think>\n### Final: 17",
+        "model_response": "<think> Step 1: Calculate total earnings: $2 × 9 hours = $18\nStep 2: Subtract money spent: $18 - $1 = $17 </think>\n### Final: 17"
+    },
+    {
+        "instruction": "Solve this logic puzzle step by step:",
+        "input": "All dogs are mammals buddy is a dogs. what can we conclude about buddy?",
+        "reasoning_trace": "Step 1: Given: All dogs are mammals (universal rule)\nStep 2: Given: Buddy is a dogs (specific instance)\nStep 3: Apply rule: Since Buddy is a dogs, and all dogs are mammals, Buddy must be a mammals",
+        "reasoning_steps": 3,
+        "final_answer": "Buddy is a mammals",
+        "output": "<think> Step 1: Given: All dogs are mammals (universal rule)\nStep 2: Given: Buddy is a dogs (specific instance)\nStep 3: Apply rule: Since Buddy is a dogs, and all dogs are mammals, Buddy must be a mammals </think>\n### Final: Buddy is a mammals",
+        "model_response": "<think> Step 1: Given: All dogs are mammals (universal rule)\nStep 2: Given: Buddy is a dogs (specific instance)\nStep 3: Apply rule: Since Buddy is a dogs, and all dogs are mammals, Buddy must be a mammals </think>\n### Final: Buddy is a mammals"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Maria earned $2 per hour for 8 hours. she spent $4 on food. How much money does she have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $2 × 8 hours = $16\nStep 2: Subtract money spent: $16 - $4 = $12",
+        "reasoning_steps": 2,
+        "final_answer": "12",
+        "output": "<think> Step 1: Calculate total earnings: $2 × 8 hours = $16\nStep 2: Subtract money spent: $16 - $4 = $12 </think>\n### Final: 12",
+        "model_response": "<think> Step 1: Calculate total earnings: $2 × 8 hours = $16\nStep 2: Subtract money spent: $16 - $4 = $12 </think>\n### Final: 12"
+    },
+    {
+        "instruction": "Complete the pattern and explain your reasoning:",
+        "input": "9, 27, 81, 243, ?",
+        "reasoning_trace": "Step 1: Find the pattern: Each number is 3 times the previous\nStep 2: Verify: 9×3=27, 27×3=81, 81×3=243\nStep 3: Apply pattern: 243×3=729",
+        "reasoning_steps": 3,
+        "final_answer": "729",
+        "output": "<think> Step 1: Find the pattern: Each number is 3 times the previous\nStep 2: Verify: 9×3=27, 27×3=81, 81×3=243\nStep 3: Apply pattern: 243×3=729 </think>\n### Final: 729",
+        "model_response": "<think> Step 1: Find the pattern: Each number is 3 times the previous\nStep 2: Verify: 9×3=27, 27×3=81, 81×3=243\nStep 3: Apply pattern: 243×3=729 </think>\n### Final: 729"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Alex earned $4 per hour for 8 hours. he spent $6 on food. How much money does he have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $4 × 8 hours = $32\nStep 2: Subtract money spent: $32 - $6 = $26",
+        "reasoning_steps": 2,
+        "final_answer": "26",
+        "output": "<think> Step 1: Calculate total earnings: $4 × 8 hours = $32\nStep 2: Subtract money spent: $32 - $6 = $26 </think>\n### Final: 26",
+        "model_response": "<think> Step 1: Calculate total earnings: $4 × 8 hours = $32\nStep 2: Subtract money spent: $32 - $6 = $26 </think>\n### Final: 26"
+    },
+    {
+        "instruction": "Solve this logic puzzle step by step:",
+        "input": "If it is raining, then it is cloudy it is raining. what can we conclude?",
+        "reasoning_trace": "Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy",
+        "reasoning_steps": 3,
+        "final_answer": "It is cloudy",
+        "output": "<think> Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy </think>\n### Final: It is cloudy",
+        "model_response": "<think> Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy </think>\n### Final: It is cloudy"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 39 + 19 + 25?",
+        "reasoning_trace": "Step 1: 39 + 19 = 58\nStep 2: 58 + 25 = 83",
+        "reasoning_steps": 2,
+        "final_answer": "83",
+        "output": "<think> Step 1: 39 + 19 = 58\nStep 2: 58 + 25 = 83 </think>\n### Final: 83",
+        "model_response": "<think> Step 1: 39 + 19 = 58\nStep 2: 58 + 25 = 83 </think>\n### Final: 83"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "A store has 5 shelves with 10 books on each shelf. They add 1 more books. How many books are there in total?",
+        "reasoning_trace": "Step 1: Calculate books on shelves: 5 shelves × 10 books = 50 books\nStep 2: Add new books: 50 + 1 = 51 books",
+        "reasoning_steps": 2,
+        "final_answer": "51",
+        "output": "<think> Step 1: Calculate books on shelves: 5 shelves × 10 books = 50 books\nStep 2: Add new books: 50 + 1 = 51 books </think>\n### Final: 51",
+        "model_response": "<think> Step 1: Calculate books on shelves: 5 shelves × 10 books = 50 books\nStep 2: Add new books: 50 + 1 = 51 books </think>\n### Final: 51"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "A store has 5 shelves with 12 books on each shelf. They add 4 more books. How many books are there in total?",
+        "reasoning_trace": "Step 1: Calculate books on shelves: 5 shelves × 12 books = 60 books\nStep 2: Add new books: 60 + 4 = 64 books",
+        "reasoning_steps": 2,
+        "final_answer": "64",
+        "output": "<think> Step 1: Calculate books on shelves: 5 shelves × 12 books = 60 books\nStep 2: Add new books: 60 + 4 = 64 books </think>\n### Final: 64",
+        "model_response": "<think> Step 1: Calculate books on shelves: 5 shelves × 12 books = 60 books\nStep 2: Add new books: 60 + 4 = 64 books </think>\n### Final: 64"
+    },
+    {
+        "instruction": "Complete the pattern and explain your reasoning:",
+        "input": "8, 16, 32, 64, ?",
+        "reasoning_trace": "Step 1: Find the pattern: Each number is 2 times the previous\nStep 2: Verify: 8×2=16, 16×2=32, 32×2=64\nStep 3: Apply pattern: 64×2=128",
+        "reasoning_steps": 3,
+        "final_answer": "128",
+        "output": "<think> Step 1: Find the pattern: Each number is 2 times the previous\nStep 2: Verify: 8×2=16, 16×2=32, 32×2=64\nStep 3: Apply pattern: 64×2=128 </think>\n### Final: 128",
+        "model_response": "<think> Step 1: Find the pattern: Each number is 2 times the previous\nStep 2: Verify: 8×2=16, 16×2=32, 32×2=64\nStep 3: Apply pattern: 64×2=128 </think>\n### Final: 128"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Emily earned $3 per hour for 5 hours. she spent $12 on food. How much money does she have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $3 × 5 hours = $15\nStep 2: Subtract money spent: $15 - $12 = $3",
+        "reasoning_steps": 2,
+        "final_answer": "3",
+        "output": "<think> Step 1: Calculate total earnings: $3 × 5 hours = $15\nStep 2: Subtract money spent: $15 - $12 = $3 </think>\n### Final: 3",
+        "model_response": "<think> Step 1: Calculate total earnings: $3 × 5 hours = $15\nStep 2: Subtract money spent: $15 - $12 = $3 </think>\n### Final: 3"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 11 - 27 - 8?",
+        "reasoning_trace": "Step 1: 11 - 27 = -16\nStep 2: -16 - 8 = -24",
+        "reasoning_steps": 2,
+        "final_answer": "-24",
+        "output": "<think> Step 1: 11 - 27 = -16\nStep 2: -16 - 8 = -24 </think>\n### Final: -24",
+        "model_response": "<think> Step 1: 11 - 27 = -16\nStep 2: -16 - 8 = -24 </think>\n### Final: -24"
+    },
+    {
+        "instruction": "Solve this logic puzzle step by step:",
+        "input": "If it is a weekday, then it is a work day it is a weekday. what can we conclude?",
+        "reasoning_trace": "Step 1: Given: If it is a weekday, then it is a work day (conditional rule)\nStep 2: Given: It is a weekday (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is a work day",
+        "reasoning_steps": 3,
+        "final_answer": "It is a work day",
+        "output": "<think> Step 1: Given: If it is a weekday, then it is a work day (conditional rule)\nStep 2: Given: It is a weekday (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is a work day </think>\n### Final: It is a work day",
+        "model_response": "<think> Step 1: Given: If it is a weekday, then it is a work day (conditional rule)\nStep 2: Given: It is a weekday (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is a work day </think>\n### Final: It is a work day"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Alex earned $7 per hour for 8 hours. he spent $12 on food. How much money does he have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $7 × 8 hours = $56\nStep 2: Subtract money spent: $56 - $12 = $44",
+        "reasoning_steps": 2,
+        "final_answer": "44",
+        "output": "<think> Step 1: Calculate total earnings: $7 × 8 hours = $56\nStep 2: Subtract money spent: $56 - $12 = $44 </think>\n### Final: 44",
+        "model_response": "<think> Step 1: Calculate total earnings: $7 × 8 hours = $56\nStep 2: Subtract money spent: $56 - $12 = $44 </think>\n### Final: 44"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "A store has 9 shelves with 10 books on each shelf. They add 3 more books. How many books are there in total?",
+        "reasoning_trace": "Step 1: Calculate books on shelves: 9 shelves × 10 books = 90 books\nStep 2: Add new books: 90 + 3 = 93 books",
+        "reasoning_steps": 2,
+        "final_answer": "93",
+        "output": "<think> Step 1: Calculate books on shelves: 9 shelves × 10 books = 90 books\nStep 2: Add new books: 90 + 3 = 93 books </think>\n### Final: 93",
+        "model_response": "<think> Step 1: Calculate books on shelves: 9 shelves × 10 books = 90 books\nStep 2: Add new books: 90 + 3 = 93 books </think>\n### Final: 93"
+    },
+    {
+        "instruction": "Solve this logic puzzle step by step:",
+        "input": "All dogs are mammals buddy is a dogs. what can we conclude about buddy?",
+        "reasoning_trace": "Step 1: Given: All dogs are mammals (universal rule)\nStep 2: Given: Buddy is a dogs (specific instance)\nStep 3: Apply rule: Since Buddy is a dogs, and all dogs are mammals, Buddy must be a mammals",
+        "reasoning_steps": 3,
+        "final_answer": "Buddy is a mammals",
+        "output": "<think> Step 1: Given: All dogs are mammals (universal rule)\nStep 2: Given: Buddy is a dogs (specific instance)\nStep 3: Apply rule: Since Buddy is a dogs, and all dogs are mammals, Buddy must be a mammals </think>\n### Final: Buddy is a mammals",
+        "model_response": "<think> Step 1: Given: All dogs are mammals (universal rule)\nStep 2: Given: Buddy is a dogs (specific instance)\nStep 3: Apply rule: Since Buddy is a dogs, and all dogs are mammals, Buddy must be a mammals </think>\n### Final: Buddy is a mammals"
+    },
+    {
+        "instruction": "Solve this logic puzzle step by step:",
+        "input": "All cats are animals fluffy is a cats. what can we conclude about fluffy?",
+        "reasoning_trace": "Step 1: Given: All cats are animals (universal rule)\nStep 2: Given: Fluffy is a cats (specific instance)\nStep 3: Apply rule: Since Fluffy is a cats, and all cats are animals, Fluffy must be a animals",
+        "reasoning_steps": 3,
+        "final_answer": "Fluffy is a animals",
+        "output": "<think> Step 1: Given: All cats are animals (universal rule)\nStep 2: Given: Fluffy is a cats (specific instance)\nStep 3: Apply rule: Since Fluffy is a cats, and all cats are animals, Fluffy must be a animals </think>\n### Final: Fluffy is a animals",
+        "model_response": "<think> Step 1: Given: All cats are animals (universal rule)\nStep 2: Given: Fluffy is a cats (specific instance)\nStep 3: Apply rule: Since Fluffy is a cats, and all cats are animals, Fluffy must be a animals </think>\n### Final: Fluffy is a animals"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "A store has 2 shelves with 11 books on each shelf. They add 3 more books. How many books are there in total?",
+        "reasoning_trace": "Step 1: Calculate books on shelves: 2 shelves × 11 books = 22 books\nStep 2: Add new books: 22 + 3 = 25 books",
+        "reasoning_steps": 2,
+        "final_answer": "25",
+        "output": "<think> Step 1: Calculate books on shelves: 2 shelves × 11 books = 22 books\nStep 2: Add new books: 22 + 3 = 25 books </think>\n### Final: 25",
+        "model_response": "<think> Step 1: Calculate books on shelves: 2 shelves × 11 books = 22 books\nStep 2: Add new books: 22 + 3 = 25 books </think>\n### Final: 25"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 23 + 36 + 41 + 14?",
+        "reasoning_trace": "Step 1: 23 + 36 = 59\nStep 2: 59 + 41 = 100\nStep 3: 100 + 14 = 114",
+        "reasoning_steps": 3,
+        "final_answer": "114",
+        "output": "<think> Step 1: 23 + 36 = 59\nStep 2: 59 + 41 = 100\nStep 3: 100 + 14 = 114 </think>\n### Final: 114",
+        "model_response": "<think> Step 1: 23 + 36 = 59\nStep 2: 59 + 41 = 100\nStep 3: 100 + 14 = 114 </think>\n### Final: 114"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 17 - 6 * 26 * 33?",
+        "reasoning_trace": "Step 1: 17 - 6 = 11\nStep 2: 11 × 26 = 286\nStep 3: 286 × 33 = 9438",
+        "reasoning_steps": 3,
+        "final_answer": "-5131",
+        "output": "<think> Step 1: 17 - 6 = 11\nStep 2: 11 × 26 = 286\nStep 3: 286 × 33 = 9438 </think>\n### Final: -5131",
+        "model_response": "<think> Step 1: 17 - 6 = 11\nStep 2: 11 × 26 = 286\nStep 3: 286 × 33 = 9078 </think>\n### Final: -4919"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "A store has 9 shelves with 10 books on each shelf. They add 3 more books. How many books are there in total?",
+        "reasoning_trace": "Step 1: Calculate books on shelves: 9 shelves × 10 books = 90 books\nStep 2: Add new books: 90 + 3 = 93 books",
+        "reasoning_steps": 2,
+        "final_answer": "93",
+        "output": "<think> Step 1: Calculate books on shelves: 9 shelves × 10 books = 90 books\nStep 2: Add new books: 90 + 3 = 93 books </think>\n### Final: 93",
+        "model_response": "<think> Step 1: Calculate books on shelves: 9 shelves × 10 books = 90 books\nStep 2: Add new books: 90 + 3 = 93 books </think>\n### Final: 93"
+    },
+    {
+        "instruction": "Complete the pattern and explain your reasoning:",
+        "input": "3, 8, 13, 18, ?",
+        "reasoning_trace": "Step 1: Find the pattern: Each number is 5 more than the previous\nStep 2: Verify: 3+5=8, 8+5=13, 13+5=18\nStep 3: Apply pattern: 18+5=23",
+        "reasoning_steps": 3,
+        "final_answer": "23",
+        "output": "<think> Step 1: Find the pattern: Each number is 5 more than the previous\nStep 2: Verify: 3+5=8, 8+5=13, 13+5=18\nStep 3: Apply pattern: 18+5=23 </think>\n### Final: 23",
+        "model_response": "<think> Step 1: Find the pattern: Each number is 5 more than the previous\nStep 2: Verify: 3+5=8, 8+5=13, 13+5=18\nStep 3: Apply pattern: 18+5=23 </think>\n### Final: 23"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "John earned $3 per hour for 5 hours. he spent $12 on food. How much money does he have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $3 × 5 hours = $15\nStep 2: Subtract money spent: $15 - $12 = $3",
+        "reasoning_steps": 2,
+        "final_answer": "3",
+        "output": "<think> Step 1: Calculate total earnings: $3 × 5 hours = $15\nStep 2: Subtract money spent: $15 - $12 = $3 </think>\n### Final: 3",
+        "model_response": "<think> Step 1: Calculate total earnings: $3 × 5 hours = $15\nStep 2: Subtract money spent: $15 - $12 = $3 </think>\n### Final: 3"
+    },
+    {
+        "instruction": "Solve this logic puzzle step by step:",
+        "input": "All cars are vehicles the sedan is a cars. what can we conclude about the sedan?",
+        "reasoning_trace": "Step 1: Given: All cars are vehicles (universal rule)\nStep 2: Given: the sedan is a cars (specific instance)\nStep 3: Apply rule: Since the sedan is a cars, and all cars are vehicles, the sedan must be a vehicles",
+        "reasoning_steps": 3,
+        "final_answer": "the sedan is a vehicles",
+        "output": "<think> Step 1: Given: All cars are vehicles (universal rule)\nStep 2: Given: the sedan is a cars (specific instance)\nStep 3: Apply rule: Since the sedan is a cars, and all cars are vehicles, the sedan must be a vehicles </think>\n### Final: the sedan is a vehicles",
+        "model_response": "<think> Step 1: Given: All cars are vehicles (universal rule)\nStep 2: Given: the sedan is a cars (specific instance)\nStep 3: Apply rule: Since the sedan is a cars, and all cars are vehicles, the sedan must be a vehicles </think>\n### Final: the sedan is a vehicles"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Maria earned $5 per hour for 6 hours. she spent $12 on food. How much money does she have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $5 × 6 hours = $30\nStep 2: Subtract money spent: $30 - $12 = $18",
+        "reasoning_steps": 2,
+        "final_answer": "18",
+        "output": "<think> Step 1: Calculate total earnings: $5 × 6 hours = $30\nStep 2: Subtract money spent: $30 - $12 = $18 </think>\n### Final: 18",
+        "model_response": "<think> Step 1: Calculate total earnings: $5 × 6 hours = $30\nStep 2: Subtract money spent: $30 - $12 = $18 </think>\n### Final: 18"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Maria has 3 boxes with 4 pencils each. she gives 6 pencils to her friend. How many pencils does she have left?",
+        "reasoning_trace": "Step 1: Calculate total pencils: 3 boxes × 4 pencils = 12 pencils\nStep 2: Subtract pencils given away: 12 - 6 = 6 pencils",
+        "reasoning_steps": 2,
+        "final_answer": "6",
+        "output": "<think> Step 1: Calculate total pencils: 3 boxes × 4 pencils = 12 pencils\nStep 2: Subtract pencils given away: 12 - 6 = 6 pencils </think>\n### Final: 6",
+        "model_response": "<think> Step 1: Calculate total pencils: 3 boxes × 4 pencils = 12 pencils\nStep 2: Subtract pencils given away: 12 - 6 = 6 pencils </think>\n### Final: 6"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 20 - 20 * 33?",
+        "reasoning_trace": "Step 1: 20 - 20 = 0\nStep 2: 0 × 33 = 0",
+        "reasoning_steps": 2,
+        "final_answer": "-640",
+        "output": "<think> Step 1: 20 - 20 = 0\nStep 2: 0 × 33 = 0 </think>\n### Final: -640",
+        "model_response": "<think> Step 1: 20 - 20 = 0\nStep 2: 0 × 33 = 0 </think>\n### Final: -640"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 41 * 8 * 48 - 14?",
+        "reasoning_trace": "Step 1: 41 × 8 = 328\nStep 2: 328 × 48 = 15744\nStep 3: 15744 - 14 = 15730",
+        "reasoning_steps": 3,
+        "final_answer": "15730",
+        "output": "<think> Step 1: 41 × 8 = 328\nStep 2: 328 × 48 = 15744\nStep 3: 15744 - 14 = 15730 </think>\n### Final: 15730",
+        "model_response": "<think> Step 1: 41 × 8 = 328\nStep 2: 328 × 48 = 15744\nStep 3: 15744 - 14 = 15730 </think>\n### Final: 15730"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 49 + 27 - 50 - 25?",
+        "reasoning_trace": "Step 1: 49 + 27 = 76\nStep 2: 76 - 50 = 26\nStep 3: 26 - 25 = 1",
+        "reasoning_steps": 3,
+        "final_answer": "1",
+        "output": "<think> Step 1: 49 + 27 = 76\nStep 2: 76 - 50 = 26\nStep 3: 26 - 25 = 1 </think>\n### Final: 1",
+        "model_response": "<think> Step 1: 49 + 27 = 76\nStep 2: 76 - 50 = 26\nStep 3: 26 - 25 = 1 </think>\n### Final: 1"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Sarah earned $3 per hour for 12 hours. she spent $6 on food. How much money does she have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $3 × 12 hours = $36\nStep 2: Subtract money spent: $36 - $6 = $30",
+        "reasoning_steps": 2,
+        "final_answer": "30",
+        "output": "<think> Step 1: Calculate total earnings: $3 × 12 hours = $36\nStep 2: Subtract money spent: $36 - $6 = $30 </think>\n### Final: 30",
+        "model_response": "<think> Step 1: Calculate total earnings: $3 × 12 hours = $36\nStep 2: Subtract money spent: $36 - $6 = $30 </think>\n### Final: 30"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 21 + 25 - 31?",
+        "reasoning_trace": "Step 1: 21 + 25 = 46\nStep 2: 46 - 31 = 15",
+        "reasoning_steps": 2,
+        "final_answer": "15",
+        "output": "<think> Step 1: 21 + 25 = 46\nStep 2: 46 - 31 = 15 </think>\n### Final: 15",
+        "model_response": "<think> Step 1: 21 + 25 = 46\nStep 2: 46 - 31 = 115 </think>\n### Final: 115"
+    },
+    {
+        "instruction": "Solve this logic puzzle step by step:",
+        "input": "If it is raining, then it is cloudy it is raining. what can we conclude?",
+        "reasoning_trace": "Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy",
+        "reasoning_steps": 3,
+        "final_answer": "It is cloudy",
+        "output": "<think> Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy </think>\n### Final: It is cloudy",
+        "model_response": "<think> Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy </think>\n### Final: It is cloudy"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 26 - 33 - 19?",
+        "reasoning_trace": "Step 1: 26 - 33 = -7\nStep 2: -7 - 19 = -26",
+        "reasoning_steps": 2,
+        "final_answer": "-26",
+        "output": "<think> Step 1: 26 - 33 = -7\nStep 2: -7 - 19 = -26 </think>\n### Final: -26",
+        "model_response": "<think> Step 1: 26 - 33 = -7\nStep 2: -7 - 19 = -26 </think>\n### Final: -26"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Michael has 4 boxes with 11 toys each. he gives 8 toys to his friend. How many toys does he have left?",
+        "reasoning_trace": "Step 1: Calculate total toys: 4 boxes × 11 toys = 44 toys\nStep 2: Subtract toys given away: 44 - 8 = 36 toys",
+        "reasoning_steps": 2,
+        "final_answer": "36",
+        "output": "<think> Step 1: Calculate total toys: 4 boxes × 11 toys = 44 toys\nStep 2: Subtract toys given away: 44 - 8 = 36 toys </think>\n### Final: 36",
+        "model_response": "<think> Step 1: Calculate total toys: 4 boxes × 11 toys = 44 toys\nStep 2: Subtract toys given away: 44 - 8 = 36 toys </think>\n### Final: 36"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 26 - 4 * 11?",
+        "reasoning_trace": "Step 1: 26 - 4 = 22\nStep 2: 22 × 11 = 242",
+        "reasoning_steps": 2,
+        "final_answer": "-18",
+        "output": "<think> Step 1: 26 - 4 = 22\nStep 2: 22 × 11 = 242 </think>\n### Final: -18",
+        "model_response": "<think> Step 1: 26 - 4 = 22\nStep 2: 22 × 11 = 242 </think>\n### Final: -34"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "Alex earned $4 per hour for 5 hours. he spent $14 on food. How much money does he have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $4 × 5 hours = $20\nStep 2: Subtract money spent: $20 - $14 = $6",
+        "reasoning_steps": 2,
+        "final_answer": "6",
+        "output": "<think> Step 1: Calculate total earnings: $4 × 5 hours = $20\nStep 2: Subtract money spent: $20 - $14 = $6 </think>\n### Final: 6",
+        "model_response": "<think> Step 1: Calculate total earnings: $4 × 5 hours = $20\nStep 2: Subtract money spent: $20 - $14 = $6 </think>\n### Final: 6"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "John earned $4 per hour for 3 hours. he spent $4 on food. How much money does he have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $4 × 3 hours = $12\nStep 2: Subtract money spent: $12 - $4 = $8",
+        "reasoning_steps": 2,
+        "final_answer": "8",
+        "output": "<think> Step 1: Calculate total earnings: $4 × 3 hours = $12\nStep 2: Subtract money spent: $12 - $4 = $8 </think>\n### Final: 8",
+        "model_response": "<think> Step 1: Calculate total earnings: $4 × 3 hours = $12\nStep 2: Subtract money spent: $12 - $4 = $8 </think>\n### Final: 8"
+    },
+    {
+        "instruction": "Solve this logic puzzle step by step:",
+        "input": "If it is raining, then it is cloudy it is raining. what can we conclude?",
+        "reasoning_trace": "Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy",
+        "reasoning_steps": 3,
+        "final_answer": "It is cloudy",
+        "output": "<think> Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy </think>\n### Final: It is cloudy",
+        "model_response": "<think> Step 1: Given: If it is raining, then it is cloudy (conditional rule)\nStep 2: Given: It is raining (antecedent is true)\nStep 3: Apply modus ponens: Since the condition is met, we conclude it is cloudy </think>\n### Final: It is cloudy"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "A store has 6 shelves with 4 books on each shelf. They add 9 more books. How many books are there in total?",
+        "reasoning_trace": "Step 1: Calculate books on shelves: 6 shelves × 4 books = 24 books\nStep 2: Add new books: 24 + 9 = 33 books",
+        "reasoning_steps": 2,
+        "final_answer": "33",
+        "output": "<think> Step 1: Calculate books on shelves: 6 shelves × 4 books = 24 books\nStep 2: Add new books: 24 + 9 = 33 books </think>\n### Final: 33",
+        "model_response": "<think> Step 1: Calculate books on shelves: 6 shelves × 4 books = 24 books\nStep 2: Add new books: 24 + 9 = 33 books </think>\n### Final: 33"
+    },
+    {
+        "instruction": "Solve this word problem with clear reasoning:",
+        "input": "John earned $10 per hour for 6 hours. he spent $3 on food. How much money does he have left?",
+        "reasoning_trace": "Step 1: Calculate total earnings: $10 × 6 hours = $60\nStep 2: Subtract money spent: $60 - $3 = $57",
+        "reasoning_steps": 2,
+        "final_answer": "57",
+        "output": "<think> Step 1: Calculate total earnings: $10 × 6 hours = $60\nStep 2: Subtract money spent: $60 - $3 = $57 </think>\n### Final: 57",
+        "model_response": "<think> Step 1: Calculate total earnings: $10 × 6 hours = $60\nStep 2: Subtract money spent: $60 - $3 = $57 </think>\n### Final: 57"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 4 + 36 - 33?",
+        "reasoning_trace": "Step 1: 4 + 36 = 40\nStep 2: 40 - 33 = 7",
+        "reasoning_steps": 2,
+        "final_answer": "7",
+        "output": "<think> Step 1: 4 + 36 = 40\nStep 2: 40 - 33 = 7 </think>\n### Final: 7",
+        "model_response": "<think> Step 1: 4 + 36 = 40\nStep 2: 40 - 33 = 7 </think>\n### Final: 7"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 17 + 37 - 7?",
+        "reasoning_trace": "Step 1: 17 + 37 = 54\nStep 2: 54 - 7 = 47",
+        "reasoning_steps": 2,
+        "final_answer": "47",
+        "output": "<think> Step 1: 17 + 37 = 54\nStep 2: 54 - 7 = 47 </think>\n### Final: 47",
+        "model_response": "<think> Step 1: 17 + 37 = 54\nStep 2: 54 - 7 = 47 </think>\n### Final: 47"
+    },
+    {
+        "instruction": "Solve this problem step by step:",
+        "input": "What is 37 * 7 + 8?",
+        "reasoning_trace": "Step 1: 37 × 7 = 259\nStep 2: 259 + 8 = 267",
+        "reasoning_steps": 2,
+        "final_answer": "267",
+        "output": "<think> Step 1: 37 × 7 = 259\nStep 2: 259 + 8 = 267 </think>\n### Final: 267",
+        "model_response": "<think> Step 1: 37 × 7 = 259\nStep 2: 259 + 8 = 267 </think>\n### Final: 267"
+    }
+]

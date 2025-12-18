@@ -1,0 +1,43 @@
+
+============================================================
+Logging to file: /mnt/task_wrapper/user_output/artifacts/qwen-3-0.6B-grpo_e1-grpo-bkl0.01_e3-grpo_log.txt
+============================================================
+
+
+============================================================
+GENERATING TEST DATA RESPONSES
+============================================================
+
+Analysis Summary:
+  Total entries: 100
+  Correct answers: 73/100 (73.0%)
+  Has reasoning: 0/100 (0.0%)
+  Proper format: 100/100 (100.0%)
+  Average reward: 77.403
+  Min reward: 39.804
+  Max reward: 94.149
+
+Analysis Summary:
+  Total entries: 50
+  Correct answers: 35/50 (70.0%)
+  Has reasoning: 0/50 (0.0%)
+  Proper format: 50/50 (100.0%)
+  Average reward: 75.509
+  Min reward: 38.226
+  Max reward: 93.333
+
+Analysis Summary:
+  Total entries: 50
+  Correct answers: 38/50 (76.0%)
+  Has reasoning: 0/50 (0.0%)
+  Proper format: 50/50 (100.0%)
+  Average reward: 78.203
+  Min reward: 39.804
+  Max reward: 94.149
+Test responses saved to /mnt/task_wrapper/user_output/artifacts/qwen-3-0.6B-grpo_e1-grpo-bkl0.01_e3_a.json
+============================================================
+
+============================================================
+Training completed!
+Full training log saved to: /mnt/task_wrapper/user_output/artifacts/qwen-3-0.6B-grpo_e1-grpo-bkl0.01_e3-grpo_log.txt
+============================================================

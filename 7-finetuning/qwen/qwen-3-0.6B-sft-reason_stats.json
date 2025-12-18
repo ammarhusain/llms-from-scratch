@@ -1,0 +1,11 @@
+{
+    "model_type": "full",
+    "model_name": "qwen-3-0.6B-sft-reason",
+    "epochs": 0,
+    "batch_size": 8,
+    "learning_rate": 5e-05,
+    "training_time_minutes": 3.3775965372721353e-06,
+    "final_train_loss": null,
+    "final_val_loss": null,
+    "tokens_seen": []
+}

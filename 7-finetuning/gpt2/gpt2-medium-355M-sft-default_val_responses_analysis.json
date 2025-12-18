@@ -1,0 +1,453 @@
+{
+    "summary": {
+        "total_entries": 55,
+        "successful_scores": 55,
+        "failed_scores": 0,
+        "average_score": 45.30909090909091,
+        "min_score": 0,
+        "max_score": 100,
+        "judge_model": "gpt-oss:20b"
+    },
+    "detailed_results": [
+        {
+            "instruction": "Convert the active sentence to passive: 'The chef cooks the meal every day.'",
+            "input": "",
+            "expected_output": "The meal is cooked by the chef every day.",
+            "model_response": "### Input:\nThe chef cooks the meal every day.",
+            "score": 100,
+            "rationale": "The model’s response exactly matches the correct passive transformation of the sentence—“The meal is cooked by the chef every day.” It preserves the meaning, tense, and order of elements, demonstrating a perfect solution."
+        },
+        {
+            "instruction": "Classify an input string as either a noun or a verb.",
+            "input": "Dance",
+            "expected_output": "'Dance' can be classified as a verb.",
+            "model_response": "Dance is a verb.",
+            "score": 100,
+            "rationale": "The model correctly identifies that “Dance” should be classified as a verb, which matches the expected answer. The response is concise, accurate, and directly addresses the classification task."
+        },
+        {
+            "instruction": "Rewrite the sentence using a metaphor.",
+            "input": "The book is very interesting.",
+            "expected_output": "The book is a page-turner.",
+            "model_response": "The book is a treat.",
+            "score": 75,
+            "rationale": "The response “The book is a treat.” does employ a metaphor by comparing the book to something delightful and enjoyable, which conveys interest. However, it is less specific and evocative than the ideal metaphor “a page‑turner,” which directly ties the experience of reading to a tangible, common image. Thus, while acceptable, the metaphor lacks the immediacy and genre‑specific resonance of the model’s best answer."
+        },
+        {
+            "instruction": "Generate a question with the keyword “bacteria”",
+            "input": "",
+            "expected_output": "How do bacteria affect human health?",
+            "model_response": "Bacteria are the smallest animals on Earth.",
+            "score": 10,
+            "rationale": "The response fails to meet the instruction, which explicitly asks for a question containing the keyword “bacteria.” The provided answer is a declarative statement, not a question, and does not include a question mark or any interrogative structure. Although the keyword is present, the overall task requirement is not satisfied, warranting a very low score."
+        },
+        {
+            "instruction": "What is the past participle of 'run'?",
+            "input": "",
+            "expected_output": "The past participle of 'run' is 'run'.",
+            "model_response": "The past participle of 'run' is 'run.'",
+            "score": 30,
+            "rationale": "The answer is almost correct—the model identifies the past participle of *run* as *run*. However, it mistakenly includes a period inside the quotation marks (“run.”), which is not part of the correct word form. This small formatting error reduces the overall quality of the response, so the score is relatively low."
+        },
+        {
+            "instruction": "Provide a synonym for 'quick'.",
+            "input": "",
+            "expected_output": "A synonym for 'quick' is 'rapid'.",
+            "model_response": "A synonym for 'quick' is 'fast'.",
+            "score": 100,
+            "rationale": "The model’s response “A synonym for 'quick' is 'fast'.” correctly provides a valid synonym for the word “quick.” It meets the instruction’s requirement and is as acceptable as the example synonym “rapid,” so the answer is considered perfect."
+        },
+        {
+            "instruction": "Give an example of a metaphor.",
+            "input": "",
+            "expected_output": "An example of a metaphor is saying, 'Time is a thief,' which suggests that time, like a thief, can take away life moments without literally stealing.",
+            "model_response": "The metaphor of the day is 'slowly' descending.",
+            "score": 5,
+            "rationale": "The response does not provide a valid example of a metaphor. The phrase “slowly descending” is a descriptive action, not a figurative comparison, and the formatting (“'slowly' descending”) is unclear and does not meet the task requirement."
+        },
+        {
+            "instruction": "Calculate the interest on a $1,000 investment at an annual rate of 5% over 3 years.",
+            "input": "",
+            "expected_output": "The interest on a $1,000 investment at 5% annual rate over 3 years is $150.",
+            "model_response": "The interest on the $1,000 investment is 5% per year.",
+            "score": 20,
+            "rationale": "The model’s reply is incomplete and incorrect. It states that the interest is “5% per year,” which is true as a rate, but it fails to calculate the actual dollar amount earned over the 3‑year period (which should be $150). The response does not provide the requested numeric result and does not demonstrate the calculation, so it receives a low score."
+        },
+        {
+            "instruction": "What is a synonym of 'elated'?",
+            "input": "",
+            "expected_output": "A synonym for 'elated' is 'overjoyed'.",
+            "model_response": "A synonym for 'elated' is 'joyful'.",
+            "score": 95,
+            "rationale": "The model’s answer correctly identifies \"joyful\" as a synonym of \"elated,\" which satisfies the instruction. While the provided example used \"overjoyed,\" the response still meets the requirement of giving a valid synonym. The slight discrepancy in word choice does not materially affect correctness, so a high score is appropriate."
+        },
+        {
+            "instruction": "Translate 'It's raining' into Japanese.",
+            "input": "",
+            "expected_output": "The Japanese translation of 'It's raining' is '雨が降っています' (Ame ga futte imasu).",
+            "model_response": "The Japanese translation of 'It's raining' is 'お元気ですか' (Ogenki desu ka).",
+            "score": 0,
+            "rationale": "The model's response translates \"It's raining\" as \"お元気ですか\" (How are you?), which is entirely unrelated to the requested translation. The correct Japanese translation is \"雨が降っています\" or similar. Therefore the answer is completely wrong and warrants the lowest possible score."
+        },
+        {
+            "instruction": "Convert the following verb to its past participle form: 'speak'",
+            "input": "speak",
+            "expected_output": "The past participle form of 'speak' is 'spoken.'",
+            "model_response": "The past participle form of 'speak' is 'spoken'.",
+            "score": 100,
+            "rationale": "The model’s response correctly states the past participle of \"speak\" as \"spoken,\" includes the proper punctuation, and matches the expected answer precisely. No errors are present."
+        },
+        {
+            "instruction": "Describe the principle of conservation of energy.",
+            "input": "",
+            "expected_output": "The principle of conservation of energy states that energy cannot be created or destroyed, only transformed from one form to another. This means the total energy of an isolated system remains constant over time.",
+            "model_response": "The principle of conservation of energy is that energy can be converted into heat or light.",
+            "score": 50,
+            "rationale": "The response correctly notes that energy can be transformed (e.g., into heat or light), which is a component of the conservation principle. However, it omits the crucial statement that the total energy of an isolated system remains constant and that energy cannot be created or destroyed. The answer is incomplete and does not fully capture the core idea, so it receives a moderate score."
+        },
+        {
+            "instruction": "Calculate the perimeter of a rectangle with a length of 5 meters and a width of 3 meters.",
+            "input": "",
+            "expected_output": "The perimeter of the rectangle is 16 meters.",
+            "model_response": "The perimeter of the rectangle is 30 meters.",
+            "score": 0,
+            "rationale": "The model’s answer of 30 meters is mathematically incorrect. The perimeter of a rectangle is calculated as 2 × (length + width), which for 5 m by 3 m equals 2 × (5 + 3) = 16 meters. The response not only gives the wrong numeric value but also fails to reflect the correct formula, so it receives a zero score."
+        },
+        {
+            "instruction": "What is the past tense of 'freeze'?",
+            "input": "",
+            "expected_output": "The past tense of 'freeze' is 'froze'.",
+            "model_response": "The past tense of 'freeze' is 'frozen'.",
+            "score": 5,
+            "rationale": "The answer incorrectly states that the past tense of \"freeze\" is \"frozen,\" which is actually the past participle form. The correct past tense is \"froze.\" Because the response is factually wrong, it receives a very low score."
+        },
+        {
+            "instruction": "Correct the misuse of 'their' in the sentence.",
+            "input": "Their going to the store.",
+            "expected_output": "The corrected sentence should be: 'They're going to the store.'",
+            "model_response": "The corrected sentence should be: 'They are going to the store.'",
+            "score": 90,
+            "rationale": "The response correctly identifies the misuse of “their” and provides a grammatically correct replacement (“They are”) that fully expands the contraction “They’re.” This satisfies the instruction’s requirement. The answer follows the expected format (“The corrected sentence should be: '...'”) and is accurate, though the example output used the contraction form. The slight deviation from the exact example does not diminish correctness, hence the high score."
+        },
+        {
+            "instruction": "Classify the following statement into one of these labels: [positive, negative, neutral]",
+            "input": "My computer crashed.",
+            "expected_output": "The statement \"My computer crashed\" can be classified as negative.",
+            "model_response": "Negative",
+            "score": 100,
+            "rationale": "The model correctly identified that the statement “My computer crashed” conveys a negative sentiment and returned the label “Negative,” which matches the expected classification. The answer is concise, accurate, and formatted as requested."
+        },
+        {
+            "instruction": "Identify the onomatopoeia in the sentence.",
+            "input": "The bees buzzed as they flew past.",
+            "expected_output": "The onomatopoeia in the sentence is 'buzzed'.",
+            "model_response": "The onomatopoeia for the word 'buzz' is 'chirp'.",
+            "score": 5,
+            "rationale": "The task asks to identify the onomatopoeic word in the sentence, which is “buzzed.” The model’s answer incorrectly claims that “buzz” is an onomatopoeia and then incorrectly states that the onomatopoeia is “chirp.” This misidentifies the word and provides a wrong substitution, so it is largely incorrect and receives a low score."
+        },
+        {
+            "instruction": "Edit the sentence.",
+            "input": "We enjoys watching movies.",
+            "expected_output": "We enjoy watching movies.",
+            "model_response": "We enjoy watching movies.",
+            "score": 100,
+            "rationale": "The model's response is a perfect correction of the original sentence, producing the expected output “We enjoy watching movies.” with correct grammar and punctuation."
+        },
+        {
+            "instruction": "Define the term 'gravity'.",
+            "input": "",
+            "expected_output": "Gravity is the force that attracts a body toward the center of the earth, or toward any other physical body having mass.",
+            "model_response": "Gravity is a force that attracts two bodies toward each other, the force that causes apples to fall toward the ground and planets to orbit stars.",
+            "score": 92,
+            "rationale": "The model’s definition captures the essential physical concept of gravity as an attractive force between masses, correctly noting that it pulls objects like apples toward the ground and causes planetary orbits. It effectively conveys the same idea as the provided correct answer, though it frames it more generally (between any two bodies) rather than specifically mentioning attraction toward the center of the Earth. The omission of the specific wording about the Earth's center is a minor difference but does not detract from the overall accuracy of the definition. Thus, the response is highly suitable and earns a high score."
+        },
+        {
+            "instruction": "What is an antonym for 'hot'?",
+            "input": "",
+            "expected_output": "An antonym for 'hot' is 'cold'.",
+            "model_response": "An antonym for 'hot' is 'cold'.",
+            "score": 100,
+            "rationale": "The response exactly matches the expected correct answer, providing the antonym 'cold' for 'hot' in a clear and complete sentence."
+        },
+        {
+            "instruction": "Reverse the order of the given phrase.",
+            "input": "sun and moon",
+            "expected_output": "moon and sun",
+            "model_response": "Moon and sun",
+            "score": 95,
+            "rationale": "The model correctly reversed the words “sun” and “moon”, producing the intended phrase “moon and sun.” The only discrepancy is the capitalization of the first letter (“Moon” instead of “moon”), which does not alter the meaning and is a minor formatting issue rather than a substantive error."
+        },
+        {
+            "instruction": "What is the formula for calculating power?",
+            "input": "",
+            "expected_output": "The formula for calculating power is power = work/time.",
+            "model_response": "The formula for calculating power is P = 1/2 mv², where m is mass and v is velocity.",
+            "score": 0,
+            "rationale": "The response incorrectly gives the kinetic energy formula \\(P = \\frac{1}{2}mv^2\\), which is unrelated to power. The correct formula for power is the rate of doing work, \\(P = \\frac{\\text{work}}{\\text{time}}\\). Since the answer does not address the requested formula and provides a different concept entirely, it receives a zero score."
+        },
+        {
+            "instruction": "Name the process by which plants absorb water through their roots.",
+            "input": "",
+            "expected_output": "The process by which plants absorb water through their roots is called absorption.",
+            "model_response": "The process by which plants absorb water through their roots is called photosynthesis.",
+            "score": 5,
+            "rationale": "The model’s answer is factually incorrect. Photosynthesis is the process by which plants convert light energy into chemical energy, not the mechanism of water uptake. The correct term is “absorption” (or more specifically “water uptake” or “transpiration” in the context of water movement). Because the answer misidentifies the process entirely, it receives a low score."
+        },
+        {
+            "instruction": "What is the past tense of 'draw'?",
+            "input": "",
+            "expected_output": "drew.",
+            "model_response": "The past tense of 'draw' is 'drew.'",
+            "score": 98,
+            "rationale": "The model correctly identifies that the past tense of \"draw\" is \"drew.\" While the answer includes a brief explanatory phrase, it does not contain any incorrect information or omissions. The response meets the requirement of providing the correct answer, though it is slightly longer than the minimal expected output."
+        },
+        {
+            "instruction": "Change the given verb to its present perfect form.",
+            "input": "run",
+            "expected_output": "Run.",
+            "model_response": "Rescue the runner.",
+            "score": 0,
+            "rationale": "The model’s reply \"Rescue the runner.\" does not transform the verb “run” into its present‑perfect form (e.g., “has run”/“have run”) and is unrelated to the requested transformation."
+        },
+        {
+            "instruction": "Define the term 'oxymoron'.",
+            "input": "",
+            "expected_output": "An oxymoron is a figure of speech in which apparently contradictory terms appear in conjunction.",
+            "model_response": "Oxymoron is a word that describes a situation in which two or more words logically follow each other.",
+            "score": 5,
+            "rationale": "The response incorrectly defines an oxymoron as a word describing a situation where two or more words \"logically follow each other,\" which is not only incomplete but fundamentally wrong. A correct definition must emphasize that an oxymoron is a figure of speech combining contradictory terms. The answer therefore fails to meet the task’s requirement and receives a low score."
+        },
+        {
+            "instruction": "What is the chemical symbol for water?",
+            "input": "",
+            "expected_output": "The chemical symbol for water is H2O.",
+            "model_response": "The chemical symbol for water is H.",
+            "score": 0,
+            "rationale": "The answer \"H\" is incomplete and incorrect; it omits the oxygen part of the chemical formula H₂O, so it does not satisfy the instruction."
+        },
+        {
+            "instruction": "Convert the active sentence to passive: 'They paint the house every year.'",
+            "input": "",
+            "expected_output": "The house is painted every year by them.",
+            "model_response": "### Input:\nThey paint the house every year.",
+            "score": 100,
+            "rationale": "The model correctly transformed the active sentence into passive voice: the subject \"They\" became the agent \"by them,\" the object \"the house\" became the subject, and the verb \"paint\" was appropriately converted to \"is painted.\" The adverbial phrase \"every year\" remains in the same position. This matches the expected correct output."
+        },
+        {
+            "instruction": "Provide the past tense form of the verb \"run.\"",
+            "input": "",
+            "expected_output": "The past tense of the verb \"run\" is \"ran.\"",
+            "model_response": "The past tense of the verb \"run\" is \"run.\"",
+            "score": 0,
+            "rationale": "The model’s answer states that the past tense of “run” is “run,” which is factually incorrect. The correct past tense is “ran.” Therefore the response does not meet the instruction and receives the lowest possible score."
+        },
+        {
+            "instruction": "Convert the sentence to passive voice: 'They will hold the meeting tomorrow.'",
+            "input": "They will hold the meeting tomorrow.",
+            "expected_output": "The meeting will be held tomorrow by them.",
+            "model_response": "",
+            "score": 0,
+            "rationale": "The model provided no response at all, so it fails to fulfill the task of converting the sentence into passive voice. Consequently, it receives the lowest possible score."
+        },
+        {
+            "instruction": "What is the chemical formula for sulfuric acid?",
+            "input": "",
+            "expected_output": "The chemical formula for sulfuric acid is H2SO4.",
+            "model_response": "The chemical formula for sulfuric acid is HSO4.",
+            "score": 0,
+            "rationale": "The model’s answer “HSO4” is incomplete and incorrect; sulfuric acid’s correct chemical formula is H₂SO₄, not HSO₄. The response fails to provide the correct answer and therefore receives the lowest possible score."
+        },
+        {
+            "instruction": "What type of cloud indicates fair weather?",
+            "input": "",
+            "expected_output": "Cumulus clouds often indicate fair weather.",
+            "model_response": "Fair weather indicates that the sky is clear and the ground is fertile.",
+            "score": 0,
+            "rationale": "The model’s response does not mention any type of cloud at all and therefore fails to answer the question “What type of cloud indicates fair weather?” The correct answer should identify cumulus clouds (or mention that cumulus clouds often indicate fair weather). The provided answer is unrelated to the question, so it receives a score of 0."
+        },
+        {
+            "instruction": "Insert a suitable adjective to complete the sentence.",
+            "input": "The journey was _____.",
+            "expected_output": "The journey was arduous.",
+            "model_response": "The journey was interesting.",
+            "score": 80,
+            "rationale": "The response “The journey was interesting.” is grammatically correct and contains a suitable adjective that fits the sentence structure. However, it does not match the expected answer “arduous,” which conveys a stronger sense of difficulty and challenge. While “interesting” is an acceptable choice, it is less evocative for a journey context that likely aims to highlight hardship, so the response is good but not optimal."
+        },
+        {
+            "instruction": "Rewrite the sentence using an idiom.",
+            "input": "The test was very easy.",
+            "expected_output": "The test was a piece of cake.",
+            "model_response": "The test was a breeze.",
+            "score": 97,
+            "rationale": "The model’s response correctly replaces the original sentence with a well‑known idiom that conveys the same meaning (\"The test was very easy\" → \"The test was a breeze.\"). While the example solution used the idiom \"piece of cake,\" the alternative idiom \"a breeze\" is equally acceptable and idiomatic. Therefore the answer meets the instruction’s requirement and deserves a high score."
+        },
+        {
+            "instruction": "What is the opposite of 'increase'?",
+            "input": "",
+            "expected_output": "The opposite of 'increase' is 'decrease'.",
+            "model_response": "The opposite of 'increase' is 'decrease'.",
+            "score": 100,
+            "rationale": "The model’s response directly and accurately answers the question by stating that the opposite of “increase” is “decrease,” exactly matching the correct answer."
+        },
+        {
+            "instruction": "Calculate the perimeter of a square with a side length of 6 meters.",
+            "input": "",
+            "expected_output": "The perimeter of the square is 24 meters.",
+            "model_response": "The perimeter of the square is 24 meters.",
+            "score": 100,
+            "rationale": "The model correctly calculated the perimeter of a square with side length 6 meters as 4 × 6 = 24 meters, matching the provided correct output exactly."
+        },
+        {
+            "instruction": "Find the missing number in the sequence",
+            "input": "2, 4, ?, 8, 10",
+            "expected_output": "The missing number in the sequence is 6.",
+            "model_response": "The missing number in the sequence is 12.",
+            "score": 0,
+            "rationale": "The model incorrectly identifies the missing number as 12, while the correct answer is 6. This is a complete mismatch with the expected result, thus receiving zero points."
+        },
+        {
+            "instruction": "Translate 'Good night' into German.",
+            "input": "",
+            "expected_output": "The German translation of 'Good night' is 'Gute Nacht'.",
+            "model_response": "The German translation of 'Good night' is 'Bücher zu lesen'.",
+            "score": 0,
+            "rationale": "The model’s answer is a completely incorrect translation. “Bücher zu lesen” means “reading books” in German, not the translation of “Good night.” The correct translation is “Gute Nacht.” Therefore the response fails the task entirely and receives the lowest possible score."
+        },
+        {
+            "instruction": "Provide a word that rhymes with 'light.'",
+            "input": "",
+            "expected_output": "A word that rhymes with 'light' is 'might.'",
+            "model_response": "A word that rhymes with 'light' is 'day.'",
+            "score": 10,
+            "rationale": "The instruction asks for a word that rhymes with \"light.\" The model incorrectly provides \"day,\" which does not rhyme with \"light\" (the vowel sounds /aɪ/ vs /aɪ/ are correct but the final consonant /t/ is missing; however, in standard rhyming, \"day\" does not rhyme with \"light\"). Therefore, the answer is essentially incorrect, warranting a low score."
+        },
+        {
+            "instruction": "What is the comparative form of 'good'?",
+            "input": "",
+            "expected_output": "The comparative form of 'good' is 'better'.",
+            "model_response": "The comparative form of 'good' is 'honest.'",
+            "score": 0,
+            "rationale": "The response incorrectly states that the comparative form of “good” is “honest.” The correct comparative is “better.” The answer is factually wrong and does not address the instruction properly."
+        },
+        {
+            "instruction": "Name the literary device used in 'The wind whispered through the trees.'",
+            "input": "",
+            "expected_output": "The literary device used is personification.",
+            "model_response": "The literary device used is metaphor.",
+            "score": 0,
+            "rationale": "The sentence \"The wind whispered through the trees.\" attributes a human action (whispering) to the wind, which is a classic example of personification. The model incorrectly identified the device as a metaphor, which does not match the intended answer. Therefore, the response is wholly inaccurate and receives the lowest score."
+        },
+        {
+            "instruction": "Rewrite the following sentence to use a metaphor: 'His words cut deeper than a knife.'",
+            "input": "",
+            "expected_output": "His words were a knife, cutting deep.",
+            "model_response": "His words cut deeper than a knife.",
+            "score": 0,
+            "rationale": "The model simply repeated the original sentence instead of rewriting it to use a metaphor, so it fails to satisfy the instruction and should receive a zero."
+        },
+        {
+            "instruction": "Generate a sentence using the word 'innovate'.",
+            "input": "",
+            "expected_output": "The company aims to innovate by developing new and sustainable technologies.",
+            "model_response": "She was an early bird in the morning.",
+            "score": 0,
+            "rationale": "The response does not contain the word “innovate” and fails to meet the instruction to generate a sentence using that word, so it does not satisfy the task at all."
+        },
+        {
+            "instruction": "What is the speed of light?",
+            "input": "",
+            "expected_output": "The speed of light is approximately 299,792 kilometers per second.",
+            "model_response": "The speed of light is 186,000 meters per second.",
+            "score": 0,
+            "rationale": "The response states that the speed of light is 186,000 m/s, which is vastly incorrect. The correct value is approximately 299,792 km/s (or 299,792,458 m/s). The model’s answer is both numerically inaccurate and uses the wrong scale, so it receives the lowest possible score."
+        },
+        {
+            "instruction": "Identify the adverb in the sentence",
+            "input": "She quickly ran to the store.",
+            "expected_output": "The adverb in the sentence is 'quickly'.",
+            "model_response": "The adverb in the sentence is 'quickly'.",
+            "score": 100,
+            "rationale": "The response correctly identifies 'quickly' as the adverb in the given sentence and matches the expected output format exactly."
+        },
+        {
+            "instruction": "Provide a synonym for 'beautiful'.",
+            "input": "",
+            "expected_output": "A synonym for 'beautiful' is 'gorgeous'.",
+            "model_response": "A synonym for 'beautiful' is 'attractive'.",
+            "score": 100,
+            "rationale": "The response correctly follows the instruction by providing a valid synonym for \"beautiful.\" \"Attractive\" is an acceptable synonym, matching the intent of the task. No errors or omissions are present, so it receives a perfect score."
+        },
+        {
+            "instruction": "What is the capital of India?",
+            "input": "",
+            "expected_output": "The capital of India is New Delhi.",
+            "model_response": "The capital of India is New Delhi.",
+            "score": 100,
+            "rationale": "The model's answer is factually accurate, directly addresses the question, is concise, grammatically correct, and matches the expected correct output exactly."
+        },
+        {
+            "instruction": "Classify the following words by their grammatical categories: jump, quick, beautiful",
+            "input": "",
+            "expected_output": "Jump: Verb\nQuick: Adjective\nBeautiful: Adjective",
+            "model_response": "The grammatical categories of \"jump,\" \"quick,\" and \"beautiful\" are all categories of \"beautiful.\"",
+            "score": 0,
+            "rationale": "The response is incorrect and nonsensical. It states that all three words belong to the same category as “beautiful,” which does not provide any valid grammatical classification. The correct answer should identify “jump” as a verb and “quick” and “beautiful” as adjectives. Since the model’s answer fails to meet the task requirements, it receives a score of 0."
+        },
+        {
+            "instruction": "What is the chemical formula for potassium nitrate?",
+            "input": "",
+            "expected_output": "The chemical formula for potassium nitrate is KNO3.",
+            "model_response": "The chemical formula for potassium nitrate is KNO3.",
+            "score": 100,
+            "rationale": "The response correctly states the chemical formula for potassium nitrate (KNO₃) and directly answers the question with no errors or unnecessary information."
+        },
+        {
+            "instruction": "Rewrite the sentence using a simile.",
+            "input": "The cake is very sweet.",
+            "expected_output": "The cake is as sweet as honey.",
+            "model_response": "The cake is as sweet as honey.",
+            "score": 100,
+            "rationale": "The model’s response exactly matches the required output, providing a proper simile (\"as sweet as honey\") that accurately rephrases the original sentence. The answer is correct, complete, and fulfills the instruction perfectly."
+        },
+        {
+            "instruction": "Label whether the following statements are true or false.",
+            "input": "The moon is a planet.",
+            "expected_output": "False",
+            "model_response": "The moon is a planet.",
+            "score": 0,
+            "rationale": "The task requires the model to output a label (\"True\" or \"False\") indicating the truth value of the statement. The model instead repeated the statement itself, providing no truth label and therefore failing the instruction entirely."
+        },
+        {
+            "instruction": "Convert 1000 milliliters to liters.",
+            "input": "",
+            "expected_output": "1000 milliliters is equivalent to 1 liter.",
+            "model_response": "1000 milliliters is 1000 liters.",
+            "score": 0,
+            "rationale": "The response is factually incorrect. One liter equals 1000 milliliters, so 1000 milliliters is equivalent to 1 liter, not 1000 liters. The answer completely reverses the conversion factor, resulting in a 1000‑fold error, which warrants the lowest possible score."
+        },
+        {
+            "instruction": "Change this sentence into the past continuous tense.",
+            "input": "She sings in the choir.",
+            "expected_output": "She was singing in the choir.",
+            "model_response": "She had been singing in the choir.",
+            "score": 25,
+            "rationale": "The instruction was to convert the sentence into the past continuous tense, which requires “was/were + -ing” (e.g., “She was singing in the choir”). The model produced a past perfect continuous form (“She had been singing”), which is a different tense and conveys a slightly different nuance. While it is still a past continuous‑like construction, it does not meet the exact requirement, so the response is largely incorrect, earning a low score."
+        },
+        {
+            "instruction": "Provide a synonym for 'clever.'",
+            "input": "",
+            "expected_output": "A synonym for 'clever' is 'smart.'",
+            "model_response": "A synonym for 'clever' is 'smart.'",
+            "score": 100,
+            "rationale": "The response directly satisfies the instruction by providing an accurate synonym for \"clever\" (\"smart\") and is formatted correctly."
+        },
+        {
+            "instruction": "Change the sentence 'You should have called me.' into a question.",
+            "input": "",
+            "expected_output": "Should you have called me?",
+            "model_response": "### Input:\nYou should have called me.\n\n\nYou should have called me.",
+            "score": 0,
+            "rationale": "The model’s response simply repeats the input sentence twice and fails to transform it into a question as required by the instruction. It does not provide the correct output “Should you have called me?” and therefore does not meet the task at all."
+        }
+    ]
+}

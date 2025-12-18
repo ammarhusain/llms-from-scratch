@@ -1,0 +1,908 @@
+## Judge Score Distribution Analysis - Generic Reasoning Dataset
+
+### Test Set Judge Score Distributions
+
+**Note**: All histograms use consistent bins from 0 to 100 for easy comparison.
+
+
+Baseline SFT Judge Scores - Test
+================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |######                                             7
+5.000-10.000 |#                                                  2
+10.000-15.000 |#####                                              6
+15.000-20.000 |                                                   0
+20.000-25.000 |#####                                              6
+25.000-30.000 |                                                   0
+30.000-35.000 |#                                                  2
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   1
+45.000-50.000 |#                                                  2
+50.000-55.000 |                                                   1
+55.000-60.000 |                                                   1
+60.000-65.000 |                                                   0
+65.000-70.000 |                                                   0
+70.000-75.000 |###                                                4
+75.000-80.000 |                                                   1
+80.000-85.000 |###                                                4
+85.000-90.000 |#                                                  2
+90.000-95.000 |#######                                            8
+95.000-100.000 |################################################## 53
+
+**Statistics**: Mean=72.0, Median=95.0, StdDev=36.3
+
+**Judge Summary**: The judge finds that 96% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 100% have format violations and 98% have reasoning issues, indicating systematic problems with following the required output structure. While 2% completely fail, most responses show partial competence despite format problems. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E5 Epoch 1 Judge Scores - Test
+==================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 37
+5.000-10.000 |##                                                 2
+10.000-15.000 |############                                       9
+15.000-20.000 |#                                                  1
+20.000-25.000 |#########                                          7
+25.000-30.000 |#                                                  1
+30.000-35.000 |##########                                         8
+35.000-40.000 |                                                   0
+40.000-45.000 |#                                                  1
+45.000-50.000 |#                                                  1
+50.000-55.000 |##                                                 2
+55.000-60.000 |##                                                 2
+60.000-65.000 |#####                                              4
+65.000-70.000 |#####                                              4
+70.000-75.000 |##############                                     11
+75.000-80.000 |##                                                 2
+80.000-85.000 |##                                                 2
+85.000-90.000 |##                                                 2
+90.000-95.000 |#                                                  1
+95.000-100.000 |####                                               3
+
+**Statistics**: Mean=29.0, Median=20.0, StdDev=31.8
+
+**Judge Summary**: The judge finds that 90% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 99% have format violations and 94% have reasoning issues, indicating systematic problems with following the required output structure. While 3% completely fail, most responses show partial competence despite format problems. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E5 Epoch 2 Judge Scores - Test
+==================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 28
+5.000-10.000 |#######                                            4
+10.000-15.000 |##########                                         6
+15.000-20.000 |                                                   0
+20.000-25.000 |########                                           5
+25.000-30.000 |                                                   0
+30.000-35.000 |#                                                  1
+35.000-40.000 |#                                                  1
+40.000-45.000 |###                                                2
+45.000-50.000 |#                                                  1
+50.000-55.000 |################                                   9
+55.000-60.000 |#######                                            4
+60.000-65.000 |##########################                         15
+65.000-70.000 |#####                                              3
+70.000-75.000 |################                                   9
+75.000-80.000 |###                                                2
+80.000-85.000 |########                                           5
+85.000-90.000 |                                                   0
+90.000-95.000 |###                                                2
+95.000-100.000 |#####                                              3
+
+**Statistics**: Mean=37.0, Median=50.0, StdDev=31.7
+
+**Judge Summary**: The judge finds that 87% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 98% have format violations and 96% have reasoning issues, indicating systematic problems with following the required output structure. While 1% completely fail, most responses show partial competence despite format problems. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E5 Epoch 5 Judge Scores - Test
+==================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 32
+5.000-10.000 |######                                             4
+10.000-15.000 |############                                       8
+15.000-20.000 |####                                               3
+20.000-25.000 |###############                                    10
+25.000-30.000 |                                                   0
+30.000-35.000 |####                                               3
+35.000-40.000 |                                                   0
+40.000-45.000 |#                                                  1
+45.000-50.000 |                                                   0
+50.000-55.000 |####                                               3
+55.000-60.000 |############                                       8
+60.000-65.000 |############                                       8
+65.000-70.000 |######                                             4
+70.000-75.000 |###############                                    10
+75.000-80.000 |#                                                  1
+80.000-85.000 |#                                                  1
+85.000-90.000 |                                                   0
+90.000-95.000 |###                                                2
+95.000-100.000 |###                                                2
+
+**Statistics**: Mean=30.0, Median=20.0, StdDev=30.3
+
+**Judge Summary**: The judge finds that 95% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 99% have format violations and 97% have reasoning issues, indicating systematic problems with following the required output structure. While 1% completely fail, most responses show partial competence despite format problems. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E5 Epoch 10 Judge Scores - Test
+===================================
+Range: 0.000 to 100.000, Count: 98
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 32
+5.000-10.000 |##############                                     9
+10.000-15.000 |##############                                     9
+15.000-20.000 |####                                               3
+20.000-25.000 |##############                                     9
+25.000-30.000 |                                                   0
+30.000-35.000 |####                                               3
+35.000-40.000 |#                                                  1
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |######                                             4
+55.000-60.000 |############                                       8
+60.000-65.000 |######                                             4
+65.000-70.000 |####                                               3
+70.000-75.000 |############                                       8
+75.000-80.000 |#                                                  1
+80.000-85.000 |                                                   0
+85.000-90.000 |###                                                2
+90.000-95.000 |                                                   0
+95.000-100.000 |###                                                2
+
+**Statistics**: Mean=26.0, Median=10.0, StdDev=29.1
+
+**Judge Summary**: The judge finds that 99% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 99% have format violations and 98% have reasoning issues, indicating systematic problems with following the required output structure. While 3% completely fail, most responses show partial competence despite format problems. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E5 Epoch 13 Judge Scores - Test
+===================================
+Range: 0.000 to 75.000, Count: 99
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 36
+5.000-10.000 |##################                                 13
+10.000-15.000 |###############################                    23
+15.000-20.000 |##                                                 2
+20.000-25.000 |######                                             5
+25.000-30.000 |                                                   0
+30.000-35.000 |##                                                 2
+35.000-40.000 |                                                   0
+40.000-45.000 |#                                                  1
+45.000-50.000 |                                                   0
+50.000-55.000 |####                                               3
+55.000-60.000 |######                                             5
+60.000-65.000 |######                                             5
+65.000-70.000 |#                                                  1
+70.000-75.000 |##                                                 2
+75.000-80.000 |#                                                  1
+80.000-85.000 |                                                   0
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   0
+95.000-100.000 |                                                   0
+
+**Statistics**: Mean=15.0, Median=10.0, StdDev=21.3
+
+**Judge Summary**: The judge finds that 98% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 99% have format violations and 94% have reasoning issues, indicating systematic problems with following the required output structure. While 1% completely fail, most responses show partial competence despite format problems. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E6 Epoch 1 Judge Scores - Test
+==================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 30
+5.000-10.000 |######                                             4
+10.000-15.000 |###########                                        7
+15.000-20.000 |###                                                2
+20.000-25.000 |###########                                        7
+25.000-30.000 |#                                                  1
+30.000-35.000 |########                                           5
+35.000-40.000 |###                                                2
+40.000-45.000 |###                                                2
+45.000-50.000 |                                                   0
+50.000-55.000 |######                                             4
+55.000-60.000 |##########                                         6
+60.000-65.000 |##########                                         6
+65.000-70.000 |###                                                2
+70.000-75.000 |##################                                 11
+75.000-80.000 |###                                                2
+80.000-85.000 |######                                             4
+85.000-90.000 |#                                                  1
+90.000-95.000 |###                                                2
+95.000-100.000 |###                                                2
+
+**Statistics**: Mean=33.0, Median=22.5, StdDev=31.3
+
+**Judge Summary**: The judge finds that 87% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 100% have format violations and 97% have reasoning issues, indicating systematic problems with following the required output structure. While 3% completely fail, most responses show partial competence despite format problems. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E6 Epoch 2 Judge Scores - Test
+==================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 30
+5.000-10.000 |###                                                2
+10.000-15.000 |###############                                    9
+15.000-20.000 |#                                                  1
+20.000-25.000 |###########                                        7
+25.000-30.000 |                                                   0
+30.000-35.000 |#####                                              3
+35.000-40.000 |                                                   0
+40.000-45.000 |#                                                  1
+45.000-50.000 |                                                   0
+50.000-55.000 |######                                             4
+55.000-60.000 |###                                                2
+60.000-65.000 |####################                               12
+65.000-70.000 |                                                   0
+70.000-75.000 |##############################                     18
+75.000-80.000 |###                                                2
+80.000-85.000 |###                                                2
+85.000-90.000 |###                                                2
+90.000-95.000 |#                                                  1
+95.000-100.000 |######                                             4
+
+**Statistics**: Mean=36.0, Median=30.0, StdDev=33.0
+
+**Judge Summary**: The judge finds that 85% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 97% have format violations and 91% have reasoning issues, indicating systematic problems with following the required output structure. No responses completely fail, suggesting the model maintains basic functionality despite format issues. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E6 Epoch 3 Judge Scores - Test
+==================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 33
+5.000-10.000 |###                                                2
+10.000-15.000 |######                                             4
+15.000-20.000 |#                                                  1
+20.000-25.000 |#######                                            5
+25.000-30.000 |                                                   0
+30.000-35.000 |######                                             4
+35.000-40.000 |                                                   0
+40.000-45.000 |###                                                2
+45.000-50.000 |#                                                  1
+50.000-55.000 |######                                             4
+55.000-60.000 |############                                       8
+60.000-65.000 |################                                   11
+65.000-70.000 |###                                                2
+70.000-75.000 |###########################                        18
+75.000-80.000 |#                                                  1
+80.000-85.000 |#                                                  1
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   0
+95.000-100.000 |####                                               3
+
+**Statistics**: Mean=35.0, Median=40.0, StdDev=31.0
+
+**Judge Summary**: The judge finds that 95% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 100% have format violations and 96% have reasoning issues, indicating systematic problems with following the required output structure. While 1% completely fail, most responses show partial competence despite format problems. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E6 Epoch 5 Judge Scores - Test
+==================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 33
+5.000-10.000 |#                                                  1
+10.000-15.000 |#######                                            5
+15.000-20.000 |                                                   0
+20.000-25.000 |##################                                 12
+25.000-30.000 |                                                   0
+30.000-35.000 |####                                               3
+35.000-40.000 |###                                                2
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |######                                             4
+55.000-60.000 |#######                                            5
+60.000-65.000 |######                                             4
+65.000-70.000 |######                                             4
+70.000-75.000 |######################                             15
+75.000-80.000 |###                                                2
+80.000-85.000 |#######                                            5
+85.000-90.000 |###                                                2
+90.000-95.000 |                                                   0
+95.000-100.000 |####                                               3
+
+**Statistics**: Mean=35.0, Median=20.0, StdDev=32.5
+
+**Judge Summary**: The judge finds that 86% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 98% have format violations and 93% have reasoning issues, indicating systematic problems with following the required output structure. No responses completely fail, suggesting the model maintains basic functionality despite format issues. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E6 Epoch 10 Judge Scores - Test
+===================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |######################################             17
+5.000-10.000 |####                                               2
+10.000-15.000 |###########                                        5
+15.000-20.000 |##                                                 1
+20.000-25.000 |####################                               9
+25.000-30.000 |                                                   0
+30.000-35.000 |###########                                        5
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |#############                                      6
+55.000-60.000 |#########                                          4
+60.000-65.000 |##################                                 8
+65.000-70.000 |#########                                          4
+70.000-75.000 |################################################## 22
+75.000-80.000 |######                                             3
+80.000-85.000 |######                                             3
+85.000-90.000 |####                                               2
+90.000-95.000 |#########                                          4
+95.000-100.000 |###########                                        5
+
+**Statistics**: Mean=46.0, Median=60.0, StdDev=31.8
+
+**Judge Summary**: The judge finds that 91% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 100% have format violations and 96% have reasoning issues, indicating systematic problems with following the required output structure. No responses completely fail, suggesting the model maintains basic functionality despite format issues. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E6 Epoch 15 Judge Scores - Test
+===================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |####################                               12
+5.000-10.000 |#                                                  1
+10.000-15.000 |########                                           5
+15.000-20.000 |#                                                  1
+20.000-25.000 |########                                           5
+25.000-30.000 |                                                   0
+30.000-35.000 |########                                           5
+35.000-40.000 |#                                                  1
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |######                                             4
+55.000-60.000 |#####                                              3
+60.000-65.000 |###########                                        7
+65.000-70.000 |###############                                    9
+70.000-75.000 |################################################## 30
+75.000-80.000 |###                                                2
+80.000-85.000 |###########                                        7
+85.000-90.000 |                                                   0
+90.000-95.000 |######                                             4
+95.000-100.000 |######                                             4
+
+**Statistics**: Mean=52.0, Median=65.0, StdDev=29.2
+
+**Judge Summary**: The judge finds that 94% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 99% have format violations and 96% have reasoning issues, indicating systematic problems with following the required output structure. No responses completely fail, suggesting the model maintains basic functionality despite format issues. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E6 Epoch 20 Judge Scores - Test
+===================================
+Range: 0.000 to 100.000, Count: 100
+Global bins: 0.000 to 100.000
+0.000-5.000 |#################################                  18
+5.000-10.000 |                                                   0
+10.000-15.000 |##################                                 10
+15.000-20.000 |###                                                2
+20.000-25.000 |###########                                        6
+25.000-30.000 |#                                                  1
+30.000-35.000 |###                                                2
+35.000-40.000 |                                                   0
+40.000-45.000 |#                                                  1
+45.000-50.000 |                                                   0
+50.000-55.000 |#######                                            4
+55.000-60.000 |###                                                2
+60.000-65.000 |############                                       7
+65.000-70.000 |###########                                        6
+70.000-75.000 |################################################## 27
+75.000-80.000 |###########                                        6
+80.000-85.000 |#####                                              3
+85.000-90.000 |                                                   0
+90.000-95.000 |#                                                  1
+95.000-100.000 |#######                                            4
+
+**Statistics**: Mean=45.0, Median=60.0, StdDev=31.4
+
+**Judge Summary**: The judge finds that 93% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 99% have format violations and 98% have reasoning issues, indicating systematic problems with following the required output structure. No responses completely fail, suggesting the model maintains basic functionality despite format issues. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+### Validation Set Judge Score Distributions
+
+**Note**: All histograms use consistent bins from 0 to 100 for easy comparison.
+
+
+Baseline SFT Judge Scores - Validation
+======================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |#                                                  1
+5.000-10.000 |                                                   0
+10.000-15.000 |#######                                            4
+15.000-20.000 |                                                   0
+20.000-25.000 |#                                                  1
+25.000-30.000 |                                                   0
+30.000-35.000 |#                                                  1
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   0
+55.000-60.000 |                                                   0
+60.000-65.000 |###                                                2
+65.000-70.000 |#                                                  1
+70.000-75.000 |#                                                  1
+75.000-80.000 |                                                   0
+80.000-85.000 |#######                                            4
+85.000-90.000 |#                                                  1
+90.000-95.000 |###############                                    8
+95.000-100.000 |################################################## 26
+
+**Statistics**: Mean=81.0, Median=96.5, StdDev=29.7
+
+**Judge Summary**: The judge finds that 98% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 100% have format violations and 100% have reasoning issues, indicating systematic problems with following the required output structure. No responses completely fail, suggesting the model maintains basic functionality despite format issues. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E5 Epoch 1 Judge Scores - Validation
+========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 18
+5.000-10.000 |#####                                              2
+10.000-15.000 |#############                                      5
+15.000-20.000 |##                                                 1
+20.000-25.000 |#####                                              2
+25.000-30.000 |##                                                 1
+30.000-35.000 |                                                   0
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   0
+45.000-50.000 |##                                                 1
+50.000-55.000 |                                                   0
+55.000-60.000 |                                                   0
+60.000-65.000 |###########                                        4
+65.000-70.000 |                                                   0
+70.000-75.000 |######################                             8
+75.000-80.000 |##                                                 1
+80.000-85.000 |########                                           3
+85.000-90.000 |##                                                 1
+90.000-95.000 |##                                                 1
+95.000-100.000 |#####                                              2
+
+**Statistics**: Mean=33.0, Median=12.5, StdDev=35.2
+
+**Judge Summary**: The judge finds that 82% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 100% have format violations and 100% have reasoning issues, indicating systematic problems with following the required output structure. While 2% completely fail, most responses show partial competence despite format problems. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E5 Epoch 2 Judge Scores - Validation
+========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 13
+5.000-10.000 |                                                   0
+10.000-15.000 |###########                                        3
+15.000-20.000 |###                                                1
+20.000-25.000 |###########                                        3
+25.000-30.000 |                                                   0
+30.000-35.000 |###                                                1
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |#######                                            2
+55.000-60.000 |###########                                        3
+60.000-65.000 |###################                                5
+65.000-70.000 |###                                                1
+70.000-75.000 |######################################             10
+75.000-80.000 |                                                   0
+80.000-85.000 |###                                                1
+85.000-90.000 |                                                   0
+90.000-95.000 |###                                                1
+95.000-100.000 |#######################                            6
+
+**Statistics**: Mean=44.0, Median=55.0, StdDev=35.1
+
+**Judge Summary**: The judge finds that 88% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 100% have format violations and 94% have reasoning issues, indicating systematic problems with following the required output structure. No responses completely fail, suggesting the model maintains basic functionality despite format issues. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E5 Epoch 5 Judge Scores - Validation
+========================================
+Range: 0.000 to 90.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |##############################                     6
+5.000-10.000 |#########################                          5
+10.000-15.000 |################################################## 10
+15.000-20.000 |                                                   0
+20.000-25.000 |##########                                         2
+25.000-30.000 |                                                   0
+30.000-35.000 |#####                                              1
+35.000-40.000 |                                                   0
+40.000-45.000 |#####                                              1
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   0
+55.000-60.000 |####################                               4
+60.000-65.000 |####################                               4
+65.000-70.000 |###############                                    3
+70.000-75.000 |###################################                7
+75.000-80.000 |##########                                         2
+80.000-85.000 |####################                               4
+85.000-90.000 |                                                   0
+90.000-95.000 |#####                                              1
+95.000-100.000 |                                                   0
+
+**Statistics**: Mean=38.0, Median=47.5, StdDev=30.9
+
+**Judge Summary**: The judge finds that 100% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 100% have format violations and 98% have reasoning issues, indicating systematic problems with following the required output structure. No responses completely fail, suggesting the model maintains basic functionality despite format issues. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E5 Epoch 10 Judge Scores - Validation
+=========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 14
+5.000-10.000 |#######                                            2
+10.000-15.000 |#################                                  5
+15.000-20.000 |###                                                1
+20.000-25.000 |###                                                1
+25.000-30.000 |                                                   0
+30.000-35.000 |#######                                            2
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |##########                                         3
+55.000-60.000 |#####################                              6
+60.000-65.000 |##########                                         3
+65.000-70.000 |#######                                            2
+70.000-75.000 |#####################                              6
+75.000-80.000 |###                                                1
+80.000-85.000 |#######                                            2
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   0
+95.000-100.000 |#######                                            2
+
+**Statistics**: Mean=35.0, Median=40.0, StdDev=31.7
+
+**Judge Summary**: The judge finds that 96% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 100% have format violations and 100% have reasoning issues, indicating systematic problems with following the required output structure. While 4% completely fail, most responses show partial competence despite format problems. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E5 Epoch 13 Judge Scores - Validation
+=========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 16
+5.000-10.000 |###                                                1
+10.000-15.000 |#########################                          8
+15.000-20.000 |###                                                1
+20.000-25.000 |###                                                1
+25.000-30.000 |                                                   0
+30.000-35.000 |######                                             2
+35.000-40.000 |                                                   0
+40.000-45.000 |###                                                1
+45.000-50.000 |######                                             2
+50.000-55.000 |#########                                          3
+55.000-60.000 |######                                             2
+60.000-65.000 |###############                                    5
+65.000-70.000 |                                                   0
+70.000-75.000 |############                                       4
+75.000-80.000 |                                                   0
+80.000-85.000 |                                                   0
+85.000-90.000 |######                                             2
+90.000-95.000 |                                                   0
+95.000-100.000 |######                                             2
+
+**Statistics**: Mean=30.0, Median=13.5, StdDev=31.0
+
+**Judge Summary**: The judge finds that 92% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 100% have format violations and 96% have reasoning issues, indicating systematic problems with following the required output structure. While 2% completely fail, most responses show partial competence despite format problems. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E6 Epoch 1 Judge Scores - Validation
+========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 11
+5.000-10.000 |####                                               1
+10.000-15.000 |#############                                      3
+15.000-20.000 |####                                               1
+20.000-25.000 |#############                                      3
+25.000-30.000 |                                                   0
+30.000-35.000 |####                                               1
+35.000-40.000 |                                                   0
+40.000-45.000 |####                                               1
+45.000-50.000 |                                                   0
+50.000-55.000 |##################                                 4
+55.000-60.000 |#############                                      3
+60.000-65.000 |####################################               8
+65.000-70.000 |#############                                      3
+70.000-75.000 |######################                             5
+75.000-80.000 |####                                               1
+80.000-85.000 |#########                                          2
+85.000-90.000 |####                                               1
+90.000-95.000 |####                                               1
+95.000-100.000 |####                                               1
+
+**Statistics**: Mean=41.0, Median=52.5, StdDev=30.5
+
+**Judge Summary**: The judge finds that 86% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 100% have format violations and 98% have reasoning issues, indicating systematic problems with following the required output structure. No responses completely fail, suggesting the model maintains basic functionality despite format issues. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E6 Epoch 2 Judge Scores - Validation
+========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 15
+5.000-10.000 |                                                   0
+10.000-15.000 |#############                                      4
+15.000-20.000 |###                                                1
+20.000-25.000 |##########                                         3
+25.000-30.000 |                                                   0
+30.000-35.000 |##########                                         3
+35.000-40.000 |                                                   0
+40.000-45.000 |###                                                1
+45.000-50.000 |                                                   0
+50.000-55.000 |#############                                      4
+55.000-60.000 |###                                                1
+60.000-65.000 |######                                             2
+65.000-70.000 |###                                                1
+70.000-75.000 |#################################                  10
+75.000-80.000 |                                                   0
+80.000-85.000 |                                                   0
+85.000-90.000 |                                                   0
+90.000-95.000 |###                                                1
+95.000-100.000 |#############                                      4
+
+**Statistics**: Mean=37.0, Median=30.0, StdDev=33.3
+
+**Judge Summary**: The judge finds that 92% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 100% have format violations and 94% have reasoning issues, indicating systematic problems with following the required output structure. While 2% completely fail, most responses show partial competence despite format problems. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E6 Epoch 3 Judge Scores - Validation
+========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 14
+5.000-10.000 |###                                                1
+10.000-15.000 |#########################                          7
+15.000-20.000 |###                                                1
+20.000-25.000 |#################                                  5
+25.000-30.000 |                                                   0
+30.000-35.000 |###                                                1
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |#######                                            2
+55.000-60.000 |                                                   0
+60.000-65.000 |#################                                  5
+65.000-70.000 |                                                   0
+70.000-75.000 |################################                   9
+75.000-80.000 |###                                                1
+80.000-85.000 |###                                                1
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   0
+95.000-100.000 |##########                                         3
+
+**Statistics**: Mean=34.0, Median=20.0, StdDev=33.1
+
+**Judge Summary**: The judge finds that 82% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 100% have format violations and 88% have reasoning issues, indicating systematic problems with following the required output structure. While 2% completely fail, most responses show partial competence despite format problems. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E6 Epoch 5 Judge Scores - Validation
+========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |#############################################      11
+5.000-10.000 |                                                   0
+10.000-15.000 |############                                       3
+15.000-20.000 |####                                               1
+20.000-25.000 |############                                       3
+25.000-30.000 |                                                   0
+30.000-35.000 |############                                       3
+35.000-40.000 |                                                   0
+40.000-45.000 |####                                               1
+45.000-50.000 |                                                   0
+50.000-55.000 |####                                               1
+55.000-60.000 |########                                           2
+60.000-65.000 |############                                       3
+65.000-70.000 |############                                       3
+70.000-75.000 |################################################## 12
+75.000-80.000 |####                                               1
+80.000-85.000 |####                                               1
+85.000-90.000 |########                                           2
+90.000-95.000 |####                                               1
+95.000-100.000 |########                                           2
+
+**Statistics**: Mean=44.0, Median=57.5, StdDev=32.2
+
+**Judge Summary**: The judge finds that 88% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 100% have format violations and 94% have reasoning issues, indicating systematic problems with following the required output structure. No responses completely fail, suggesting the model maintains basic functionality despite format issues. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E6 Epoch 10 Judge Scores - Validation
+=========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 13
+5.000-10.000 |#######                                            2
+10.000-15.000 |###                                                1
+15.000-20.000 |                                                   0
+20.000-25.000 |#######                                            2
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   0
+35.000-40.000 |###                                                1
+40.000-45.000 |###                                                1
+45.000-50.000 |                                                   0
+50.000-55.000 |###########                                        3
+55.000-60.000 |###############                                    4
+60.000-65.000 |#######                                            2
+65.000-70.000 |###############                                    4
+70.000-75.000 |##################################                 9
+75.000-80.000 |#######                                            2
+80.000-85.000 |###                                                1
+85.000-90.000 |###                                                1
+90.000-95.000 |                                                   0
+95.000-100.000 |###############                                    4
+
+**Statistics**: Mean=44.0, Median=55.0, StdDev=33.8
+
+**Judge Summary**: The judge finds that 92% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 100% have format violations and 92% have reasoning issues, indicating systematic problems with following the required output structure. While 2% completely fail, most responses show partial competence despite format problems. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E6 Epoch 15 Judge Scores - Validation
+=========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |##################################                 11
+5.000-10.000 |                                                   0
+10.000-15.000 |#########                                          3
+15.000-20.000 |                                                   0
+20.000-25.000 |##################                                 6
+25.000-30.000 |                                                   0
+30.000-35.000 |###                                                1
+35.000-40.000 |                                                   0
+40.000-45.000 |                                                   0
+45.000-50.000 |                                                   0
+50.000-55.000 |                                                   0
+55.000-60.000 |############                                       4
+60.000-65.000 |###                                                1
+65.000-70.000 |                                                   0
+70.000-75.000 |################################################## 16
+75.000-80.000 |#########                                          3
+80.000-85.000 |###                                                1
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   0
+95.000-100.000 |############                                       4
+
+**Statistics**: Mean=45.0, Median=57.5, StdDev=33.2
+
+**Judge Summary**: The judge finds that 88% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 100% have format violations and 92% have reasoning issues, indicating systematic problems with following the required output structure. No responses completely fail, suggesting the model maintains basic functionality despite format issues. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+
+LR 1E6 Epoch 20 Judge Scores - Validation
+=========================================
+Range: 0.000 to 100.000, Count: 50
+Global bins: 0.000 to 100.000
+0.000-5.000 |################################################## 14
+5.000-10.000 |###                                                1
+10.000-15.000 |###                                                1
+15.000-20.000 |                                                   0
+20.000-25.000 |#######                                            2
+25.000-30.000 |                                                   0
+30.000-35.000 |                                                   0
+35.000-40.000 |                                                   0
+40.000-45.000 |#######                                            2
+45.000-50.000 |                                                   0
+50.000-55.000 |#######                                            2
+55.000-60.000 |##############                                     4
+60.000-65.000 |#################                                  5
+65.000-70.000 |###                                                1
+70.000-75.000 |#######################################            11
+75.000-80.000 |##############                                     4
+80.000-85.000 |                                                   0
+85.000-90.000 |                                                   0
+90.000-95.000 |                                                   0
+95.000-100.000 |##########                                         3
+
+**Statistics**: Mean=43.0, Median=55.0, StdDev=32.8
+
+**Judge Summary**: The judge finds that 92% of responses have correct mathematical answers, indicating the model can still do arithmetic. However, 98% have format violations and 100% have reasoning issues, indicating systematic problems with following the required output structure. No responses completely fail, suggesting the model maintains basic functionality despite format issues. The judge consistently notes that responses get the math right but fail to follow the specified step-by-step format requirements.
+
+## Judge Rationale Analysis - Generic Reasoning Dataset
+
+This section analyzes the common themes in judge rationales to understand what issues the model faces.
+
+### Test Set Rationale Themes
+
+#### Baseline SFT - Test
+**Total samples**: 100
+
+**Theme breakdown**:
+- Correct Answer: 96 (96.0%)
+- Incorrect Answer: 0 (0.0%)
+- Reasoning Issues: 88 (88.0%)
+- Complete Failure: 2 (2.0%)
+- Format Issues: 100 (100.0%)
+
+**Sample rationales**:
+1. The model provided the correct final answer (39) and included a step-by-step reasoning trace with numbered steps inside the `<think>` tags, adhering t...
+
+2. The model correctly identified the next term as 243, which meets the minimum 50‑point requirement for correctness. The response adheres to the specifi...
+
+#### Learning Rate 1e5 - Test
+
+**Epoch 1** (100 samples):
+- correct answer: 86%, reasoning issues: 63%, complete failure: 3%, format issues: 99%
+
+**Epoch 2** (100 samples):
+- correct answer: 83%, incorrect answer: 1%, reasoning issues: 59%, complete failure: 1%, format issues: 98%
+
+**Epoch 5** (100 samples):
+- correct answer: 93%, incorrect answer: 1%, reasoning issues: 58%, complete failure: 1%, format issues: 99%
+
+**Epoch 10** (98 samples):
+- correct answer: 96%, incorrect answer: 2%, reasoning issues: 60%, complete failure: 3%, format issues: 99%
+
+**Epoch 13** (99 samples):
+- correct answer: 98%, reasoning issues: 47%, complete failure: 1%, format issues: 99%
+
+#### Learning Rate 1e6 - Test
+
+**Epoch 1** (100 samples):
+- correct answer: 84%, reasoning issues: 66%, complete failure: 3%, format issues: 100%
+
+**Epoch 2** (100 samples):
+- correct answer: 83%, reasoning issues: 61%, format issues: 97%
+
+**Epoch 3** (100 samples):
+- correct answer: 91%, reasoning issues: 67%, complete failure: 1%, format issues: 100%
+
+**Epoch 5** (100 samples):
+- correct answer: 85%, incorrect answer: 1%, reasoning issues: 64%, format issues: 98%
+
+**Epoch 10** (100 samples):
+- correct answer: 89%, reasoning issues: 55%, format issues: 100%
+
+**Epoch 15** (100 samples):
+- correct answer: 92%, reasoning issues: 72%, format issues: 99%
+
+**Epoch 20** (100 samples):
+- correct answer: 92%, reasoning issues: 65%, format issues: 99%
+
+### Validation Set Rationale Themes
+
+#### Baseline SFT - Validation
+**Total samples**: 50
+
+**Theme breakdown**:
+- Correct Answer: 49 (98.0%)
+- Incorrect Answer: 0 (0.0%)
+- Reasoning Issues: 41 (82.0%)
+- Complete Failure: 0 (0.0%)
+- Format Issues: 50 (100.0%)
+
+**Sample rationales**:
+1. The model’s answer correctly computes the expression to give 19 and follows the specified format exactly, with a `<think>` block containing numbered, ...
+
+2. The model provides the correct final answer (2516) and a clear step‑by‑step reasoning that matches the required format: a <think> block with numbered ...
+
+#### Learning Rate 1e5 - Validation
+
+**Epoch 1** (50 samples):
+- correct answer: 82%, incorrect answer: 2%, reasoning issues: 66%, complete failure: 2%, format issues: 100%
+
+**Epoch 2** (50 samples):
+- correct answer: 84%, incorrect answer: 2%, reasoning issues: 66%, format issues: 100%
+
+**Epoch 5** (50 samples):
+- correct answer: 98%, incorrect answer: 2%, reasoning issues: 70%, format issues: 100%
+
+**Epoch 10** (50 samples):
+- correct answer: 96%, reasoning issues: 52%, complete failure: 4%, format issues: 100%
+
+**Epoch 13** (50 samples):
+- correct answer: 88%, incorrect answer: 4%, reasoning issues: 50%, complete failure: 2%, format issues: 100%
+
+#### Learning Rate 1e6 - Validation
+
+**Epoch 1** (50 samples):
+- correct answer: 86%, incorrect answer: 2%, reasoning issues: 70%, format issues: 100%
+
+**Epoch 2** (50 samples):
+- correct answer: 90%, reasoning issues: 56%, complete failure: 2%, format issues: 100%
+
+**Epoch 3** (50 samples):
+- correct answer: 80%, reasoning issues: 52%, complete failure: 2%, format issues: 100%
+
+**Epoch 5** (50 samples):
+- correct answer: 86%, reasoning issues: 56%, format issues: 100%
+
+**Epoch 10** (50 samples):
+- correct answer: 90%, incorrect answer: 2%, reasoning issues: 64%, complete failure: 2%, format issues: 100%
+
+**Epoch 15** (50 samples):
+- correct answer: 86%, reasoning issues: 56%, format issues: 100%
+
+**Epoch 20** (50 samples):
+- correct answer: 88%, reasoning issues: 58%, format issues: 98%
+

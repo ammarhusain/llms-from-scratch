@@ -1,0 +1,75 @@
+
+============================================================
+Logging to file: /mnt/task_wrapper/user_output/artifacts/qwen-3-0.6B-sft-reason_e1-grpo-bkl0.01_e2-grpo_log.txt
+============================================================
+
+
+============================================================
+GENERATING TEST DATA RESPONSES
+============================================================
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Analysis Summary:
+  Total entries: 100
+  Correct answers: 0/100 (0.0%)
+  Has reasoning: 100/100 (100.0%)
+  Proper format: 100/100 (100.0%)
+  Average reward: 57.770
+  Min reward: 51.579
+  Max reward: 59.149
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Analysis Summary:
+  Total entries: 50
+  Correct answers: 0/50 (0.0%)
+  Has reasoning: 50/50 (100.0%)
+  Proper format: 50/50 (100.0%)
+  Average reward: 58.049
+  Min reward: 54.595
+  Max reward: 59.149
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Error parsing score for entry: <|im_start|>system
+Below is an instruction that de...
+Judge response: ...
+
+Analysis Summary:
+  Total entries: 50
+  Correct answers: 0/50 (0.0%)
+  Has reasoning: 50/50 (100.0%)
+  Proper format: 50/50 (100.0%)
+  Average reward: 58.038
+  Min reward: 54.595
+  Max reward: 59.149
+Test responses saved to /mnt/task_wrapper/user_output/artifacts/qwen-3-0.6B-sft-reason_e1-grpo-bkl0.01_e2_a.json
+============================================================
+
+============================================================
+Training completed!
+Full training log saved to: /mnt/task_wrapper/user_output/artifacts/qwen-3-0.6B-sft-reason_e1-grpo-bkl0.01_e2-grpo_log.txt
+============================================================

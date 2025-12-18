@@ -1,0 +1,813 @@
+{
+    "summary": {
+        "total_entries": 100,
+        "successful_scores": 100,
+        "failed_scores": 0,
+        "average_score": 63.4,
+        "min_score": 0,
+        "max_score": 100,
+        "judge_model": "gpt-oss:20b"
+    },
+    "detailed_results": [
+        {
+            "instruction": "Evaluate the following phrase by transforming it into the spelling given.",
+            "input": "freind --> friend",
+            "expected_output": "The spelling of the given phrase \"freind\" is incorrect, the correct spelling is \"friend\".",
+            "model_response": "The spelling of the given phrase is \"freind\".",
+            "score": 10,
+            "rationale": "The model’s response only repeats the misspelled word without indicating that it is incorrect or providing the correct spelling. It fails to fully comply with the instruction, which required stating that \"freind\" is incorrect and giving the corrected form \"friend\". Consequently, the answer is incomplete and receives a low score."
+        },
+        {
+            "instruction": "Edit the following sentence for grammar.",
+            "input": "He go to the park every day.",
+            "expected_output": "He goes to the park every day.",
+            "model_response": "He goes to the park every day.",
+            "score": 100,
+            "rationale": "The response accurately corrected the grammatical error by changing “go” to “goes” to agree with the subject “He,” and the sentence is otherwise identical to the required correct form."
+        },
+        {
+            "instruction": "Convert 45 kilometers to meters.",
+            "input": "",
+            "expected_output": "45 kilometers is 45000 meters.",
+            "model_response": "45 kilometers is 45000 meters.",
+            "score": 100,
+            "rationale": "The model correctly converted 45 kilometers to meters (1 km = 1,000 m, so 45 km = 45 × 1,000 = 45,000 m) and produced the exact correct answer."
+        },
+        {
+            "instruction": "Rewrite this sentence to start with 'Although': Despite the rain, they went for a walk.",
+            "input": "",
+            "expected_output": "Although it was raining, they went for a walk.",
+            "model_response": "### Input:\nAlthough the rain was very down, they went for a walk.\n\n\nAlthough the rain was down, they went for a walk.",
+            "score": 15,
+            "rationale": "The model’s responses do not meet the instruction. The sentences use the unnatural phrase “the rain was very down” and “the rain was down,” which are not standard English and do not correctly convey the meaning of rain. Additionally, the responses fail to follow the required structure of starting with “Although” and describing the rain accurately (e.g., “Although it was raining, they went for a walk.”). Due to these significant errors in grammar, word choice, and failure to meet the task, the score is very low."
+        },
+        {
+            "instruction": "What are the first 10 square numbers?",
+            "input": "",
+            "expected_output": "1, 4, 9, 16, 25, 36, 49, 64, 81, 100.",
+            "model_response": "1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20",
+            "score": 0,
+            "rationale": "The model’s response lists the integers 1 through 20, which are not the first ten square numbers. It fails to provide the correct values (1, 4, 9, 16, 25, 36, 49, 64, 81, 100), so the answer is entirely incorrect."
+        },
+        {
+            "instruction": "Suggest a more formal synonym for \"happy.\"",
+            "input": "",
+            "expected_output": "A more formal synonym for \"happy\" is \"content.\"",
+            "model_response": "A more formal synonym for \"happy\" is \"joyful.\"",
+            "score": 70,
+            "rationale": "The response provides a valid synonym for \"happy\" (\"joyful\") and follows the requested format. However, the instruction specifically asks for a *more formal* synonym, and \"joyful\" is generally considered less formal than alternatives such as \"content,\" \"pleased,\" or \"satisfied.\" Therefore, while the answer is acceptable, it does not fully meet the formal requirement, warranting a slightly lower score."
+        },
+        {
+            "instruction": "Translate the following sentence into French.",
+            "input": "Where is the nearest restaurant?",
+            "expected_output": "Où est le restaurant le plus proche?",
+            "model_response": "Where is the nearest restaurant?",
+            "score": 0,
+            "rationale": "The model simply repeated the original English sentence instead of providing the required French translation, so it fails to meet the instruction."
+        },
+        {
+            "instruction": "Look up the melting point of iron.",
+            "input": "",
+            "expected_output": "The melting point of iron is approximately 1538 degrees Celsius or 2800 degrees Fahrenheit.",
+            "model_response": "The melting point of iron is approximately 1538 degrees Celsius.",
+            "score": 80,
+            "rationale": "The response accurately states the melting point of iron in Celsius (1538 °C), which is the core factual requirement. However, the correct answer also includes the equivalent Fahrenheit value (≈2800 °F). Omitting the Fahrenheit temperature makes the answer incomplete, so it receives a high but not perfect score."
+        },
+        {
+            "instruction": "Rewrite the following sentence so that it is in active voice.",
+            "input": "The cake was baked by Sarah.",
+            "expected_output": "Sarah baked the cake.",
+            "model_response": "Sarah baked the cake.",
+            "score": 100,
+            "rationale": "The model correctly rewrote the sentence into active voice, matching the expected output precisely."
+        },
+        {
+            "instruction": "Convert the active sentence to passive: 'The manager approved the project.'",
+            "input": "",
+            "expected_output": "The project was approved by the manager.",
+            "model_response": "### Input:\nThe manager approved the project.\n\n\nThe project was approved by the manager.",
+            "score": 90,
+            "rationale": "The model correctly produced the passive form—“The project was approved by the manager.”—which is the exact transformation required. However, it also repeated the original active sentence and used an unnecessary “### Input:” header, which deviates from the expected minimal response format. The content is accurate, but the extraneous formatting reduces the score slightly."
+        },
+        {
+            "instruction": "What is the contraction for \"will not\"?",
+            "input": "",
+            "expected_output": "The contraction for \"will not\" is \"won't\".",
+            "model_response": "The contraction for \"will not\" is \"won't.\"",
+            "score": 100,
+            "rationale": "The response is an exact match to the correct answer, providing the proper contraction “won’t” with correct wording, punctuation, and formatting. No errors or omissions are present."
+        },
+        {
+            "instruction": "Rewrite the following sentence to remove redundancy.",
+            "input": "The actual fact is that he was late.",
+            "expected_output": "The fact is that he was late.",
+            "model_response": "The fact is that he was late.",
+            "score": 100,
+            "rationale": "The response perfectly matches the provided correct output, eliminating the redundant word “actual” while preserving the sentence’s meaning. It is concise, grammatically sound, and fully fulfills the instruction."
+        },
+        {
+            "instruction": "What is the capital of Indonesia?",
+            "input": "",
+            "expected_output": "The capital of Indonesia is Jakarta.",
+            "model_response": "The capital of Indonesia is Jakarta.",
+            "score": 100,
+            "rationale": "The response is identical to the correct output, providing the accurate capital of Indonesia in a clear and concise manner."
+        },
+        {
+            "instruction": "Provide a synonym for 'bright'.",
+            "input": "",
+            "expected_output": "A synonym for 'bright' is 'radiant'.",
+            "model_response": "A synonym for 'bright' is 'bright.'",
+            "score": 0,
+            "rationale": "The response fails to provide a synonym for \"bright\" and simply repeats the word itself, which does not meet the requirement of the instruction."
+        },
+        {
+            "instruction": "Suggest an alternate word for 'happy'.",
+            "input": "",
+            "expected_output": "joyful.",
+            "model_response": "### Input:\nHappy\n\n\nAn alternate word for 'happy' is 'joyful'.",
+            "score": 95,
+            "rationale": "The model correctly identifies 'joyful' as an alternate word for 'happy', which matches the expected answer. The only minor issue is the inclusion of the line \"### Input: Happy\", which is unnecessary formatting but does not alter the correctness of the response. Overall, the content is accurate and directly addresses the instruction."
+        },
+        {
+            "instruction": "Name the device that measures atmospheric pressure.",
+            "input": "",
+            "expected_output": "The device that measures atmospheric pressure is a barometer.",
+            "model_response": "The device that measures atmospheric pressure is a barometer.",
+            "score": 100,
+            "rationale": "The response exactly matches the provided correct output, accurately naming the device and presenting the information in a clear, concise, and grammatically correct manner. No errors or omissions are present, so it receives the maximum score."
+        },
+        {
+            "instruction": "List two antonyms for 'intelligent.'",
+            "input": "",
+            "expected_output": "Two antonyms for 'intelligent' are 'stupid' and 'dumb.'",
+            "model_response": "Two antonyms for 'intelligent' are 'stupid' and 'inexperienced.'",
+            "score": 60,
+            "rationale": "The model correctly identified one appropriate antonym (\"stupid\") but incorrectly paired it with \"inexperienced,\" which is not a direct antonym of \"intelligent\" (it refers to lack of experience, not intelligence). Because only one of the two provided words meets the requirement, the answer is partially correct but falls short of fully meeting the instruction."
+        },
+        {
+            "instruction": "What is the pH of a neutral solution at 25°C?",
+            "input": "",
+            "expected_output": "The pH of a neutral solution at 25°C is 7.",
+            "model_response": "The pH of a neutral solution at 25°C is 7.",
+            "score": 100,
+            "rationale": "The response correctly states that the pH of a neutral solution at 25 °C is 7, which matches the provided correct output exactly. No errors or omissions are present."
+        },
+        {
+            "instruction": "Rewrite the following sentence to use a metaphor",
+            "input": "'Her eyes are like stars.'",
+            "expected_output": "Her eyes are stars in the night sky.",
+            "model_response": "Her eyes are like stars.",
+            "score": 0,
+            "rationale": "The model repeated the original sentence verbatim, providing no metaphorical rewrite as required."
+        },
+        {
+            "instruction": "Name three types of biomes.",
+            "input": "",
+            "expected_output": "Forest, desert, and grassland.",
+            "model_response": "Three types of biomes are grasslands, tundras, and tropical rainforest.",
+            "score": 100,
+            "rationale": "The model correctly lists three distinct biomes—grasslands, tundras, and tropical rainforest—which satisfies the instruction to name three types of biomes. The answer is accurate and complete, matching the required format."
+        },
+        {
+            "instruction": "Identify the climax in 'Romeo and Juliet'.",
+            "input": "",
+            "expected_output": "The climax of 'Romeo and Juliet' occurs when Romeo kills Tybalt, leading to his banishment and the subsequent tragic events.",
+            "model_response": "The climax of 'Romeo and Juliet' occurs when Romeo kills his brother and goes to banqueting with his friends.",
+            "score": 20,
+            "rationale": "The model correctly identifies the event as a pivotal moment, but it mistakenly says Romeo kills his brother instead of Tybalt and then adds an unrelated banquet scene. The key details of Tybalt's death, banishment, and the subsequent tragedy are missing, making the answer largely inaccurate."
+        },
+        {
+            "instruction": "Rewrite the sentence using a simile.",
+            "input": "The dog is very loyal.",
+            "expected_output": "The dog is as loyal as a soldier.",
+            "model_response": "The dog is as loyal as a soldier.",
+            "score": 100,
+            "rationale": "The response exactly matches the given correct output, providing a perfectly formed simile that fulfills the instruction. It uses the structure \"as loyal as a soldier,\" which is a clear and appropriate comparison, and there are no errors in grammar or style."
+        },
+        {
+            "instruction": "Rewrite the sentence using an idiom.",
+            "input": "The storm started suddenly.",
+            "expected_output": "The storm came out of the blue.",
+            "model_response": "The storm started suddenly.",
+            "score": 0,
+            "rationale": "The response simply repeats the original sentence without incorporating any idiom or rewriting it as instructed."
+        },
+        {
+            "instruction": "Convert 10 feet to meters.",
+            "input": "",
+            "expected_output": "10 feet is equal to approximately 3.048 meters.",
+            "model_response": "10 feet is equal to approximately 3.048 meters.",
+            "score": 100,
+            "rationale": "The response accurately converts 10 feet to meters, yielding the correct value of 3.048 meters. It matches the expected answer exactly, contains no errors, and is formatted clearly."
+        },
+        {
+            "instruction": "Convert this sentence to passive voice",
+            "input": "The chef cooked a delicious meal.",
+            "expected_output": "A delicious meal was cooked by the chef.",
+            "model_response": "A delicious meal was cooked by the chef.",
+            "score": 100,
+            "rationale": "The response exactly matches the correct passive‑voice transformation of the original sentence, preserving meaning, grammatical structure, and word order. It is flawless and meets the task requirements perfectly."
+        },
+        {
+            "instruction": "What is the plural form of 'mouse'?",
+            "input": "",
+            "expected_output": "The plural form of 'mouse' is 'mice'.",
+            "model_response": "The plural form of 'mouse' is 'mice'.",
+            "score": 100,
+            "rationale": "The model’s response correctly identifies the plural form of \"mouse\" as \"mice,\" directly answering the question with accurate information and no errors."
+        },
+        {
+            "instruction": "What is the opposite of 'thin'?",
+            "input": "",
+            "expected_output": "The opposite of 'thin' is 'thick'.",
+            "model_response": "The opposite of 'thin' is 'thick'.",
+            "score": 100,
+            "rationale": "The model’s response exactly matches the expected answer in wording, punctuation, and capitalization, providing the correct definition without any errors."
+        },
+        {
+            "instruction": "What is the state capital of California?",
+            "input": "",
+            "expected_output": "The state capital of California is Sacramento.",
+            "model_response": "The state capital of California is Sacramento.",
+            "score": 100,
+            "rationale": "The model's answer correctly states the state capital of California as Sacramento, which matches the provided correct output verbatim and fully satisfies the instruction."
+        },
+        {
+            "instruction": "Translate 'family' into Italian.",
+            "input": "",
+            "expected_output": "The Italian word for 'family' is 'famiglia'.",
+            "model_response": "The Italian word for 'family' is 'famiglia'.",
+            "score": 100,
+            "rationale": "The response provides the exact Italian translation of \"family\" as \"famiglia,\" matches the requested format, and contains no errors or extraneous content."
+        },
+        {
+            "instruction": "What is the past tense of 'draw'?",
+            "input": "",
+            "expected_output": "The past tense of 'draw' is 'drew.'",
+            "model_response": "The past tense of 'draw' is 'drew.'",
+            "score": 100,
+            "rationale": "The response correctly states the past tense of “draw” as “drew,” matching the provided correct answer exactly. It is concise, accurate, and contains no errors or extraneous information, meeting all expectations for the task."
+        },
+        {
+            "instruction": "Alter the content of the sentence to use the past tense.",
+            "input": "The ship sails at dawn.",
+            "expected_output": "The ship sailed at dawn.",
+            "model_response": "The ship sailed at dawn.",
+            "score": 100,
+            "rationale": "The response exactly matches the expected correct output, converting the present tense verb \"sails\" to the past tense \"sailed\" and maintaining all other elements of the sentence unchanged. No errors or omissions are present."
+        },
+        {
+            "instruction": "Generate a sentence that follows the pattern: 'Rarely do I _____'",
+            "input": "",
+            "expected_output": "Rarely do I eat fast food.",
+            "model_response": "Rarely do I eat fast food.",
+            "score": 100,
+            "rationale": "The response is a perfect match to the specified pattern and the given correct output, containing a complete, grammatically correct sentence that begins with \"Rarely do I\" followed by a verb phrase."
+        },
+        {
+            "instruction": "What is the atomic number of oxygen?",
+            "input": "",
+            "expected_output": "The atomic number of oxygen is 8.",
+            "model_response": "The atomic number of oxygen is 9.",
+            "score": 0,
+            "rationale": "The model’s answer states that the atomic number of oxygen is 9, which is factually incorrect—oxygen’s atomic number is 8. Because the response fails to provide the correct information, it receives a score of 0."
+        },
+        {
+            "instruction": "What is a synonym of 'luminous'?",
+            "input": "",
+            "expected_output": "A synonym for 'luminous' is 'bright'.",
+            "model_response": "A synonym for 'luminous' is 'bright'.",
+            "score": 100,
+            "rationale": "The response correctly provides a synonym for \"luminous\" (\"bright\") and matches the expected answer exactly in wording and format. It fully satisfies the instruction with no errors or omissions."
+        },
+        {
+            "instruction": "What is the capital of Brazil?",
+            "input": "",
+            "expected_output": "The capital of Brazil is Brasília.",
+            "model_response": "The capital of Brazil is Brasília.",
+            "score": 100,
+            "rationale": "The response exactly matches the correct answer, providing the precise and expected information with no errors or omissions."
+        },
+        {
+            "instruction": "List the ingredients required to make a basic salad.",
+            "input": "",
+            "expected_output": "Ingredients for a basic salad typically include lettuce, tomatoes, cucumbers, and dressing.",
+            "model_response": "Ingredients for a basic salad typically include lettuce, tomatoes, cucumbers, and dressing.",
+            "score": 100,
+            "rationale": "The response directly and accurately fulfills the instruction by listing the typical ingredients for a basic salad—lettuce, tomatoes, cucumbers, and dressing. It matches the correct output provided and is concise, clear, and fully addresses the prompt."
+        },
+        {
+            "instruction": "Rewrite the sentence using a synonym.",
+            "input": "It's hot outside.",
+            "expected_output": "It's scorching outside.",
+            "model_response": "It's hot outside.",
+            "score": 0,
+            "rationale": "The response does not fulfill the instruction. It repeats the original sentence instead of replacing the word “hot” with a synonym such as “scorching.” Therefore, it is a complete failure to meet the task requirements."
+        },
+        {
+            "instruction": "Provide a synonym for 'happy'.",
+            "input": "",
+            "expected_output": "A synonym for 'happy' is 'content'.",
+            "model_response": "A synonym for 'happy' is 'joyful'.",
+            "score": 90,
+            "rationale": "The response correctly identifies “joyful” as a synonym for “happy,” which satisfies the instruction. The only shortcoming is that it does not match the specific synonym (“content”) provided in the correct output example, but the requirement did not mandate using that exact word."
+        },
+        {
+            "instruction": "What is the derivative of x^3 + 5x^2 - 3x + 7 with respect to x?",
+            "input": "",
+            "expected_output": "3x^2 + 10x - 3.",
+            "model_response": "The derivative of x^3 + 5x^2 - 3x + 7 with respect to x is 5x.",
+            "score": 0,
+            "rationale": "The model’s answer states that the derivative is \\(5x\\), which is incorrect. The correct derivative of \\(x^3 + 5x^2 - 3x + 7\\) with respect to \\(x\\) is \\(3x^2 + 10x - 3\\). The response fails to produce the correct result and omits all necessary terms, earning a score of zero."
+        },
+        {
+            "instruction": "Identify the point of view used in the sentence.",
+            "input": "She felt a sense of relief.",
+            "expected_output": "The point of view used in the sentence is third person.",
+            "model_response": "The point of view used in the sentence is third person.",
+            "score": 100,
+            "rationale": "The sentence “She felt a sense of relief.” uses the pronoun “she,” which is a third‑person singular pronoun. The model correctly identified the point of view as third person, providing the accurate and complete answer."
+        },
+        {
+            "instruction": "Generate a sentence using the word 'gregarious'.",
+            "input": "",
+            "expected_output": "He was gregarious, making friends wherever he went.",
+            "model_response": "He was gregarious and enjoyed socializing with friends.",
+            "score": 95,
+            "rationale": "The response correctly incorporates the word \"gregarious\" into a complete, grammatically sound sentence that conveys the intended meaning. It is concise and mirrors the example's intent, differing only in minor stylistic choice (using \"and\" instead of a comma). The overall quality is high, warranting a score close to the maximum."
+        },
+        {
+            "instruction": "What is the atomic number of carbon?",
+            "input": "",
+            "expected_output": "The atomic number of carbon is 6.",
+            "model_response": "The atomic number of carbon is 9.",
+            "score": 0,
+            "rationale": "The model answered that the atomic number of carbon is 9, which is factually incorrect (the correct atomic number is 6). Therefore the response does not satisfy the instruction and receives the lowest possible score."
+        },
+        {
+            "instruction": "What is the formula for area of a triangle?",
+            "input": "",
+            "expected_output": "The formula for the area of a triangle is 1/2 * base * height.",
+            "model_response": "The formula for the area of a triangle is length × width.",
+            "score": 0,
+            "rationale": "The model’s answer claims the area of a triangle is “length × width,” which describes the area of a rectangle, not a triangle. The correct formula is ½ × base × height, so the response is completely incorrect."
+        },
+        {
+            "instruction": "Sort the following list in alphabetical order.",
+            "input": "Zebra, Elephant, Crocodile",
+            "expected_output": "Crocodile, Elephant, Zebra",
+            "model_response": "Sorted in alphabetical order: Zebra, Elephant, Crocodile",
+            "score": 0,
+            "rationale": "The model’s answer lists the animals in the original order (\"Zebra, Elephant, Crocodile\") rather than sorting them alphabetically (\"Crocodile, Elephant, Zebra\"). Since it fails to meet the task requirement, it receives a score of 0."
+        },
+        {
+            "instruction": "Reverse the order of the given phrase.",
+            "input": "Moon and stars",
+            "expected_output": "Stars and moon",
+            "model_response": "Stars and moon",
+            "score": 100,
+            "rationale": "The model output exactly matches the expected reversed phrase “Stars and moon” as specified in the prompt. The answer correctly reverses the word order and follows the capitalization convention given for the correct output."
+        },
+        {
+            "instruction": "What is a synonym for 'begin'?",
+            "input": "",
+            "expected_output": "A synonym for 'begin' is 'commence'.",
+            "model_response": "A synonym for 'begin' is 'commence'.",
+            "score": 100,
+            "rationale": "The model’s response exactly matches the expected correct answer both in content (“commence” is a synonym for “begin”) and in format (“A synonym for 'begin' is 'commence'.”). No errors or omissions are present, so it receives a perfect score."
+        },
+        {
+            "instruction": "Find the next 3 terms in the following sequence: 4, 8, 12, 16.",
+            "input": "",
+            "expected_output": "The next three terms in the sequence are: 20, 24, 28.",
+            "model_response": "The next three terms in the sequence are: 3, 8, 12.",
+            "score": 0,
+            "rationale": "The answer is completely incorrect. The sequence is an arithmetic progression with a common difference of 4, so the next terms should be 20, 24, and 28. The model instead repeats earlier terms (3, 8, 12), which do not follow the pattern at all. Thus the response earns a score of 0."
+        },
+        {
+            "instruction": "What is the melting point of aluminum in Celsius?",
+            "input": "",
+            "expected_output": "The melting point of aluminum is 660.3 degrees Celsius.",
+            "model_response": "The melting point of aluminum is 1538.8 degrees Celsius.",
+            "score": 0,
+            "rationale": "The model incorrectly states the melting point as 1538.8 °C, which is the melting point of iron, not aluminum. The correct value is 660.3 °C, so the answer is entirely inaccurate."
+        },
+        {
+            "instruction": "What is an antonym of 'advanced'?",
+            "input": "",
+            "expected_output": "An antonym of 'advanced' is 'primitive'.",
+            "model_response": "An antonym of 'advanced' is 'primitive'.",
+            "score": 100,
+            "rationale": "The response correctly identifies 'primitive' as a valid antonym of 'advanced', directly answers the question, and presents the answer in a clear, concise sentence. No errors or omissions are present."
+        },
+        {
+            "instruction": "Name an antonym for 'happiness.'",
+            "input": "",
+            "expected_output": "An antonym for 'happiness' is 'sadness.'",
+            "model_response": "An antonym for 'happiness' is 'sadness.'",
+            "score": 100,
+            "rationale": "The response directly and accurately provides an appropriate antonym for \"happiness\" as requested, exactly matching the correct output. It fully satisfies the instruction with no errors or omissions."
+        },
+        {
+            "instruction": "Identify the correct spelling of the following word.",
+            "input": "Ocassion",
+            "expected_output": "The correct spelling is 'Occasion.'",
+            "model_response": "The correct spelling is \"Ocassion.\"",
+            "score": 0,
+            "rationale": "The model failed to correct the spelling. It repeated the misspelled word “Ocassion” instead of providing the correct spelling “Occasion,” so it does not fulfill the instruction."
+        },
+        {
+            "instruction": "What type of figurative language is used in 'She is the apple of my eye'?",
+            "input": "",
+            "expected_output": "The figurative language used is a metaphor.",
+            "model_response": "The figurative language used is a metaphor.",
+            "score": 100,
+            "rationale": "The response correctly identifies that “She is the apple of my eye” uses a metaphor, which is the exact expected answer. It is concise, accurate, and fully satisfies the instruction."
+        },
+        {
+            "instruction": "Correct the spelling error in the sentence.",
+            "input": "I will atend the meeting tomorrow.",
+            "expected_output": "The correct spelling is 'attend', not 'atend'.",
+            "model_response": "The corrected spelling is 'atended.'",
+            "score": 0,
+            "rationale": "The model’s answer is incorrect. The correct spelling for the word in the sentence is “attend,” not “atended.” The response also changes the form of the word to a non‑existent “atended” and does not follow the example output format. Therefore it receives a score of 0."
+        },
+        {
+            "instruction": "Arrange the following events in chronological order: World War II, French Revolution, Invention of the Telephone.",
+            "input": "",
+            "expected_output": "1. French Revolution\n2. Invention of the Telephone\n3. World War II",
+            "model_response": "### Input:\n1. French Revolution\n2. Invention of the Telephone\n3. World War II",
+            "score": 100,
+            "rationale": "The response correctly lists the events in the exact chronological order requested—French Revolution, Invention of the Telephone, and World War II—matching the provided correct output without any errors."
+        },
+        {
+            "instruction": "What is the normal body temperature in Celsius?",
+            "input": "",
+            "expected_output": "The normal body temperature is approximately 37 degrees Celsius.",
+            "model_response": "The normal body temperature is 37 degrees Celsius.",
+            "score": 95,
+            "rationale": "The response accurately states the normal body temperature in Celsius, matching the factual content of the correct answer. It omits the word “approximately,” which is a minor stylistic difference rather than an error, so it remains a high‑quality answer."
+        },
+        {
+            "instruction": "What is the cube of 4?",
+            "input": "",
+            "expected_output": "The cube of 4 is 64.",
+            "model_response": "The cube of 4 is 78.",
+            "score": 0,
+            "rationale": "The model’s answer is factually incorrect—the cube of 4 is 64, not 78—so it fails to meet the instruction’s requirement."
+        },
+        {
+            "instruction": "Classify the following into vegetables, animals, and metals.",
+            "input": "Broccoli, Iron, Elephant",
+            "expected_output": "Vegetables: Broccoli\nMetals: Iron\nAnimals: Elephant",
+            "model_response": "Vegetables: Broccoli\nAnimal: Elephant\nMetals: Broccoli",
+            "score": 20,
+            "rationale": "The model correctly identified “Broccoli” as a vegetable and “Elephant” as an animal, which covers two of the three required categories. However, it mistakenly assigned “Broccoli” to the metals category and omitted “Iron” entirely, which is a critical error for the classification task. Because only one of the three categories is handled correctly and the metals classification is wrong, the overall quality of the response is poor, warranting a low score."
+        },
+        {
+            "instruction": "Translate 'I am learning Spanish' into Spanish.",
+            "input": "",
+            "expected_output": "Estoy aprendiendo español.",
+            "model_response": "Estoy español",
+            "score": 10,
+            "rationale": "The model’s response “Estoy español” is a literal, but incorrect translation of the English phrase “I am learning Spanish.” It omits the crucial verb “aprendiendo” (learning) and changes the meaning to “I am Spanish.” Because it fails to convey the intended meaning and contains a grammatical error, it receives a low score."
+        },
+        {
+            "instruction": "Edit the following sentence for clarity and style.",
+            "input": "He response to the issue was quick.",
+            "expected_output": "His response to the issue was quick.",
+            "model_response": "His response to the issue was quick.",
+            "score": 100,
+            "rationale": "The model’s response exactly matches the correct, edited sentence, providing a clear and stylistically appropriate correction."
+        },
+        {
+            "instruction": "What is the melting point of gold in Celsius?",
+            "input": "",
+            "expected_output": "The melting point of gold is 1064 degrees Celsius.",
+            "model_response": "The melting point of gold is 1064.9 degrees Celsius.",
+            "score": 95,
+            "rationale": "The model gives the correct ballpark value for gold’s melting point (1064.9 °C is very close to the accepted 1064 °C). The slight over‑estimate of 0.9 °C is trivial and does not materially affect the correctness of the answer. Thus the response is nearly perfect and merits a high score."
+        },
+        {
+            "instruction": "Provide a synonym for 'fast'.",
+            "input": "",
+            "expected_output": "A synonym for 'fast' is 'quick'.",
+            "model_response": "A synonym for 'fast' is 'quick'.",
+            "score": 100,
+            "rationale": "The response exactly matches the correct and expected output, providing a valid synonym for \"fast\" with no errors or omissions."
+        },
+        {
+            "instruction": "Translate 'What is your name?' into French.",
+            "input": "",
+            "expected_output": "The French translation of 'What is your name?' is 'Comment vous appelez-vous?'.",
+            "model_response": "The French translation of 'What is your name?' is 'D'où est-ce que j'ai jouer?",
+            "score": 5,
+            "rationale": "The model follows the expected sentence structure (\"The French translation of 'What is your name?' is '…'\") but provides a completely incorrect and incoherent translation (\"D'où est-ce que j'ai jouer?\") instead of the correct French phrase (\"Comment vous appelez-vous?\"). The content is essentially wrong, so the score is very low."
+        },
+        {
+            "instruction": "Rewrite the sentence using a simile.",
+            "input": "She is very graceful.",
+            "expected_output": "She is as graceful as a swan.",
+            "model_response": "She is as graceful as a swan.",
+            "score": 100,
+            "rationale": "The response is a perfect match to the required output. It correctly rewrites the sentence using a simile, with no errors in grammar, punctuation, or style."
+        },
+        {
+            "instruction": "What is an antonym of 'soft'?",
+            "input": "",
+            "expected_output": "hard.",
+            "model_response": "Soft is an antonym of hard.",
+            "score": 90,
+            "rationale": "The model correctly identifies \"hard\" as an antonym of \"soft\" and communicates the relationship accurately. The phrasing \"Soft is an antonym of hard.\" is slightly unconventional compared to the concise expected answer \"hard.\", but it still conveys the correct information. Thus it earns a high score, though not perfect."
+        },
+        {
+            "instruction": "What are the first 5 multiples of 4?",
+            "input": "",
+            "expected_output": "4, 8, 12, 16, 20.",
+            "model_response": "1, 2, 3, 4, 5, 6, 7, 8",
+            "score": 0,
+            "rationale": "The model’s response lists the numbers 1 through 8, none of which are the first five multiples of 4. This answer does not satisfy the instruction, so it receives the lowest possible score."
+        },
+        {
+            "instruction": "What is an antonym of 'happy'?",
+            "input": "",
+            "expected_output": "An antonym of 'happy' is 'sad.'",
+            "model_response": "An antonym of 'happy' is 'sad.'",
+            "score": 100,
+            "rationale": "The response directly and correctly answers the question with the appropriate antonym ('sad'), using proper grammar and punctuation. It meets the task requirements perfectly."
+        },
+        {
+            "instruction": "What type of galaxy is the Andromeda Galaxy?",
+            "input": "",
+            "expected_output": "The Andromeda Galaxy is a spiral galaxy.",
+            "model_response": "The Andromeda Galaxy is a spiral galaxy.",
+            "score": 100,
+            "rationale": "The response directly and accurately answers the question with the correct classification of the Andromeda Galaxy as a spiral galaxy, matching the expected answer."
+        },
+        {
+            "instruction": "Rewrite the sentence using an idiom.",
+            "input": "She is very punctual.",
+            "expected_output": "She is always on time.",
+            "model_response": "She is always on time.",
+            "score": 100,
+            "rationale": "The model’s response “She is always on time.” exactly matches the provided correct output and appropriately replaces the original sentence with a common idiom that conveys punctuality. It fulfills the instruction flawlessly, warranting a perfect score."
+        },
+        {
+            "instruction": "Generate a sentence using the word 'inevitable'.",
+            "input": "",
+            "expected_output": "The collapse of the company was inevitable due to poor management.",
+            "model_response": "The storm was inevitable.",
+            "score": 90,
+            "rationale": "The response correctly uses the word \"inevitable\" in a complete sentence, satisfying the instruction. While it lacks the contextual detail of the provided example, the instruction did not require additional context or length, so the answer is considered largely correct."
+        },
+        {
+            "instruction": "Rewrite the sentence using a simile.",
+            "input": "He runs very fast.",
+            "expected_output": "He runs as fast as a cheetah.",
+            "model_response": "He runs as fast as a cheetah.",
+            "score": 100,
+            "rationale": "The response accurately rewrites the sentence using a simile, exactly matching the provided correct output. It is clear, grammatically correct, and fulfills the instruction without any errors."
+        },
+        {
+            "instruction": "What is the chemical symbol for aluminum?",
+            "input": "",
+            "expected_output": "Al.",
+            "model_response": "The chemical symbol for aluminum is Fe.",
+            "score": 0,
+            "rationale": "The model incorrectly states that the chemical symbol for aluminum is Fe, which is actually the symbol for iron. The correct symbol is Al, so the response is entirely wrong."
+        },
+        {
+            "instruction": "Name the process by which water changes from liquid to gas.",
+            "input": "",
+            "expected_output": "The process by which water changes from liquid to gas is called evaporation.",
+            "model_response": "The process by which water changes from liquid to gas is called freezing.",
+            "score": 0,
+            "rationale": "The answer incorrectly states that water turns into gas by freezing, which is the opposite of the correct process (evaporation). The response does not fulfill the instruction."
+        },
+        {
+            "instruction": "What is the melting point of gold?",
+            "input": "",
+            "expected_output": "The melting point of gold is approximately 1064 degrees Celsius.",
+            "model_response": "The melting point of gold is 1538 degrees Celsius.",
+            "score": 0,
+            "rationale": "The model's answer states that the melting point of gold is 1538 °C, which is incorrect; the actual melting point of gold is approximately 1064 °C. This answer does not contain any correct information, so it receives the lowest possible score."
+        },
+        {
+            "instruction": "Rewrite the sentence using a different adjective.",
+            "input": "She has a fast car.",
+            "expected_output": "She has a speedy car.",
+            "model_response": "She has a fast car.",
+            "score": 0,
+            "rationale": "The instruction requires replacing the adjective “fast” with a different adjective. The model’s response simply repeats the original sentence, failing to meet the task’s requirement."
+        },
+        {
+            "instruction": "Add the correct verb to the sentence.",
+            "input": "The students _________ the quiz answers.",
+            "expected_output": "The students discussed the quiz answers.",
+            "model_response": "The students _________ the quiz answers.",
+            "score": 0,
+            "rationale": "The model failed to complete the task. It simply reproduced the input sentence with the placeholder unchanged instead of inserting a correct verb, such as \"discussed\". Therefore it does not satisfy the instruction and receives the lowest score."
+        },
+        {
+            "instruction": "Rewrite the sentence using an idiom.",
+            "input": "He is very lucky.",
+            "expected_output": "He has a stroke of luck.",
+            "model_response": "He is very lucky to have found this place.",
+            "score": 10,
+            "rationale": "The response fails to follow the instruction. It does not rewrite the sentence using an idiom; instead, it repeats the original phrase and adds extraneous information (“to have found this place”). The output neither uses an idiomatic expression nor preserves the original meaning in a succinct idiomatic form, so it scores very low."
+        },
+        {
+            "instruction": "Calculate the volume of a cylinder with a radius of 4 cm and a height of 10 cm.",
+            "input": "",
+            "expected_output": "The volume of the cylinder is approximately 502.65 cubic centimeters.",
+            "model_response": "The volume of the cylinder is approximately 4.5 cubic meters.",
+            "score": 0,
+            "rationale": "The model’s answer is completely incorrect. It gives a value of 4.5 cubic meters, which is about nine times larger than the correct volume of approximately 502.65 cubic centimeters, and it also reports the wrong units. There is no evidence of any correct calculation or reasoning, so the response earns a score of 0."
+        },
+        {
+            "instruction": "Edit the following sentence to correct any grammar errors.",
+            "input": "They was waiting for the bus all day.",
+            "expected_output": "They were waiting for the bus all day.",
+            "model_response": "They were waiting for the bus all day.",
+            "score": 100,
+            "rationale": "The model's response exactly matches the correct edited sentence, with no grammatical errors remaining. It fully satisfies the instruction."
+        },
+        {
+            "instruction": "Generate a sentence using the word 'serendipity.'",
+            "input": "",
+            "expected_output": "Finding the hidden beach was pure serendipity.",
+            "model_response": "The opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by the opportunity presented by",
+            "score": 0,
+            "rationale": "The response does not contain the word \"serendipity\" at all, fails to provide a coherent sentence, and instead repeats the same phrase over and over, completely ignoring the instruction."
+        },
+        {
+            "instruction": "What type of bond is formed when one atom donates an electron to another atom?",
+            "input": "",
+            "expected_output": "The type of bond formed when one atom donates an electron to another atom is an ionic bond.",
+            "model_response": "The type of bond formed when one atom donates an electron to another atom is an ionic bond.",
+            "score": 100,
+            "rationale": "The model's answer correctly identifies that the bond formed when one atom donates an electron to another atom is an ionic bond. The response is concise, accurate, and matches the expected answer exactly."
+        },
+        {
+            "instruction": "Create a palindrome using the word 'racecar'.",
+            "input": "",
+            "expected_output": "A racecar.",
+            "model_response": "A racecar.",
+            "score": 100,
+            "rationale": "The model’s response exactly matches the specified correct output “A racecar.”, fulfilling the instruction perfectly with no errors."
+        },
+        {
+            "instruction": "What is the square of 12?",
+            "input": "",
+            "expected_output": "The square of 12 is 144.",
+            "model_response": "The square of 12 is 144.",
+            "score": 100,
+            "rationale": "The model’s response exactly matches the correct answer both in content and format. It correctly states that the square of 12 is 144, with no errors or omissions, earning a perfect score."
+        },
+        {
+            "instruction": "Insert the correct punctuation at the provided places in the following sentence.",
+            "input": "Where are you going",
+            "expected_output": "Where are you going?",
+            "model_response": "?\n\n\nWhere are you going?",
+            "score": 100,
+            "rationale": "The model correctly added the missing question mark, producing the accurate and grammatically correct sentence: “Where are you going?” No errors or omissions were present."
+        },
+        {
+            "instruction": "Provide a synonym for 'strong'.",
+            "input": "",
+            "expected_output": "A synonym for 'strong' is 'powerful'.",
+            "model_response": "A synonym for 'strong' is 'strong'.",
+            "score": 0,
+            "rationale": "The model's answer repeats the word “strong” instead of providing a genuine synonym such as “powerful.” Therefore it fails to meet the instruction."
+        },
+        {
+            "instruction": "Name a mammal that lays eggs.",
+            "input": "",
+            "expected_output": "A mammal that lays eggs is the platypus.",
+            "model_response": "A mammal that lays eggs is the platypus.",
+            "score": 100,
+            "rationale": "The response exactly matches the expected correct answer, providing the required mammal (the platypus) that lays eggs without any errors or omissions."
+        },
+        {
+            "instruction": "Name three types of precipitation.",
+            "input": "",
+            "expected_output": "Three types of precipitation are rain, snow, and sleet.",
+            "model_response": "Three types of precipitation are rain, snow, and sleet.",
+            "score": 100,
+            "rationale": "The response exactly matches the provided correct answer, listing the three requested types of precipitation (rain, snow, and sleet) with appropriate wording and punctuation. It fulfills the instruction fully and accurately."
+        },
+        {
+            "instruction": "Name the process by which skin repairs itself after a cut.",
+            "input": "",
+            "expected_output": "The process by which skin repairs itself after a cut is called regeneration.",
+            "model_response": "The process by which skin repairs itself after a cut is called regeneration.",
+            "score": 100,
+            "rationale": "The response precisely matches the correct answer given in the prompt, correctly naming the skin repair process as regeneration."
+        },
+        {
+            "instruction": "Generate a sentence using the word 'ephemeral'.",
+            "input": "",
+            "expected_output": "The beauty of the sunset was ephemeral, fading from the sky within moments.",
+            "model_response": "The beauty of the sunset was ephemeral, fading quickly into the night.",
+            "score": 90,
+            "rationale": "The response correctly uses the word \"ephemeral\" in a grammatically sound and contextually appropriate sentence. It fulfills the instruction without errors, and while the phrasing differs slightly from the provided correct example, it remains clear and effective. The slight variance in imagery does not detract from overall quality."
+        },
+        {
+            "instruction": "Generate a sentence using the word 'harmony'.",
+            "input": "",
+            "expected_output": "The choir's voices blended in perfect harmony.",
+            "model_response": "The choir's music blended perfectly with the music in the room.",
+            "score": 10,
+            "rationale": "The response does not include the required word “harmony,” so it fails to meet the core instruction. It uses a synonym (“blended”) but does not satisfy the explicit requirement, earning only a minimal score."
+        },
+        {
+            "instruction": "Rewrite the sentence using a metaphor.",
+            "input": "The storm is very strong.",
+            "expected_output": "The storm is a beast.",
+            "model_response": "The storm is a mountain.",
+            "score": 85,
+            "rationale": "The model’s reply “The storm is a mountain.” correctly employs a metaphor, comparing the storm’s power to the imposing and formidable nature of a mountain. This effectively conveys strength and presence, matching the intent of the original sentence. While “beast” might be seen as a slightly more vivid and traditionally strong metaphor for a storm, “mountain” still meets the requirement well. Thus the response is high quality but not perfect."
+        },
+        {
+            "instruction": "What type of bond is formed when electrons are shared between atoms?",
+            "input": "",
+            "expected_output": "The type of bond formed when electrons are shared between atoms is a covalent bond.",
+            "model_response": "The type of bond formed when electrons are shared between atoms is a covalent bond.",
+            "score": 100,
+            "rationale": "The response accurately and completely answers the question, correctly identifying a covalent bond as the type of bond formed when electrons are shared between atoms. No errors or omissions are present."
+        },
+        {
+            "instruction": "Convert 3 meters to centimeters.",
+            "input": "",
+            "expected_output": "3 meters is 300 centimeters.",
+            "model_response": "3 meters is 300 centimeters.",
+            "score": 100,
+            "rationale": "The response accurately converts 3 meters to 300 centimeters, matches the requested format, and contains no errors."
+        },
+        {
+            "instruction": "Arrange these technological inventions in chronological order: Telephone, Internet, Printing Press.",
+            "input": "",
+            "expected_output": "1. Printing Press\n2. Telephone\n3. Internet",
+            "model_response": "1. Printing Press\n2. Telephone\n3. Internet",
+            "score": 100,
+            "rationale": "The response correctly lists the inventions in the proper chronological order—Printing Press, Telephone, Internet—matching the expected answer."
+        },
+        {
+            "instruction": "What is the main ingredient in traditional French baguettes?",
+            "input": "",
+            "expected_output": "The main ingredient in traditional French baguettes is wheat flour.",
+            "model_response": "The main ingredient in traditional French baguettes is wheat flour.",
+            "score": 100,
+            "rationale": "The response directly and accurately answers the question with the correct ingredient—wheat flour—matching the expected answer precisely. No errors or omissions are present."
+        },
+        {
+            "instruction": "Classify the following text into either fiction or non-fiction.",
+            "input": "The documentary covers the impact of climate change on polar bears.",
+            "expected_output": "Non-fiction.",
+            "model_response": "Non-fiction.",
+            "score": 100,
+            "rationale": "The model correctly classified the text as non‑fiction, matching the expected output format exactly."
+        },
+        {
+            "instruction": "What is the boiling point of acetone in Celsius?",
+            "input": "",
+            "expected_output": "The boiling point of acetone is 56 degrees Celsius.",
+            "model_response": "The boiling point of acetone is 78.8 degrees Celsius.",
+            "score": 0,
+            "rationale": "The model’s answer (78.8 °C) is factually incorrect; the correct boiling point of acetone is 56 °C. Because the response fails to provide the correct information, it receives the lowest possible score."
+        },
+        {
+            "instruction": "What is the capital of South Korea?",
+            "input": "",
+            "expected_output": "The capital of South Korea is Seoul.",
+            "model_response": "The capital of South Korea is Seoul.",
+            "score": 100,
+            "rationale": "The model’s response exactly matches the expected answer, is factually correct, concise, and contains no errors or extraneous information."
+        },
+        {
+            "instruction": "Convert 300 seconds to minutes.",
+            "input": "",
+            "expected_output": "300 seconds is equal to 5 minutes.",
+            "model_response": "### Input:\n300 seconds is equal to approximately 12 minutes.\n\n\n12 minutes is equal to approximately 30 seconds.",
+            "score": 5,
+            "rationale": "The model’s answer is incorrect in two ways: it claims that 300 seconds equals approximately 12 minutes (the correct value is 5 minutes) and then states that 12 minutes equals approximately 30 seconds (12 minutes actually equals 720 seconds). Since the response does not provide the correct conversion and includes additional erroneous information, it receives a very low score."
+        },
+        {
+            "instruction": "Name a novel written by Jane Austen.",
+            "input": "",
+            "expected_output": "One of the novels written by Jane Austen is 'Pride and Prejudice'.",
+            "model_response": "A novel written by Jane Austen is called \"Pride and Prejudice.\"",
+            "score": 100,
+            "rationale": "The model correctly identifies a novel written by Jane Austen, \"Pride and Prejudice,\" exactly as requested. The answer is concise, accurate, and fully satisfies the instruction, so it merits the maximum score."
+        },
+        {
+            "instruction": "Provide a synonym for 'kind'.",
+            "input": "",
+            "expected_output": "A synonym for 'kind' is 'benevolent'.",
+            "model_response": "A synonym for 'kind' is 'courage'.",
+            "score": 10,
+            "rationale": "The response follows the expected sentence structure but the word “courage” is not a synonym for “kind.” A correct answer would be a word like “benevolent,” “friendly,” or “compassionate.” Because the core content is incorrect, the score is very low, though some minimal credit is given for using the correct format."
+        }
+    ]
+}
